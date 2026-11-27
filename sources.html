@@ -1,0 +1,273 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="数字信号处理完整自学教材：十三章正文、116 道练习与独立解析。"><title>考点与资料对应 · DSP 随身教材</title><link rel="stylesheet" href="katex/katex.min.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head><body><a class="skip" href="#content">跳到正文</a><header><button id="menu" aria-label="打开章节目录" aria-expanded="false">目录</button><a class="brand" href="index.html"><span class="mark">∿</span><strong>数字信号处理</strong><span class="edition">随身教材</span></a><button id="search-open">搜索教材 <kbd>/</kbd></button></header><aside id="sidebar"><a class="overview" href="index.html">全书概览</a><div class="nav-label">十三章 · 从采样到滤波器</div><nav aria-label="章节目录"><a href="01.html" data-page="01.html"><span>01</span>采样序列与下标</a><a href="02.html" data-page="02.html"><span>02</span>离散系统与性质</a><a href="03.html" data-page="03.html"><span>03</span>冲激响应卷积与差分方程</a><a href="04.html" data-page="04.html"><span>04</span>复数正弦与离散频谱</a><a href="05.html" data-page="05.html"><span>05</span>z变换与收敛域</a><a href="06.html" data-page="06.html"><span>06</span>采样重建与变采样率</a><a href="07.html" data-page="07.html"><span>07</span>系统函数与频率分析</a><a href="08.html" data-page="08.html"><span>08</span>DFT与频域计算</a><a href="09.html" data-page="09.html"><span>09</span>FFT与蝶形计算</a><a href="10.html" data-page="10.html"><span>10</span>系统的实现结构</a><a href="11.html" data-page="11.html"><span>11</span>IIR滤波器设计</a><a href="12.html" data-page="12.html"><span>12</span>FIR滤波器设计</a><a href="13.html" data-page="13.html"><span>13</span>闭卷公式与综合训练</a></nav><div class="nav-label">查阅工具</div><a class="utility" href="formulas.html">符号与公式索引</a><a class="utility" href="sources.html">考点与资料对应</a><p class="sidebar-note">ICE3301-03 · 2026 秋<br>先独立练习，再查看解析。</p></aside><main id="content"><div class="page-meta">资料<span>数字信号处理 / 考点与资料对应</span></div><div class="notice" id="local">本站收录完整教材、习题解析和三张教学图。原始课件、试卷及课程快照保留在本地课程文件夹，灰色下划线文字是资料名称，不是在线下载链接。</div><h1 id="考点与资料对应">考点与资料对应</h1>
+<p><a
+href="index.html">全书目录</a>。范围核对日期：2026-11-24。本学期大纲与正式课件决定覆盖范围；旧卷用于题型参照，不据单份试卷估算本届命题概率。以下
+PDF 页码均为本地转换文件的物理页码。</p>
+<h2 id="本学期已确认主题逐项映射">本学期已确认主题逐项映射</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>已确认主题</th>
+<th>教材解释/推导入口</th>
+<th>本班来源位置</th>
+<th>覆盖结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>连续信号、采样、数字处理元件</td>
+<td><a href="01.html#s01-2">01</a>、<a
+href="10.html#s10-2">10.2</a></td>
+<td>chapter1 第 5–8 页</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>序列、基本运算、原点、移位</td>
+<td><a href="01.html#s01-3">01.3–1.6</a></td>
+<td>chapter2 第 2–6、22–26 页</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>基本序列、对称、周期、能量</td>
+<td><a href="02.html#s02-2">02.2–2.3</a>、<a
+href="04.html#s04-4">04.4</a></td>
+<td>chapter2 第 9–21 页</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>卷积与互相关</td>
+<td><a href="03.html#s03-2">03.2–3.4</a>、<a
+href="03.html#s03-6">03.6</a></td>
+<td>chapter2 第 27–29 页</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>系统性质、LTI、FIR/IIR</td>
+<td><a href="02.html#s02-4">02.4–2.8</a>、<a
+href="03.html#s03-4">03.4</a></td>
+<td>chapter2 第 36–43 页</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>差分方程、递推、初值与实现</td>
+<td><a href="03.html#s03-5">03.5</a>、<a
+href="10.html">10</a></td>
+<td>chapter2 第 44–50 页</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>DTFT、频响、变换性质</td>
+<td><a href="04.html#s04-5">04.5–4.8</a></td>
+<td>chapter2 第 52–72 页</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>双边 z 变换、ROC、逆变换</td>
+<td><a href="05.html#s05-2">05.2–5.5</a></td>
+<td>chapter3 第 2–8 页</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>z 性质、系统函数与频响关系</td>
+<td><a href="05.html#s05-6">05.6–5.7</a>、<a
+href="07.html#s07-2">07.2</a></td>
+<td>chapter3 第 9–16 页</td>
+<td>已覆盖；终值附条件补充</td>
+</tr>
+<tr>
+<td>采样谱、重建、混叠、采样定理</td>
+<td><a href="06.html#s06-2">06.2–6.4</a></td>
+<td>chapter4 第 2–23 页</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>带通采样补充</td>
+<td><a href="06.html#s06-3">06.3</a></td>
+<td>chapter4 第 24–26 页</td>
+<td>已覆盖条件与例子</td>
+</tr>
+<tr>
+<td>连续/离散处理、分数延时</td>
+<td><a href="06.html#s06-4">06.4</a></td>
+<td>chapter4 第 33–38 页</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>量化、保持、精度与采样率</td>
+<td><a href="01.html#s01-2">01.2</a>、<a
+href="06.html#s06-8">06.8</a></td>
+<td>chapter4 第 39–52 页</td>
+<td>已覆盖主要原理；应用示例不作产品资料</td>
+</tr>
+<tr>
+<td>整数/有理变采样率</td>
+<td><a href="06.html#s06-5">06.5–6.7</a></td>
+<td>chapter4 第 53–76 页</td>
+<td>已覆盖频谱、幅值、采样率与混叠条件</td>
+</tr>
+<tr>
+<td>幅频、相频、dB、群延时、几何法</td>
+<td><a href="07.html#s07-2">07.2–7.4</a></td>
+<td>chapter5 第 2–14 页</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>幅相关系、全通、最小相位与分解</td>
+<td><a href="07.html#s07-5">07.5–7.6</a></td>
+<td>chapter5 第 15–28 页；第 9 周周二第 3 节 07:46 定位</td>
+<td>已覆盖；采用严格因果稳定逆定义</td>
+</tr>
+<tr>
+<td>广义线性相位、四类 FIR、零点结构</td>
+<td><a href="07.html#s07-7">07.7</a>、<a
+href="12.html#s12-7">12.7</a></td>
+<td>chapter5 第 29–47 页</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>信号流图与转置</td>
+<td><a href="10.html#s10-2">10.2</a>、<a
+href="10.html#s10-5">10.5</a></td>
+<td>chapter6 第 2–5 页</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>IIR 直接 I/II、级联、并联</td>
+<td><a href="10.html#s10-3">10.3–10.6</a></td>
+<td>chapter6 第 6–15 页</td>
+<td>已覆盖并复算互证</td>
+</tr>
+<tr>
+<td>FIR 直接、级联、线性相位折叠、格型补充</td>
+<td><a href="10.html#s10-6">10.6–10.7</a></td>
+<td>chapter6 第 16–24 页</td>
+<td>已覆盖；格型限课件补充层级</td>
+</tr>
+<tr>
+<td>有限字长、实现取舍</td>
+<td><a href="10.html#s10-8">10.8</a></td>
+<td>chapter6 第 25–27 页</td>
+<td>已覆盖系数量化/溢出/极限环</td>
+</tr>
+<tr>
+<td>滤波指标与模拟原型</td>
+<td><a href="11.html#s11-1">11.1–11.4</a></td>
+<td>chapter7 第 2–15 页</td>
+<td>已覆盖 Butterworth 完整推导及 Chebyshev 例</td>
+</tr>
+<tr>
+<td>脉冲响应不变、双线性与预畸变</td>
+<td><a href="11.html#s11-5">11.5–11.7</a></td>
+<td>chapter7 第 17–32 页；第 10 周周五第 3 节 34:20、48:03 定位</td>
+<td>已覆盖并完成数值设计</td>
+</tr>
+<tr>
+<td>模拟/数字频率变换</td>
+<td><a href="11.html#s11-8">11.8</a></td>
+<td>chapter7 第 33–34 页</td>
+<td>模拟四种变换及数字移频/全通思路已覆盖</td>
+</tr>
+<tr>
+<td>FIR 窗法、Gibbs、常用窗、Kaiser</td>
+<td><a href="12.html#s12-2">12.2–12.6</a></td>
+<td>chapter7 第 35–55 页</td>
+<td>已覆盖并完成数值设计</td>
+</tr>
+<tr>
+<td>其他 FIR 方法及 IIR/FIR 取舍</td>
+<td><a href="12.html#s12-8">12.8</a>、<a
+href="11.html#s11-4">11.4</a></td>
+<td>chapter7 第 56–59 页</td>
+<td>覆盖频率取样/等波纹简介，不虚构详细必考深度</td>
+</tr>
+<tr>
+<td>DFT、DFS、循环卷积、分段卷积、频谱分析</td>
+<td><a href="08.html">08</a></td>
+<td>本学期大纲“离散时间信号的频谱分析（DFT、FFT）”；chapter1 第 22
+页</td>
+<td>已覆盖；本届独立课件未出现</td>
+</tr>
+<tr>
+<td>基 2 FFT、DIT/DIF、倒位序、运算量</td>
+<td><a href="09.html">09</a></td>
+<td>同上；旧 B 卷物理第 5 页第五题为历史题型参照</td>
+<td>已覆盖，具体本届考核深度待教师说明</td>
+</tr>
+<tr>
+<td>闭卷综合能力</td>
+<td><a href="13.html">13</a></td>
+<td>第 1 周周二第 3 节 12:14、16:55 课堂说明定位</td>
+<td>原创自测 100 分，不等同本班试卷结构</td>
+</tr>
+</tbody>
+</table>
+<h2 id="来源文件入口">来源文件入口</h2>
+<ul>
+<li><span class="local-ref"
+title="原始资料保留在本地课程文件夹；网站提供教材正文与资料说明。">本班课程/大纲快照</span>：ICE3301-03、陈文、Canvas
+93861；大纲列参考书 Oppenheim 第二版与中文刘兴钊、李力利等。</li>
+<li><span class="local-ref"
+title="原始资料保留在本地课程文件夹；网站提供教材正文与资料说明。">课件清单</span>：稳定
+Canvas 链接、七份 PPT/PDF/TXT 的路径和 SHA-256。</li>
+<li>课件本地 PDF：<span class="local-ref"
+title="原始资料保留在本地课程文件夹；网站提供教材正文与资料说明。">chapter1</span>、<span
+class="local-ref"
+title="原始资料保留在本地课程文件夹；网站提供教材正文与资料说明。">chapter2</span>、<span
+class="local-ref"
+title="原始资料保留在本地课程文件夹；网站提供教材正文与资料说明。">chapter3</span>、<span
+class="local-ref"
+title="原始资料保留在本地课程文件夹；网站提供教材正文与资料说明。">chapter4</span>、<span
+class="local-ref"
+title="原始资料保留在本地课程文件夹；网站提供教材正文与资料说明。">chapter5</span>、<span
+class="local-ref"
+title="原始资料保留在本地课程文件夹；网站提供教材正文与资料说明。">chapter6</span>、<span
+class="local-ref"
+title="原始资料保留在本地课程文件夹；网站提供教材正文与资料说明。">chapter7</span>。</li>
+<li><span class="local-ref"
+title="原始资料保留在本地课程文件夹；网站提供教材正文与资料说明。">文件列表刷新</span>、<span
+class="local-ref"
+title="原始资料保留在本地课程文件夹；网站提供教材正文与资料说明。">公告及作业刷新</span>：本次只读
+API
+返回七份课件、五次作业、公告列表为空。空列表仅是接口结果，不推断教师从未发布公告。</li>
+<li><span class="local-ref"
+title="原始资料保留在本地课程文件夹；网站提供教材正文与资料说明。">字幕清单</span>：28
+节中 27
+节有时间戳；字幕仅用于定位，数学公式以课件/原页及独立推导为准。</li>
+<li><span class="local-ref"
+title="原始资料保留在本地课程文件夹；网站提供教材正文与资料说明。">旧 B
+卷原 PDF</span>：已视觉核对物理第 4、5、6 页。文件名标注
+2022–2023；已核页卷面显示 B
+卷，未从独立卷头证实年份，故不把文件名当作已核年份。</li>
+</ul>
+<p>DFT/FFT 补充使用 MIT 官方公开教学资料：<a
+href="https://ocw.mit.edu/courses/6-341-discrete-time-signal-processing-fall-2005/resources/lec15/">Lecture
+15</a>、<a
+href="https://ocw.mit.edu/courses/6-341-discrete-time-signal-processing-fall-2005/resources/lec16/">Lecture
+16</a>、<a
+href="https://ocw.mit.edu/courses/6-341-discrete-time-signal-processing-fall-2005/resources/lec17/">Lecture
+17</a>、<a
+href="https://ocw.mit.edu/courses/6-341-discrete-time-signal-processing-fall-2005/resources/lec19/">Lecture
+19</a>。正文采用独立叙述、推导和例题；这些资料支持通用方法，不替代本班具体考试通知。</p>
+<h2 id="题目属性与旧卷对应">题目属性与旧卷对应</h2>
+<p>全书 116
+道练习均有独立解析。本书绝大多数题目是原创，不冠以“教师原题”。06-9、07-8、08-9
+明示旧卷结构/参数改编，分别对应旧卷第 4 页第三题、第二题，第 5
+页第四题；09 的蝶形组织与旧卷第五题能力对应，但练习独立构造；12
+的指标控制比较对应旧卷第 6 页第六题。第 13
+章完全为原创综合自测，题型组合不构成预测。</p>
+<h2 id="仍待外部材料补充的边界">仍待外部材料补充的边界</h2>
+<ol type="1">
+<li>本届 DFT/FFT
+独立课件和最终复习说明尚未在当前七份文件列表出现。大纲主题已经覆盖；收到新材料后只需核对符号、教师强调的深度和新增例题，不需从零重写。</li>
+<li>五次中文作业仅取得题号，未取得对应版本的题目正文。不能可靠地将“1-22”等题号映射到英文第二版章节，故本书不声称逐道原作业已收录或已作答。这不影响当前大纲主题的自学正文完整性。</li>
+<li>第 7 周周二第 3
+节字幕缺失。相应知识通过正式课件覆盖，不据空字幕推断未授课。</li>
+<li>旧卷年份存在上述来源边界；未新增兑换、未使用额外积分。历史评价只保留原资料入口，未用于推算命题概率。</li>
+</ol>
+<p>本次交付状态为“当前已确认大纲的完整教材”。后续材料变化属于修订，不应把现有教材标成已适配尚未发布的最终考试细则。</p>
+<footer>教材范围核对：2026-11-24 · 阅读位置仅保存在当前浏览器。<br><a href="sources.html">查看资料范围与使用说明</a></footer></main><aside class="toc" aria-label="本页目录"><div class="nav-label">本页内容</div><a href="#本学期已确认主题逐项映射">本学期已确认主题逐项映射</a><a href="#来源文件入口">来源文件入口</a><a href="#题目属性与旧卷对应">题目属性与旧卷对应</a><a href="#仍待外部材料补充的边界">仍待外部材料补充的边界</a></aside><dialog id="search-dialog"><form method="dialog"><button aria-label="关闭搜索">关闭</button></form><label for="search-input">搜索正文、公式说明与解析</label><input id="search-input" type="search" placeholder="例如：循环卷积、收敛域、蝶形" autocomplete="off"><p id="search-status" aria-live="polite">输入关键词，查找全书。</p><div id="search-results"></div></dialog></body></html>
