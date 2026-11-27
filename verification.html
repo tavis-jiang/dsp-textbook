@@ -1,0 +1,122 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="数字信号处理完整自学教材：十三章正文、408个编号例题、340道练习与独立解析；两套原创模拟卷、原卷逐题解析及中文二版24题详解。"><title>实际核验记录 · DSP 随身教材</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="katex/katex.min.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head><body><a class="skip" href="#content">跳到正文</a><header><button id="menu" aria-label="打开章节目录" aria-expanded="false">目录</button><a class="brand" href="index.html"><span class="mark">∿</span><strong>数字信号处理</strong><span class="edition">随身教材</span></a><button id="search-open">搜索教材 <kbd>/</kbd></button></header><aside id="sidebar"><a class="overview" href="index.html">全书概览</a><div class="nav-label">十三章 · 从采样到滤波器</div><nav aria-label="章节目录"><a href="01.html" data-page="01.html"><span>01</span>采样序列与下标</a><a href="02.html" data-page="02.html"><span>02</span>离散系统与性质</a><a href="03.html" data-page="03.html"><span>03</span>冲激响应卷积与差分方程</a><a href="04.html" data-page="04.html"><span>04</span>复数正弦与离散频谱</a><a href="05.html" data-page="05.html"><span>05</span>z变换与收敛域</a><a href="06.html" data-page="06.html"><span>06</span>采样重建与变采样率</a><a href="07.html" data-page="07.html"><span>07</span>系统函数与频率分析</a><a href="08.html" data-page="08.html"><span>08</span>DFT与频域计算</a><a href="09.html" data-page="09.html"><span>09</span>FFT与蝶形计算</a><a href="10.html" data-page="10.html"><span>10</span>系统的实现结构</a><a href="11.html" data-page="11.html"><span>11</span>IIR滤波器设计</a><a href="12.html" data-page="12.html"><span>12</span>FIR滤波器设计</a><a href="13.html" data-page="13.html"><span>13</span>闭卷公式与综合训练</a></nav><div class="nav-label">查阅工具</div><a class="utility" href="formulas.html">符号与公式索引</a><a class="utility" href="sources.html">范围与资料对应</a><a class="utility" href="exam-2022-b.html">往年B卷完整解析</a><a class="utility" href="homework.html">中文二版24题详解</a><a class="utility" href="coverage.html">知识覆盖与题目定位</a><a class="utility" href="source-status.html">来源与未完成对照</a><a class="utility" href="verification.html">实际核验记录</a><p class="sidebar-note">ICE3301-03 · 2026 秋<br>先独立练习，再查看解析。</p></aside><main id="content"><div class="page-meta">核验<span>数字信号处理 / 实际核验记录</span></div><h1 id="全书实际核验记录">全书实际核验记录</h1>
+<p>更新：2026-11-27。正文与题解已完成本轮重写；<a
+href="source-status.html">第三版正文与其它来源缺口</a>仍存在，不宣布全部来源验收通过。</p>
+<h2 id="逐章实际运行">逐章实际运行</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>章</th>
+<th>编号例题/练习</th>
+<th>实际脚本</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>17/16</td>
+<td><a href="data/verify_01.py">verify_01.py</a></td>
+<td><a href="data/01_结果.json">PASS 28</a></td>
+</tr>
+<tr>
+<td>02</td>
+<td>27/18</td>
+<td><a href="data/verify_02.py">verify_02.py</a></td>
+<td><a href="data/02_结果.json">PASS 19</a></td>
+</tr>
+<tr>
+<td>03</td>
+<td>28/20</td>
+<td><a href="data/verify_03.py">verify_03.py</a></td>
+<td><a href="data/03_结果.json">PASS 51</a></td>
+</tr>
+<tr>
+<td>04</td>
+<td>32/20</td>
+<td><a href="data/verify_04.py">verify_04.py</a></td>
+<td><a href="data/04_结果.json">PASS 37</a></td>
+</tr>
+<tr>
+<td>05</td>
+<td>32/22</td>
+<td><a href="data/verify_05.py">verify_05.py</a></td>
+<td><a href="data/05_结果.json">PASS 54</a></td>
+</tr>
+<tr>
+<td>06</td>
+<td>39/29</td>
+<td><a href="data/verify_06.py">verify_06.py</a></td>
+<td><a href="data/06_结果.json">PASS 73</a></td>
+</tr>
+<tr>
+<td>07</td>
+<td>36/24</td>
+<td><a href="data/verify_07.py">verify_07.py</a></td>
+<td><a href="data/07_结果.json">PASS 82</a></td>
+</tr>
+<tr>
+<td>08</td>
+<td>40/31</td>
+<td><a href="data/verify_08.py">verify_08.py</a></td>
+<td><a href="data/verify_08结果.json">PASS 98</a></td>
+</tr>
+<tr>
+<td>09</td>
+<td>35/29</td>
+<td><a href="data/verify_09.py">verify_09.py</a></td>
+<td><a href="data/verify_09结果.json">PASS 124</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td>39/30</td>
+<td><a href="data/verify_10.py">verify_10.py</a></td>
+<td><a href="data/verify_10结果.json">PASS 118</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td>36/30</td>
+<td><a href="data/verify_11.py">verify_11.py</a></td>
+<td><a href="data/11_核验结果.json">PASS 143</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td>39/31</td>
+<td><a href="data/verify_12.py">verify_12.py</a></td>
+<td><a href="data/12_核验结果.json">PASS 112</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td>8/40</td>
+<td><a href="data/verify_13.py">verify_13.py</a></td>
+<td><a href="data/13_核验结果.json">PASS 130</a></td>
+</tr>
+</tbody>
+</table>
+<p>共1,069项章节检查；其中包含题答结构、计数和条件断言，不称作1,069个数学定理证明。01–12关键数值按直接求和、递推、卷积、频域或极值方程等独立路径交叉检查；09、10正文代码实际执行，11、12完整滤波器系数与通阻带指标核实。13的两卷各100分是训练设定，40道题均有独立答案，不产生学生成绩。</p>
+<h2 id="原卷与收尾">原卷与收尾</h2>
+<ul>
+<li><a
+href="data/原卷_结果.json">原卷31项关键计算</a>以及逐小题教学支持回查已完成；I6/I10的题意歧义保留，不冒称官方答案。</li>
+<li><a
+href="data/收尾_核验结果.json">收尾7项复算</a>：二维核直流、余弦别名、累加器和双线性高通反例。</li>
+<li><a
+href="data/全书结构检查.json">全书结构检查</a>：408例、340题编号连续且无重复，所有题均有解析回链，84单元和97条原卷记录共1,213个具体路径/显式锚点通过。</li>
+<li><a
+href="data/全书排版检查.json">全书排版检查</a>：35份Markdown、6235个数学节点由Pandoc/KaTeX实际编译，1715处本地文件或锚点引用通过。</li>
+</ul>
+<p>数学节点数不是独立公式数。数值误差容限按用途设置：严格等式通常1e−9至1e−12，正文显示小数另按舍入精度；每项误差见JSON。有限网格不能证明一般命题，正文的稳定性、ROC、因果性和最优性依赖另行展开的推导。原图只对实际显示页计已看，详见来源记录。</p>
+<h2 id="中文二版与本班题号">中文二版与本班题号</h2>
+<p><a href="homework.html">24题详解</a>及四幅原创图已完成；<a
+href="data/verify_中文作业.py">verify_中文作业.py</a>实际通过<a
+href="data/中文作业_核验结果.json">76项核验</a>，覆盖系数、独立级数、卷积/递推、逆积分、采样尺度、FIR折叠、格型、实系数配对、极点量化、阶跃取样与源书反例。它们与340道原创练习分开计数。来源修正及条件说明见<a
+href="chinese-review.html">中文二版对照记录</a>。</p>
+<h2 id="验收边界">验收边界</h2>
+<p>已完成正文、推导、训练、原卷解析与教学回查。中文二版对应正文及24个题号原页已读、逐小问详解和76项复算已完成；中文第3版正文和版次差异对照尚缺；音视频未复听、其余字幕未全面复核，本届DFT/FFT独立课件尚未取得。没有虚构学生作答、分数、考试预测或全部来源通过。</p>
+<p>网站构建、链接和实际浏览器证据另存本科网站目录；固定发布入口以网站发布记录为准。</p>
+<footer>教材范围核对：2026-11-27 · 阅读位置仅保存在当前浏览器。<br><a href="sources.html">查看资料范围与使用说明</a></footer></main><aside class="toc" aria-label="本页目录"><div class="nav-label">本页内容</div><a href="#逐章实际运行">逐章实际运行</a><a href="#原卷与收尾">原卷与收尾</a><a href="#中文二版与本班题号">中文二版与本班题号</a><a href="#验收边界">验收边界</a></aside><dialog id="search-dialog"><form method="dialog"><button aria-label="关闭搜索">关闭</button></form><label for="search-input">搜索正文、公式说明与解析</label><input id="search-input" type="search" placeholder="例如：循环卷积、收敛域、蝶形" autocomplete="off"><p id="search-status" aria-live="polite">输入关键词，查找全书。</p><div id="search-results"></div></dialog></body></html>

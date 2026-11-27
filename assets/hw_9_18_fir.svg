@@ -1,0 +1,5358 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="684pt" height="513.36pt" viewBox="0 0 684 513.36" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-27T19:12:44.190168</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 513.36 
+L 684 513.36 
+L 684 -0 
+L 0 -0 
+z
+" style="fill: #fbfcff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 64.996798 93.132 
+Q 81.131393 93.132 95.812544 93.132 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 91.812544 91.132 
+L 95.812544 93.132 
+L 91.812544 95.132 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 102.06 105.0516 
+L 152.28 105.0516 
+L 152.28 81.2124 
+L 102.06 81.2124 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 154.27782 93.132 
+Q 171.806801 93.132 187.882339 93.132 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 183.882339 91.132 
+L 187.882339 93.132 
+L 183.882339 95.132 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 193.336798 93.132 
+Q 209.471393 93.132 224.152544 93.132 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 220.152544 91.132 
+L 224.152544 93.132 
+L 220.152544 95.132 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 230.4 105.0516 
+L 280.62 105.0516 
+L 280.62 81.2124 
+L 230.4 81.2124 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 282.61782 93.132 
+Q 300.146801 93.132 316.222339 93.132 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 312.222339 91.132 
+L 316.222339 93.132 
+L 312.222339 95.132 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 321.676798 93.132 
+Q 337.811393 93.132 352.492544 93.132 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 348.492544 91.132 
+L 352.492544 93.132 
+L 348.492544 95.132 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 358.74 105.0516 
+L 408.96 105.0516 
+L 408.96 81.2124 
+L 358.74 81.2124 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 410.95782 93.132 
+Q 428.486801 93.132 444.562339 93.132 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 440.562339 91.132 
+L 444.562339 93.132 
+L 440.562339 95.132 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 450.016798 93.132 
+Q 466.151393 93.132 480.832544 93.132 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 476.832544 91.132 
+L 480.832544 93.132 
+L 476.832544 95.132 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 487.08 105.0516 
+L 537.3 105.0516 
+L 537.3 81.2124 
+L 487.08 81.2124 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 539.29782 93.132 
+Q 556.826801 93.132 572.902339 93.132 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 568.902339 91.132 
+L 572.902339 93.132 
+L 568.902339 95.132 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 34.311566 93.132 
+Q 44.86579 93.132 53.966571 93.132 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 49.966571 91.132 
+L 53.966571 93.132 
+L 49.966571 95.132 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 63 97.902195 
+Q 63 107.546389 63 115.737138 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 65 111.737138 
+L 63 115.737138 
+L 61 111.737138 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 40.68 147.4632 
+L 85.32 147.4632 
+L 85.32 124.1784 
+L 40.68 124.1784 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 63 150.572496 
+Q 63 159.657876 63 167.289812 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 65 163.289812 
+L 63 167.289812 
+L 61 163.289812 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 191.34 97.902195 
+Q 191.34 107.546389 191.34 115.737138 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 193.34 111.737138 
+L 191.34 115.737138 
+L 189.34 111.737138 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 169.02 147.4632 
+L 213.66 147.4632 
+L 213.66 124.1784 
+L 169.02 124.1784 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 191.34 150.572496 
+Q 191.34 159.657876 191.34 167.289812 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 193.34 163.289812 
+L 191.34 167.289812 
+L 189.34 163.289812 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 319.68 97.902195 
+Q 319.68 107.546389 319.68 115.737138 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 321.68 111.737138 
+L 319.68 115.737138 
+L 317.68 111.737138 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 297.36 147.4632 
+L 342 147.4632 
+L 342 124.1784 
+L 297.36 124.1784 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 319.68 150.572496 
+Q 319.68 159.657876 319.68 167.289812 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 321.68 163.289812 
+L 319.68 167.289812 
+L 317.68 163.289812 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 448.02 97.902195 
+Q 448.02 107.546389 448.02 115.737138 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 450.02 111.737138 
+L 448.02 115.737138 
+L 446.02 111.737138 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 425.7 147.4632 
+L 470.34 147.4632 
+L 470.34 124.1784 
+L 425.7 124.1784 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 448.02 150.572496 
+Q 448.02 159.657876 448.02 167.289812 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 450.02 163.289812 
+L 448.02 167.289812 
+L 446.02 163.289812 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 576.36 97.902195 
+Q 576.36 107.546389 576.36 115.737138 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 578.36 111.737138 
+L 576.36 115.737138 
+L 574.36 111.737138 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 554.04 147.4632 
+L 598.68 147.4632 
+L 598.68 124.1784 
+L 554.04 124.1784 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 576.36 150.572496 
+Q 576.36 159.657876 576.36 167.289812 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 578.36 163.289812 
+L 576.36 167.289812 
+L 574.36 163.289812 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 619.884 180.1728 
+C 622.399717 180.1728 624.812735 179.179744 626.591615 177.41234 
+C 628.370495 175.644936 629.37 173.247486 629.37 170.748 
+C 629.37 168.248514 628.370495 165.851064 626.591615 164.08366 
+C 624.812735 162.316256 622.399717 161.3232 619.884 161.3232 
+C 617.368283 161.3232 614.955265 162.316256 613.176385 164.08366 
+C 611.397505 165.851064 610.398 168.248514 610.398 170.748 
+C 610.398 173.247486 611.397505 175.644936 613.176385 177.41234 
+C 614.955265 179.179744 617.368283 180.1728 619.884 180.1728 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 631.928953 170.748 
+Q 647.782445 170.748 662.182493 170.748 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 658.182493 168.748 
+L 662.182493 170.748 
+L 658.182493 172.748 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 64.996798 245.592 
+Q 81.131393 245.592 95.812544 245.592 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 91.812544 243.592 
+L 95.812544 245.592 
+L 91.812544 247.592 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 102.06 257.5116 
+L 152.28 257.5116 
+L 152.28 233.6724 
+L 102.06 233.6724 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 154.27782 245.592 
+Q 171.806801 245.592 187.882339 245.592 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 183.882339 243.592 
+L 187.882339 245.592 
+L 183.882339 247.592 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 193.336798 245.592 
+Q 209.471393 245.592 224.152544 245.592 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 220.152544 243.592 
+L 224.152544 245.592 
+L 220.152544 247.592 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 230.4 257.5116 
+L 280.62 257.5116 
+L 280.62 233.6724 
+L 230.4 233.6724 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 282.61782 245.592 
+Q 300.146801 245.592 316.222339 245.592 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 312.222339 243.592 
+L 316.222339 245.592 
+L 312.222339 247.592 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 321.676798 245.592 
+Q 337.811393 245.592 352.492544 245.592 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 348.492544 243.592 
+L 352.492544 245.592 
+L 348.492544 247.592 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 358.74 257.5116 
+L 408.96 257.5116 
+L 408.96 233.6724 
+L 358.74 233.6724 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 410.95782 245.592 
+Q 428.486801 245.592 444.562339 245.592 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 440.562339 243.592 
+L 444.562339 245.592 
+L 440.562339 247.592 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 450.016798 245.592 
+Q 466.151393 245.592 480.832544 245.592 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 476.832544 243.592 
+L 480.832544 245.592 
+L 476.832544 247.592 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 487.08 257.5116 
+L 537.3 257.5116 
+L 537.3 233.6724 
+L 487.08 233.6724 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 539.29782 245.592 
+Q 556.826801 245.592 572.902339 245.592 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 568.902339 243.592 
+L 572.902339 245.592 
+L 568.902339 247.592 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 34.311566 245.592 
+Q 44.86579 245.592 53.966571 245.592 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 49.966571 243.592 
+L 53.966571 245.592 
+L 49.966571 247.592 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 109.872 286.398973 
+Q 109.872 307.96033 109.872 328.068243 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 111.872 324.068243 
+L 109.872 328.068243 
+L 107.872 324.068243 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 127.728 286.398973 
+Q 127.728 307.96033 127.728 328.068243 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 129.728 324.068243 
+L 127.728 328.068243 
+L 125.728 324.068243 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_47">
+    <path d="M 118.8 349.2648 
+C 121.315717 349.2648 123.728735 348.271744 125.507615 346.50434 
+C 127.286495 344.736936 128.286 342.339486 128.286 339.84 
+C 128.286 337.340514 127.286495 334.943064 125.507615 333.17566 
+C 123.728735 331.408256 121.315717 330.4152 118.8 330.4152 
+C 116.284283 330.4152 113.871265 331.408256 112.092385 333.17566 
+C 110.313505 334.943064 109.314 337.340514 109.314 339.84 
+C 109.314 342.339486 110.313505 344.736936 112.092385 346.50434 
+C 113.871265 348.271744 116.284283 349.2648 118.8 349.2648 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_48">
+    <path d="M 333.072 305.803819 
+Q 333.072 317.663925 333.072 328.070586 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 335.072 324.070586 
+L 333.072 328.070586 
+L 331.072 324.070586 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_49">
+    <path d="M 350.928 305.803819 
+Q 350.928 317.663925 350.928 328.070586 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 352.928 324.070586 
+L 350.928 328.070586 
+L 348.928 324.070586 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_50">
+    <path d="M 342 349.2648 
+C 344.515717 349.2648 346.928735 348.271744 348.707615 346.50434 
+C 350.486495 344.736936 351.486 342.339486 351.486 339.84 
+C 351.486 337.340514 350.486495 334.943064 348.707615 333.17566 
+C 346.928735 331.408256 344.515717 330.4152 342 330.4152 
+C 339.484283 330.4152 337.071265 331.408256 335.292385 333.17566 
+C 333.513505 334.943064 332.514 337.340514 332.514 339.84 
+C 332.514 342.339486 333.513505 344.736936 335.292385 346.50434 
+C 337.071265 348.271744 339.484283 349.2648 342 349.2648 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_51">
+    <path d="M 565.2 275.312327 
+Q 565.2 302.41806 565.2 328.070348 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 567.2 324.070348 
+L 565.2 328.070348 
+L 563.2 324.070348 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_52">
+    <path d="M 118.8 352.925248 
+Q 118.8 358.689298 118.8 362.999904 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 120.8 358.999904 
+L 118.8 362.999904 
+L 116.8 358.999904 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_53">
+    <path d="M 96.48 390.2904 
+L 141.12 390.2904 
+L 141.12 367.0056 
+L 96.48 367.0056 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_54">
+    <path d="M 118.8 392.842048 
+Q 118.8 398.606098 118.8 402.916704 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 120.8 398.916704 
+L 118.8 402.916704 
+L 116.8 398.916704 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_55">
+    <path d="M 342 352.925248 
+Q 342 358.689298 342 362.999904 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 344 358.999904 
+L 342 362.999904 
+L 340 358.999904 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_56">
+    <path d="M 319.68 390.2904 
+L 364.32 390.2904 
+L 364.32 367.0056 
+L 319.68 367.0056 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_57">
+    <path d="M 342 392.842048 
+Q 342 398.606098 342 402.916704 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 344 398.916704 
+L 342 402.916704 
+L 340 398.916704 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_58">
+    <path d="M 565.2 352.925248 
+Q 565.2 358.689298 565.2 362.999904 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 567.2 358.999904 
+L 565.2 362.999904 
+L 563.2 358.999904 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_59">
+    <path d="M 542.88 390.2904 
+L 587.52 390.2904 
+L 587.52 367.0056 
+L 542.88 367.0056 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_60">
+    <path d="M 565.2 392.842048 
+Q 565.2 398.606098 565.2 402.916704 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 567.2 398.916704 
+L 565.2 402.916704 
+L 563.2 398.916704 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_61">
+    <path d="M 619.884 415.7928 
+C 622.399717 415.7928 624.812735 414.799744 626.591615 413.03234 
+C 628.370495 411.264936 629.37 408.867486 629.37 406.368 
+C 629.37 403.868514 628.370495 401.471064 626.591615 399.70366 
+C 624.812735 397.936256 622.399717 396.9432 619.884 396.9432 
+C 617.368283 396.9432 614.955265 397.936256 613.176385 399.70366 
+C 611.397505 401.471064 610.398 403.868514 610.398 406.368 
+C 610.398 408.867486 611.397505 411.264936 613.176385 413.03234 
+C 614.955265 414.799744 617.368283 415.7928 619.884 415.7928 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_62">
+    <path d="M 631.928953 406.368 
+Q 647.782445 406.368 662.182493 406.368 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 658.182493 404.368 
+L 662.182493 406.368 
+L 658.182493 408.368 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_63">
+    <path d="M 135.54 481.212 
+L 325.26 481.212 
+L 325.26 447.948 
+L 135.54 447.948 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_64">
+    <path d="M 372.69 481.212 
+L 567.99 481.212 
+L 567.99 447.948 
+L 372.69 447.948 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #ffffff; stroke: #2166ac; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_65">
+    <path d="M 104.058501 464.58 
+Q 118.79816 464.58 132.084376 464.58 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 128.084376 462.58 
+L 132.084376 464.58 
+L 128.084376 466.58 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_66">
+    <path d="M 327.260374 464.58 
+Q 348.975591 464.58 369.237364 464.58 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 365.237364 462.58 
+L 369.237364 464.58 
+L 365.237364 466.58 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_67">
+    <path d="M 572.781566 464.58 
+Q 595.891628 464.58 617.548245 464.58 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 613.548245 462.58 
+L 617.548245 464.58 
+L 613.548245 466.58 
+z
+" clip-path="url(#p89eb2a17a7)" style="fill: #2166ac; stroke: #2166ac; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <defs>
+     <path id="m5a796a47c0" d="M 0 2 
+C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
+C 1.789267 1.03916 2 0.530406 2 0 
+C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
+C 1.03916 -1.789267 0.530406 -2 0 -2 
+C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214 
+C -1.789267 -1.03916 -2 -0.530406 -2 0 
+C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214 
+C -1.03916 1.789267 -0.530406 2 0 2 
+z
+" style="stroke: #2166ac"/>
+    </defs>
+    <g clip-path="url(#p89eb2a17a7)">
+     <use xlink:href="#m5a796a47c0" x="63" y="93.132" style="fill: #2166ac; stroke: #2166ac"/>
+    </g>
+   </g>
+   <g id="line2d_2">
+    <g clip-path="url(#p89eb2a17a7)">
+     <use xlink:href="#m5a796a47c0" x="191.34" y="93.132" style="fill: #2166ac; stroke: #2166ac"/>
+    </g>
+   </g>
+   <g id="line2d_3">
+    <g clip-path="url(#p89eb2a17a7)">
+     <use xlink:href="#m5a796a47c0" x="319.68" y="93.132" style="fill: #2166ac; stroke: #2166ac"/>
+    </g>
+   </g>
+   <g id="line2d_4">
+    <g clip-path="url(#p89eb2a17a7)">
+     <use xlink:href="#m5a796a47c0" x="448.02" y="93.132" style="fill: #2166ac; stroke: #2166ac"/>
+    </g>
+   </g>
+   <g id="line2d_5">
+    <g clip-path="url(#p89eb2a17a7)">
+     <use xlink:href="#m5a796a47c0" x="576.36" y="93.132" style="fill: #2166ac; stroke: #2166ac"/>
+    </g>
+   </g>
+   <g id="line2d_6">
+    <path d="M 63 170.748 
+L 609.84 170.748 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 191.34 170.748 
+L 609.84 170.748 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 319.68 170.748 
+L 609.84 170.748 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 448.02 170.748 
+L 609.84 170.748 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 576.36 170.748 
+L 609.84 170.748 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <g clip-path="url(#p89eb2a17a7)">
+     <use xlink:href="#m5a796a47c0" x="63" y="245.592" style="fill: #2166ac; stroke: #2166ac"/>
+    </g>
+   </g>
+   <g id="line2d_12">
+    <g clip-path="url(#p89eb2a17a7)">
+     <use xlink:href="#m5a796a47c0" x="191.34" y="245.592" style="fill: #2166ac; stroke: #2166ac"/>
+    </g>
+   </g>
+   <g id="line2d_13">
+    <g clip-path="url(#p89eb2a17a7)">
+     <use xlink:href="#m5a796a47c0" x="319.68" y="245.592" style="fill: #2166ac; stroke: #2166ac"/>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <g clip-path="url(#p89eb2a17a7)">
+     <use xlink:href="#m5a796a47c0" x="448.02" y="245.592" style="fill: #2166ac; stroke: #2166ac"/>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <g clip-path="url(#p89eb2a17a7)">
+     <use xlink:href="#m5a796a47c0" x="576.36" y="245.592" style="fill: #2166ac; stroke: #2166ac"/>
+    </g>
+   </g>
+   <g id="line2d_16">
+    <path d="M 63 248.364 
+L 63 284.4 
+L 109.872 284.4 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 576.36 248.364 
+L 576.36 284.4 
+L 127.728 284.4 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 191.34 248.364 
+L 191.34 303.804 
+L 333.072 303.804 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 448.02 248.364 
+L 448.02 303.804 
+L 350.928 303.804 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 319.68 248.364 
+L 319.68 273.312 
+L 565.2 273.312 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 118.8 406.368 
+L 609.84 406.368 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 342 406.368 
+L 609.84 406.368 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 565.2 406.368 
+L 609.84 406.368 
+" clip-path="url(#p89eb2a17a7)" style="fill: none; stroke: #2166ac; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <!-- 9-18：四阶节的直接型与对称折叠型 -->
+    <g style="fill: #17324d" transform="translate(214.04625 29.592) scale(0.16 -0.16)">
+     <defs>
+      <path id="STHeitiTC-Light-1b" d="M 1229 269 
+L 851 512 
+L 2093 2394 
+Q 1850 2310 1613 2310 
+Q 1062 2310 688 2707 
+Q 314 3104 314 3696 
+Q 314 4288 730 4691 
+Q 1146 5094 1750 5094 
+Q 2355 5094 2748 4681 
+Q 3142 4269 3142 3693 
+Q 3142 3373 3011 3049 
+Q 2880 2726 2624 2349 
+L 1229 269 
+z
+M 762 3680 
+Q 762 3277 1043 2995 
+Q 1325 2714 1728 2714 
+Q 2131 2714 2412 2998 
+Q 2694 3283 2694 3680 
+Q 2694 4077 2412 4361 
+Q 2131 4646 1728 4646 
+Q 1325 4646 1043 4364 
+Q 762 4083 762 3680 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-f" d="M 205 2368 
+L 1920 2368 
+L 1920 1920 
+L 205 1920 
+L 205 2368 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-13" d="M 1184 4979 
+L 2086 4979 
+L 2086 384 
+L 1632 384 
+L 1632 4531 
+L 909 4531 
+L 1184 4979 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-1a" d="M 2458 2906 
+Q 3328 2477 3328 1702 
+Q 3328 1088 2896 678 
+Q 2464 269 1763 269 
+Q 1062 269 640 678 
+Q 218 1088 218 1664 
+Q 218 2470 1107 2906 
+Q 435 3264 435 3898 
+Q 435 4371 828 4732 
+Q 1222 5094 1779 5094 
+Q 2336 5094 2726 4742 
+Q 3117 4390 3117 3885 
+Q 3117 3270 2458 2906 
+z
+M 2656 3904 
+Q 2656 4211 2416 4432 
+Q 2176 4653 1789 4653 
+Q 1402 4653 1152 4432 
+Q 902 4211 902 3897 
+Q 902 3584 1174 3337 
+Q 1446 3091 1792 3091 
+Q 2138 3091 2397 3334 
+Q 2656 3578 2656 3904 
+z
+M 2867 1696 
+Q 2867 2086 2550 2380 
+Q 2234 2675 1782 2675 
+Q 1331 2675 1004 2371 
+Q 678 2067 678 1654 
+Q 678 1242 979 973 
+Q 1280 704 1766 704 
+Q 2253 704 2560 992 
+Q 2867 1280 2867 1696 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-ca30" d="M 3366 2989 
+L 2765 2989 
+L 2765 3603 
+L 3366 3603 
+L 3366 2989 
+z
+M 3366 384 
+L 2765 384 
+L 2765 998 
+L 3366 998 
+L 3366 384 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-2d7" d="M 5216 4384 
+L 4077 4384 
+L 4077 2131 
+Q 4077 1990 4093 1904 
+Q 4109 1818 4157 1766 
+Q 4205 1715 4301 1696 
+Q 4397 1677 4563 1670 
+Q 4749 1658 4886 1670 
+Q 5024 1683 5133 1734 
+Q 5082 1594 5072 1510 
+Q 5062 1427 5075 1338 
+Q 5005 1325 4941 1321 
+Q 4877 1318 4809 1315 
+Q 4742 1312 4662 1312 
+Q 4582 1312 4474 1312 
+Q 4230 1318 4083 1340 
+Q 3936 1363 3849 1417 
+Q 3763 1472 3734 1571 
+Q 3706 1670 3706 1824 
+L 3706 4384 
+L 2752 4384 
+Q 2771 3699 2729 3216 
+Q 2688 2733 2566 2368 
+Q 2445 2003 2227 1724 
+Q 2010 1446 1664 1171 
+Q 1613 1222 1571 1260 
+Q 1530 1299 1491 1331 
+Q 1453 1363 1405 1398 
+Q 1357 1434 1286 1485 
+Q 1523 1632 1699 1769 
+Q 1875 1907 2000 2070 
+Q 2125 2234 2201 2435 
+Q 2278 2637 2323 2909 
+Q 2368 3181 2381 3542 
+Q 2394 3904 2387 4384 
+L 1197 4384 
+L 1197 576 
+L 5216 576 
+L 5216 4384 
+z
+M 1197 -448 
+L 723 -448 
+Q 755 -186 771 121 
+Q 787 429 787 749 
+L 787 3846 
+Q 787 4051 784 4188 
+Q 781 4326 777 4428 
+Q 774 4531 764 4608 
+Q 755 4685 742 4774 
+Q 851 4755 1001 4745 
+Q 1152 4736 1424 4729 
+Q 1696 4723 2121 4720 
+Q 2547 4717 3206 4717 
+Q 3866 4717 4291 4720 
+Q 4717 4723 4989 4729 
+Q 5261 4736 5411 4745 
+Q 5562 4755 5664 4774 
+Q 5651 4685 5644 4614 
+Q 5638 4544 5632 4448 
+Q 5626 4352 5626 4211 
+Q 5626 4070 5626 3846 
+L 5626 774 
+Q 5626 435 5638 140 
+Q 5651 -154 5677 -397 
+L 5216 -397 
+L 5216 218 
+L 1197 218 
+L 1197 -448 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-cdb" d="M 2253 4890 
+Q 2106 4429 1930 3974 
+Q 1754 3520 1530 3002 
+Q 1869 2746 2038 2397 
+Q 2208 2048 2208 1626 
+Q 2208 1203 1961 950 
+Q 1715 698 1139 576 
+Q 1139 691 1078 828 
+Q 1018 966 928 1056 
+Q 1421 1056 1619 1197 
+Q 1818 1338 1818 1696 
+Q 1818 1856 1789 2016 
+Q 1760 2176 1683 2336 
+Q 1606 2496 1472 2649 
+Q 1338 2803 1133 2957 
+Q 1248 3194 1337 3392 
+Q 1427 3590 1497 3776 
+Q 1568 3962 1629 4147 
+Q 1690 4333 1754 4544 
+L 800 4544 
+L 800 781 
+Q 800 346 806 32 
+Q 813 -282 845 -595 
+L 365 -595 
+Q 384 -422 397 -268 
+Q 410 -115 416 48 
+Q 422 211 425 387 
+Q 429 563 429 781 
+L 429 4045 
+Q 429 4141 425 4253 
+Q 422 4365 416 4477 
+Q 410 4589 400 4694 
+Q 390 4800 384 4883 
+Q 608 4870 848 4864 
+Q 1088 4858 1318 4858 
+Q 1587 4858 1820 4867 
+Q 2054 4877 2253 4890 
+z
+M 4070 4774 
+Q 4416 4115 4899 3644 
+Q 5382 3174 6029 2906 
+Q 5907 2835 5846 2764 
+Q 5786 2694 5709 2560 
+Q 5382 2765 5120 2976 
+Q 4858 3187 4640 3417 
+Q 4422 3648 4243 3901 
+Q 4064 4154 3917 4442 
+Q 3763 4115 3619 3872 
+Q 3475 3629 3299 3411 
+Q 3123 3194 2896 2979 
+Q 2669 2765 2349 2502 
+Q 2214 2688 1990 2790 
+Q 2656 3155 3123 3782 
+Q 3590 4410 3782 5210 
+Q 3923 5139 4022 5110 
+Q 4122 5082 4218 5069 
+Q 4326 5056 4316 4992 
+Q 4307 4928 4211 4896 
+Q 4147 4870 4118 4841 
+Q 4090 4813 4070 4774 
+z
+M 3526 2598 
+Q 3462 2554 3440 2429 
+Q 3418 2304 3418 2080 
+Q 3418 1542 3373 1142 
+Q 3328 742 3213 435 
+Q 3098 128 2896 -118 
+Q 2694 -365 2387 -595 
+Q 2330 -506 2237 -422 
+Q 2144 -339 2010 -269 
+Q 2381 -96 2605 157 
+Q 2829 410 2937 778 
+Q 3046 1146 3056 1635 
+Q 3066 2125 3014 2771 
+Q 3226 2714 3482 2733 
+Q 3571 2739 3590 2694 
+Q 3610 2650 3526 2598 
+z
+M 4973 2586 
+Q 4902 2534 4902 2368 
+L 4902 589 
+Q 4902 480 4905 333 
+Q 4909 186 4918 26 
+Q 4928 -134 4934 -291 
+Q 4941 -448 4954 -582 
+L 4486 -582 
+Q 4493 -467 4505 -310 
+Q 4518 -154 4524 9 
+Q 4531 173 4537 326 
+Q 4544 480 4544 589 
+L 4544 1818 
+Q 4544 1978 4537 2131 
+Q 4531 2285 4524 2416 
+Q 4518 2547 4505 2649 
+Q 4493 2752 4486 2810 
+Q 4634 2778 4733 2765 
+Q 4832 2752 4941 2752 
+Q 5030 2752 5052 2707 
+Q 5075 2662 4973 2586 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-386" d="M 2739 442 
+Q 2739 205 2755 -83 
+Q 2771 -371 2803 -659 
+L 2291 -659 
+Q 2323 -371 2339 -83 
+Q 2355 205 2355 442 
+L 2355 2560 
+Q 1760 2560 1379 2544 
+Q 998 2528 774 2502 
+L 774 2950 
+Q 896 2938 1158 2928 
+Q 1421 2918 1750 2912 
+Q 2080 2906 2432 2899 
+Q 2784 2893 3078 2893 
+Q 3578 2893 3942 2896 
+Q 4307 2899 4566 2908 
+Q 4826 2918 4998 2928 
+Q 5171 2938 5286 2950 
+L 5222 1190 
+Q 5210 902 5155 726 
+Q 5101 550 4941 444 
+Q 4781 339 4489 294 
+Q 4198 250 3712 224 
+Q 3706 390 3664 486 
+Q 3622 582 3514 704 
+Q 3942 672 4198 681 
+Q 4454 691 4592 745 
+Q 4730 800 4771 905 
+Q 4813 1011 4819 1184 
+L 4864 2560 
+L 2739 2560 
+L 2739 442 
+z
+M 4006 4410 
+Q 4006 4608 4006 4733 
+Q 4006 4858 4000 4944 
+Q 3994 5030 3987 5094 
+Q 3981 5158 3968 5229 
+Q 4096 5210 4208 5200 
+Q 4320 5190 4442 5190 
+Q 4499 5190 4508 5161 
+Q 4518 5133 4467 5101 
+Q 4429 5075 4413 5017 
+Q 4397 4960 4397 4902 
+L 4397 4410 
+Q 4909 4410 5334 4419 
+Q 5760 4429 6067 4461 
+L 6067 4013 
+Q 5760 4045 5334 4057 
+Q 4909 4070 4397 4070 
+L 4397 3206 
+L 4006 3206 
+L 4006 4070 
+L 2336 4070 
+L 2336 3226 
+L 1952 3226 
+L 1952 4070 
+Q 1466 4064 1053 4051 
+Q 640 4038 333 4013 
+L 333 4461 
+Q 640 4429 1049 4419 
+Q 1459 4410 1952 4410 
+Q 1952 4691 1942 4902 
+Q 1933 5114 1914 5235 
+Q 2042 5216 2150 5206 
+Q 2259 5197 2381 5197 
+Q 2438 5197 2448 5158 
+Q 2458 5120 2406 5088 
+Q 2374 5069 2355 5008 
+Q 2336 4947 2336 4890 
+L 2336 4410 
+L 4006 4410 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-100" d="M 1075 1805 
+L 1075 320 
+L 2432 320 
+L 2432 1805 
+L 1075 1805 
+z
+M 2432 2125 
+L 2432 3616 
+L 1075 3616 
+L 1075 2125 
+L 2432 2125 
+z
+M 4365 1050 
+Q 4288 1229 4201 1427 
+Q 4115 1626 4019 1814 
+Q 3923 2003 3827 2176 
+Q 3731 2349 3642 2477 
+L 3994 2714 
+Q 4077 2573 4173 2397 
+Q 4269 2221 4365 2029 
+Q 4461 1837 4553 1638 
+Q 4646 1440 4723 1261 
+L 4365 1050 
+z
+M 3930 3706 
+Q 3878 3590 3811 3440 
+Q 3744 3290 3667 3130 
+Q 3590 2970 3500 2813 
+Q 3411 2656 3328 2522 
+Q 3232 2586 3139 2630 
+Q 3046 2675 2931 2707 
+Q 3104 2957 3235 3181 
+Q 3366 3405 3475 3673 
+Q 3584 3942 3683 4294 
+Q 3782 4646 3891 5152 
+Q 4141 5030 4358 5005 
+Q 4448 4992 4451 4950 
+Q 4454 4909 4365 4838 
+Q 4346 4826 4320 4787 
+Q 4294 4749 4259 4662 
+Q 4224 4576 4173 4429 
+Q 4122 4282 4045 4051 
+L 5062 4051 
+Q 5242 4051 5450 4067 
+Q 5658 4083 5773 4102 
+Q 5754 3955 5747 3795 
+Q 5741 3635 5728 3469 
+L 5664 205 
+Q 5664 38 5609 -102 
+Q 5555 -243 5404 -342 
+Q 5254 -442 4979 -499 
+Q 4704 -557 4256 -557 
+Q 4243 -474 4230 -413 
+Q 4218 -352 4198 -301 
+Q 4179 -250 4147 -195 
+Q 4115 -141 4064 -58 
+Q 4467 -77 4700 -64 
+Q 4934 -51 5056 29 
+Q 5178 109 5216 285 
+Q 5254 461 5254 768 
+L 5286 3706 
+L 3930 3706 
+z
+M 1325 3949 
+Q 1434 4288 1494 4621 
+Q 1555 4954 1568 5203 
+Q 1715 5152 1820 5126 
+Q 1926 5101 2074 5069 
+Q 2208 5037 2093 4922 
+Q 2022 4851 1923 4636 
+Q 1824 4422 1683 3949 
+Q 2016 3949 2329 3961 
+Q 2643 3974 2867 4000 
+Q 2842 3872 2832 3715 
+Q 2822 3558 2822 3418 
+L 2822 358 
+Q 2822 224 2822 115 
+Q 2822 6 2828 -99 
+Q 2835 -205 2844 -320 
+Q 2854 -435 2867 -576 
+L 2432 -576 
+L 2432 13 
+L 1075 13 
+L 1075 -627 
+L 627 -627 
+Q 640 -486 649 -371 
+Q 659 -256 665 -150 
+Q 672 -45 675 64 
+Q 678 173 678 307 
+L 678 3418 
+Q 678 3565 665 3721 
+Q 653 3878 634 4000 
+Q 794 3974 957 3964 
+Q 1120 3955 1325 3949 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-2e2" d="M 1830 838 
+L 4589 838 
+L 4589 1440 
+L 1830 1440 
+L 1830 838 
+z
+M 1830 1709 
+L 4589 1709 
+L 4589 2304 
+L 1830 2304 
+L 1830 1709 
+z
+M 4589 3142 
+L 1830 3142 
+L 1830 2592 
+L 4589 2592 
+L 4589 3142 
+z
+M 4589 563 
+L 1830 563 
+L 1830 -19 
+L 4589 -19 
+L 4589 563 
+z
+M 2880 4096 
+Q 2189 4090 1657 4077 
+Q 1126 4064 730 4032 
+L 730 4442 
+Q 1133 4410 1667 4394 
+Q 2202 4378 2912 4378 
+L 2931 4538 
+Q 2957 4723 2963 4905 
+Q 2970 5088 2944 5216 
+Q 3091 5190 3212 5184 
+Q 3334 5178 3462 5178 
+Q 3546 5184 3552 5139 
+Q 3558 5094 3482 5043 
+Q 3443 5018 3404 4947 
+Q 3366 4877 3347 4742 
+L 3302 4378 
+Q 4058 4378 4618 4394 
+Q 5178 4410 5594 4442 
+L 5594 4032 
+Q 5171 4064 4598 4080 
+Q 4026 4096 3264 4096 
+L 3174 3424 
+Q 3539 3424 3779 3424 
+Q 4019 3424 4211 3430 
+Q 4403 3437 4588 3443 
+Q 4774 3450 5030 3462 
+Q 5018 3392 5008 3248 
+Q 4998 3104 4995 2925 
+Q 4992 2746 4989 2554 
+Q 4986 2362 4986 2202 
+L 4986 -6 
+Q 5312 0 5584 13 
+Q 5856 26 6093 45 
+L 6093 -390 
+Q 5574 -352 4864 -333 
+Q 4154 -314 3194 -314 
+Q 2240 -314 1529 -333 
+Q 819 -352 301 -390 
+L 301 45 
+Q 544 26 825 13 
+Q 1107 0 1434 -6 
+L 1440 2240 
+Q 1440 2643 1430 2960 
+Q 1421 3277 1389 3462 
+Q 1613 3450 1763 3443 
+Q 1914 3437 2058 3433 
+Q 2202 3430 2371 3427 
+Q 2541 3424 2797 3424 
+L 2880 4096 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-2c8" d="M 1210 3578 
+Q 941 3571 761 3558 
+Q 582 3546 403 3514 
+L 403 3968 
+Q 582 3936 758 3923 
+Q 934 3910 1210 3910 
+Q 1203 4410 1180 4730 
+Q 1158 5050 1126 5190 
+Q 1274 5158 1382 5145 
+Q 1491 5133 1594 5139 
+Q 1894 5146 1638 4934 
+Q 1606 4909 1596 4825 
+Q 1587 4742 1587 4525 
+L 1587 3910 
+Q 1830 3917 1984 3926 
+Q 2138 3936 2298 3968 
+L 2298 3514 
+Q 2138 3546 1984 3558 
+Q 1830 3571 1587 3571 
+L 1587 2278 
+Q 1734 2355 1884 2441 
+Q 2035 2528 2195 2624 
+Q 2208 2509 2233 2435 
+Q 2259 2362 2317 2253 
+Q 2150 2176 1964 2086 
+Q 1779 1997 1587 1907 
+L 1587 38 
+Q 1587 -154 1548 -275 
+Q 1510 -397 1404 -470 
+Q 1299 -544 1113 -579 
+Q 928 -614 627 -627 
+Q 627 -506 585 -371 
+Q 544 -237 448 -109 
+Q 698 -160 848 -173 
+Q 998 -186 1078 -150 
+Q 1158 -115 1184 -38 
+Q 1210 38 1210 173 
+L 1210 1715 
+Q 1024 1619 848 1520 
+Q 672 1421 506 1318 
+Q 467 1466 419 1549 
+Q 371 1632 269 1741 
+Q 538 1830 768 1916 
+Q 998 2003 1210 2099 
+L 1210 3578 
+z
+M 3155 1491 
+Q 2829 1491 2547 1481 
+Q 2266 1472 2112 1453 
+L 2112 1824 
+Q 2291 1811 2617 1798 
+Q 2944 1786 3328 1786 
+Q 3437 1997 3523 2192 
+Q 3610 2387 3648 2547 
+Q 3738 2464 3853 2409 
+Q 3968 2355 4064 2336 
+Q 4160 2317 4157 2269 
+Q 4154 2221 4058 2163 
+Q 3981 2118 3907 2044 
+Q 3834 1971 3712 1786 
+L 4794 1786 
+Q 5197 1786 5565 1792 
+Q 5933 1798 6125 1824 
+L 6125 1453 
+Q 5984 1472 5753 1478 
+Q 5523 1485 5242 1491 
+Q 5126 1171 4963 915 
+Q 4800 659 4563 454 
+Q 5274 166 5914 -115 
+Q 5741 -256 5626 -480 
+Q 5363 -294 5017 -115 
+Q 4672 64 4269 230 
+Q 3923 -6 3440 -185 
+Q 2957 -365 2278 -525 
+Q 2259 -416 2195 -304 
+Q 2131 -192 2022 -115 
+Q 2573 -51 3027 70 
+Q 3482 192 3846 390 
+Q 3539 499 3235 585 
+Q 2931 672 2630 736 
+Q 2752 877 2889 1072 
+Q 3027 1267 3155 1491 
+z
+M 3526 1491 
+Q 3462 1382 3382 1241 
+Q 3302 1101 3200 928 
+Q 3443 858 3686 774 
+Q 3930 691 4173 602 
+Q 4646 960 4845 1491 
+L 3526 1491 
+z
+M 4326 2957 
+Q 4474 3149 4573 3296 
+Q 4672 3443 4739 3564 
+Q 4806 3686 4854 3804 
+Q 4902 3923 4941 4058 
+Q 5043 3981 5142 3929 
+Q 5242 3878 5325 3853 
+Q 5402 3827 5395 3772 
+Q 5389 3718 5267 3667 
+Q 5235 3654 5196 3616 
+Q 5158 3578 5091 3498 
+Q 5024 3418 4931 3286 
+Q 4838 3155 4704 2957 
+Q 5216 2970 5523 2982 
+Q 5830 2995 6016 3014 
+L 6016 2611 
+Q 5907 2624 5766 2637 
+Q 5626 2650 5411 2656 
+Q 5197 2662 4889 2665 
+Q 4582 2669 4154 2669 
+Q 3731 2669 3427 2665 
+Q 3123 2662 2908 2656 
+Q 2694 2650 2550 2637 
+Q 2406 2624 2298 2611 
+L 2298 3014 
+Q 2406 3002 2569 2992 
+Q 2733 2982 2931 2976 
+Q 3130 2970 3354 2963 
+Q 3578 2957 3808 2957 
+L 4326 2957 
+z
+M 3539 3027 
+Q 3405 3232 3251 3414 
+Q 3098 3597 2893 3763 
+L 3130 3994 
+Q 3302 3827 3472 3641 
+Q 3642 3456 3821 3245 
+L 3539 3027 
+z
+M 3891 4474 
+Q 3846 4544 3808 4601 
+Q 3770 4659 3722 4716 
+Q 3674 4774 3616 4841 
+Q 3558 4909 3482 4992 
+L 3821 5216 
+Q 3904 5094 3968 4998 
+Q 4032 4902 4086 4819 
+Q 4141 4736 4185 4653 
+Q 4230 4570 4282 4474 
+Q 4736 4474 5133 4483 
+Q 5530 4493 5773 4525 
+L 5773 4128 
+Q 5510 4160 5065 4169 
+Q 4621 4179 4134 4179 
+Q 3891 4179 3651 4176 
+Q 3411 4173 3190 4166 
+Q 2970 4160 2784 4150 
+Q 2598 4141 2470 4128 
+L 2470 4525 
+Q 2694 4499 3078 4486 
+Q 3462 4474 3891 4474 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-54f" d="M 3021 851 
+Q 2669 851 2387 844 
+Q 2106 838 1875 828 
+Q 1645 819 1459 806 
+Q 1274 794 1107 781 
+L 1107 1210 
+Q 1274 1197 1459 1184 
+Q 1645 1171 1875 1161 
+Q 2106 1152 2387 1145 
+Q 2669 1139 3021 1139 
+Q 3014 1421 3004 1571 
+Q 2995 1722 2976 1837 
+Q 3123 1818 3238 1808 
+Q 3354 1798 3462 1798 
+Q 3571 1798 3574 1756 
+Q 3578 1715 3488 1645 
+Q 3450 1613 3427 1552 
+Q 3405 1491 3405 1421 
+L 3405 1139 
+Q 3770 1139 4064 1142 
+Q 4358 1146 4595 1155 
+Q 4832 1165 5024 1177 
+Q 5216 1190 5382 1210 
+L 5382 781 
+Q 5043 813 4553 832 
+Q 4064 851 3405 851 
+L 3405 6 
+Q 3853 6 4217 12 
+Q 4582 19 4892 28 
+Q 5203 38 5468 54 
+Q 5734 70 5984 90 
+L 5984 -378 
+Q 5722 -358 5437 -345 
+Q 5152 -333 4822 -323 
+Q 4493 -314 4093 -307 
+Q 3693 -301 3200 -301 
+Q 2707 -301 2307 -307 
+Q 1907 -314 1577 -323 
+Q 1248 -333 963 -345 
+Q 678 -358 416 -378 
+L 416 90 
+Q 666 70 934 54 
+Q 1203 38 1516 28 
+Q 1830 19 2198 12 
+Q 2566 6 3021 6 
+L 3021 851 
+z
+M 5709 4934 
+Q 5626 4890 5626 4762 
+L 5626 2317 
+Q 5626 2138 5597 2013 
+Q 5568 1888 5472 1808 
+Q 5376 1728 5193 1686 
+Q 5011 1645 4698 1638 
+Q 4710 1766 4684 1862 
+Q 4659 1958 4550 2080 
+Q 4781 2035 4921 2028 
+Q 5062 2022 5139 2057 
+Q 5216 2093 5241 2166 
+Q 5267 2240 5267 2355 
+L 5267 4070 
+Q 5267 4410 5251 4698 
+Q 5235 4986 5216 5120 
+Q 5344 5088 5440 5075 
+Q 5536 5062 5658 5075 
+Q 5747 5082 5763 5027 
+Q 5779 4973 5709 4934 
+z
+M 4614 4525 
+Q 4544 4480 4544 4352 
+L 4544 3328 
+Q 4544 3142 4557 2889 
+Q 4570 2637 4589 2413 
+L 4166 2413 
+Q 4179 2528 4188 2627 
+Q 4198 2726 4201 2832 
+Q 4205 2938 4208 3056 
+Q 4211 3174 4211 3328 
+L 4211 3987 
+Q 4211 4230 4198 4400 
+Q 4186 4570 4160 4698 
+Q 4288 4666 4384 4653 
+Q 4480 4640 4582 4646 
+Q 4666 4659 4675 4614 
+Q 4685 4570 4614 4525 
+z
+M 1587 4480 
+Q 1363 4467 1180 4457 
+Q 998 4448 851 4435 
+L 851 4800 
+Q 1114 4774 1466 4761 
+Q 1818 4749 2304 4749 
+Q 2797 4749 3145 4761 
+Q 3494 4774 3757 4800 
+L 3757 4435 
+Q 3475 4467 3091 4474 
+L 3091 3456 
+Q 3251 3456 3366 3462 
+Q 3482 3469 3578 3472 
+Q 3674 3475 3760 3481 
+Q 3846 3488 3949 3501 
+L 3949 3117 
+Q 3846 3130 3760 3136 
+Q 3674 3142 3578 3148 
+Q 3482 3155 3366 3158 
+Q 3251 3162 3091 3162 
+Q 3091 2938 3094 2768 
+Q 3098 2598 3104 2460 
+Q 3110 2323 3120 2195 
+Q 3130 2067 3149 1926 
+L 2682 1926 
+Q 2701 2067 2710 2198 
+Q 2720 2330 2726 2467 
+Q 2733 2605 2736 2771 
+Q 2739 2938 2739 3162 
+L 1894 3162 
+Q 1862 2886 1798 2668 
+Q 1734 2451 1632 2265 
+Q 1530 2080 1389 1910 
+Q 1248 1741 1056 1562 
+Q 890 1734 646 1830 
+Q 838 1952 985 2077 
+Q 1133 2202 1245 2355 
+Q 1357 2509 1427 2704 
+Q 1498 2899 1536 3155 
+Q 1254 3155 1033 3145 
+Q 813 3136 621 3117 
+L 621 3501 
+Q 730 3488 822 3481 
+Q 915 3475 1020 3472 
+Q 1126 3469 1257 3462 
+Q 1389 3456 1574 3456 
+Q 1594 3667 1597 3920 
+Q 1600 4173 1587 4480 
+z
+M 2739 4480 
+Q 2554 4480 2339 4483 
+Q 2125 4486 1933 4486 
+Q 1946 4179 1942 3926 
+Q 1939 3674 1926 3456 
+L 2739 3456 
+L 2739 4480 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-209" d="M 2035 3885 
+Q 2022 3654 2012 3350 
+Q 2003 3046 1990 2656 
+L 4083 2656 
+Q 5094 2656 5626 2733 
+Q 5594 2362 5549 1882 
+Q 5504 1402 5446 800 
+Q 5408 429 5312 189 
+Q 5216 -51 4992 -204 
+Q 4768 -358 4393 -451 
+Q 4019 -544 3424 -621 
+Q 3437 -474 3373 -342 
+Q 3309 -211 3142 -64 
+Q 3546 -96 3846 -96 
+Q 4147 -96 4361 -25 
+Q 4576 45 4720 201 
+Q 4864 358 4950 636 
+Q 5037 915 5075 1328 
+Q 5114 1741 5126 2330 
+L 3110 2330 
+Q 2739 2330 2313 2310 
+Q 1888 2291 1498 2253 
+Q 1549 2579 1587 2998 
+Q 1626 3418 1645 3837 
+Q 1664 4256 1657 4624 
+Q 1651 4992 1619 5222 
+Q 1670 5203 1747 5187 
+Q 1824 5171 1907 5158 
+Q 1990 5146 2073 5139 
+Q 2157 5133 2221 5139 
+Q 2291 5146 2300 5098 
+Q 2310 5050 2240 4979 
+Q 2208 4947 2182 4896 
+Q 2157 4845 2134 4755 
+Q 2112 4666 2093 4531 
+Q 2074 4397 2061 4198 
+L 4064 4198 
+Q 4717 4198 5168 4214 
+Q 5619 4230 5946 4262 
+L 5946 3821 
+Q 5658 3846 5187 3865 
+Q 4717 3885 4064 3885 
+L 2035 3885 
+z
+M 4557 909 
+Q 4390 922 4160 931 
+Q 3930 941 3654 950 
+Q 3379 960 3078 963 
+Q 2778 966 2477 966 
+Q 2176 966 1881 963 
+Q 1587 960 1324 950 
+Q 1062 941 835 931 
+Q 608 922 448 909 
+L 448 1344 
+Q 608 1331 835 1321 
+Q 1062 1312 1324 1305 
+Q 1587 1299 1881 1296 
+Q 2176 1293 2477 1293 
+Q 2778 1293 3078 1296 
+Q 3379 1299 3654 1308 
+Q 3930 1318 4160 1331 
+Q 4390 1344 4557 1363 
+L 4557 909 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-162" d="M 3610 2912 
+Q 3834 2598 4042 2217 
+Q 4250 1837 4448 1414 
+L 4064 1216 
+Q 3942 1562 3740 1942 
+Q 3539 2323 3264 2714 
+L 3610 2912 
+z
+M 5312 3770 
+Q 5606 3770 5795 3779 
+Q 5984 3789 6170 3814 
+L 6170 3398 
+Q 5997 3411 5798 3420 
+Q 5600 3430 5312 3437 
+L 5312 70 
+Q 5312 -96 5277 -208 
+Q 5242 -320 5126 -393 
+Q 5011 -467 4800 -512 
+Q 4589 -557 4237 -589 
+Q 4224 -454 4173 -323 
+Q 4122 -192 4013 -58 
+Q 4314 -96 4493 -102 
+Q 4672 -109 4765 -73 
+Q 4858 -38 4886 42 
+Q 4915 122 4915 250 
+L 4915 3437 
+L 3917 3437 
+Q 3533 3437 3312 3427 
+Q 3091 3418 2899 3405 
+L 2899 3814 
+Q 3002 3802 3098 3792 
+Q 3194 3782 3309 3779 
+Q 3424 3776 3571 3773 
+Q 3718 3770 3917 3770 
+L 4915 3770 
+Q 4915 4365 4899 4710 
+Q 4883 5056 4858 5203 
+Q 5018 5158 5120 5145 
+Q 5222 5133 5350 5139 
+Q 5453 5146 5469 5107 
+Q 5485 5069 5414 5024 
+Q 5363 4992 5337 4915 
+Q 5312 4838 5312 4768 
+L 5312 3770 
+z
+M 1888 2304 
+Q 2074 2758 2179 3196 
+Q 2285 3635 2342 4134 
+L 1357 4134 
+Q 1139 4134 937 4128 
+Q 736 4122 538 4109 
+L 538 4512 
+Q 634 4499 736 4492 
+Q 838 4486 969 4480 
+Q 1101 4474 1277 4474 
+Q 1453 4474 1709 4474 
+Q 1939 4474 2099 4474 
+Q 2259 4474 2384 4480 
+Q 2509 4486 2601 4492 
+Q 2694 4499 2790 4512 
+Q 2707 3789 2544 3152 
+Q 2381 2515 2144 1958 
+Q 2419 1574 2665 1206 
+Q 2912 838 3098 525 
+L 2714 256 
+Q 2547 563 2352 883 
+Q 2157 1203 1939 1523 
+Q 1728 1114 1398 646 
+Q 1069 179 659 -237 
+Q 557 -128 451 -54 
+Q 346 19 230 77 
+Q 422 211 620 406 
+Q 819 602 1011 838 
+Q 1203 1075 1376 1340 
+Q 1549 1606 1690 1882 
+Q 1408 2285 1136 2637 
+Q 864 2989 640 3251 
+L 947 3494 
+Q 1158 3251 1401 2947 
+Q 1645 2643 1888 2304 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-606" d="M 3846 2214 
+Q 3782 2176 3728 2073 
+Q 3674 1971 3616 1779 
+Q 3462 1318 3292 899 
+Q 3123 480 2931 96 
+Q 2720 237 2496 256 
+Q 2662 454 2812 729 
+Q 2963 1005 3078 1309 
+Q 3194 1613 3277 1920 
+Q 3360 2227 3392 2490 
+Q 3520 2419 3613 2390 
+Q 3706 2362 3795 2355 
+Q 3904 2342 3920 2304 
+Q 3936 2266 3846 2214 
+z
+M 5811 211 
+Q 5741 422 5635 684 
+Q 5530 947 5398 1222 
+Q 5267 1498 5120 1766 
+Q 4973 2035 4819 2259 
+L 5133 2445 
+Q 5254 2266 5395 2016 
+Q 5536 1766 5677 1488 
+Q 5818 1210 5952 928 
+Q 6086 646 6195 397 
+L 5811 211 
+z
+M 4640 3168 
+Q 4589 3136 4569 3072 
+Q 4550 3008 4550 2938 
+L 4550 -19 
+Q 4550 -154 4524 -246 
+Q 4499 -339 4412 -406 
+Q 4326 -474 4156 -522 
+Q 3987 -570 3699 -608 
+Q 3686 -461 3635 -339 
+Q 3584 -218 3475 -90 
+Q 3699 -122 3840 -131 
+Q 3981 -141 4057 -115 
+Q 4134 -90 4160 -32 
+Q 4186 26 4186 128 
+L 4186 2163 
+Q 4186 2669 4166 2937 
+Q 4147 3206 4122 3334 
+Q 4346 3290 4570 3290 
+Q 4698 3296 4717 3261 
+Q 4736 3226 4640 3168 
+z
+M 3661 3840 
+Q 3571 3597 3411 3267 
+Q 3251 2938 3046 2592 
+Q 2854 2739 2630 2765 
+Q 3091 3322 3328 3914 
+Q 3565 4506 3642 5229 
+Q 3770 5178 3872 5152 
+Q 3974 5126 4109 5114 
+Q 4179 5107 4195 5065 
+Q 4211 5024 4128 4966 
+Q 4096 4941 4061 4896 
+Q 4026 4851 3984 4758 
+Q 3942 4666 3888 4518 
+Q 3834 4371 3763 4147 
+L 4813 4147 
+Q 5248 4147 5536 4156 
+Q 5824 4166 6010 4192 
+L 5542 2918 
+L 5152 3034 
+L 5491 3840 
+L 3661 3840 
+z
+M 1395 4390 
+Q 1210 4358 979 4323 
+Q 749 4288 518 4256 
+Q 474 4461 346 4640 
+Q 966 4653 1513 4761 
+Q 2061 4870 2458 5043 
+Q 2522 4902 2675 4774 
+Q 2778 4691 2752 4636 
+Q 2726 4582 2598 4608 
+Q 2554 4614 2493 4611 
+Q 2432 4608 2336 4595 
+Q 2240 4582 2099 4550 
+Q 1958 4518 1760 4474 
+L 1760 3315 
+Q 2067 3322 2288 3334 
+Q 2509 3347 2688 3366 
+L 2688 2976 
+Q 2509 2995 2288 3008 
+Q 2067 3021 1760 3021 
+L 1760 2739 
+Q 2067 2470 2329 2204 
+Q 2592 1939 2784 1715 
+L 2451 1427 
+Q 2336 1632 2163 1862 
+Q 1990 2093 1760 2355 
+L 1760 480 
+Q 1760 243 1773 -45 
+Q 1786 -333 1811 -621 
+L 1344 -621 
+Q 1370 -333 1382 -45 
+Q 1395 243 1395 480 
+L 1395 2272 
+Q 1222 1818 1036 1421 
+Q 851 1024 608 595 
+Q 429 755 198 813 
+Q 390 1056 553 1305 
+Q 717 1555 861 1824 
+Q 1005 2093 1136 2387 
+Q 1267 2682 1395 3008 
+L 1395 3027 
+Q 1018 3027 755 3014 
+Q 493 3002 288 2976 
+L 288 3366 
+Q 493 3341 755 3328 
+Q 1018 3315 1395 3315 
+L 1395 4390 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-603" d="M 4979 2963 
+Q 5203 2963 5372 2966 
+Q 5542 2970 5680 2973 
+Q 5818 2976 5933 2982 
+Q 6048 2989 6163 3002 
+L 6163 2598 
+Q 5958 2618 5728 2627 
+Q 5498 2637 5133 2637 
+L 5133 525 
+Q 5133 237 5139 -28 
+Q 5146 -294 5171 -570 
+L 4704 -570 
+Q 4723 -294 4732 -28 
+Q 4742 237 4742 525 
+L 4742 2637 
+L 3507 2637 
+Q 3501 2035 3449 1590 
+Q 3398 1146 3286 784 
+Q 3174 422 2992 115 
+Q 2810 -192 2541 -518 
+Q 2451 -429 2339 -361 
+Q 2227 -294 2080 -269 
+Q 2374 -19 2576 256 
+Q 2778 531 2899 886 
+Q 3021 1242 3075 1709 
+Q 3130 2176 3136 2822 
+Q 3142 3501 3123 3936 
+Q 3104 4371 3072 4608 
+Q 3430 4582 3782 4595 
+Q 4134 4608 4464 4649 
+Q 4794 4691 5094 4761 
+Q 5395 4832 5651 4922 
+Q 5722 4800 5786 4720 
+Q 5850 4640 5939 4557 
+Q 6029 4480 6006 4425 
+Q 5984 4371 5862 4397 
+Q 5741 4422 5558 4416 
+Q 5376 4410 5094 4378 
+Q 4934 4358 4726 4336 
+Q 4518 4314 4297 4294 
+Q 4077 4275 3869 4262 
+Q 3661 4250 3507 4243 
+L 3507 2963 
+L 4979 2963 
+z
+M 1446 3616 
+Q 1293 3616 1133 3609 
+Q 973 3603 825 3596 
+Q 678 3590 553 3580 
+Q 429 3571 346 3558 
+L 346 3981 
+Q 429 3968 553 3958 
+Q 678 3949 825 3942 
+Q 973 3936 1133 3929 
+Q 1293 3923 1446 3923 
+Q 1440 4448 1417 4761 
+Q 1395 5075 1363 5222 
+Q 1510 5190 1628 5184 
+Q 1747 5178 1837 5184 
+Q 2003 5190 2019 5148 
+Q 2035 5107 1933 5024 
+Q 1830 4941 1830 4774 
+L 1830 3923 
+Q 2112 3930 2371 3942 
+Q 2630 3955 2778 3981 
+L 2778 3558 
+Q 2630 3584 2371 3597 
+Q 2112 3610 1830 3616 
+L 1830 2374 
+Q 2234 2560 2733 2835 
+Q 2746 2707 2762 2617 
+Q 2778 2528 2810 2438 
+Q 2598 2349 2348 2240 
+Q 2099 2131 1830 2016 
+L 1830 173 
+Q 1830 -32 1792 -169 
+Q 1754 -307 1629 -390 
+Q 1504 -474 1270 -512 
+Q 1037 -550 646 -550 
+Q 646 -384 614 -269 
+Q 582 -154 467 -26 
+Q 781 -83 976 -83 
+Q 1171 -83 1273 -38 
+Q 1376 6 1411 96 
+Q 1446 186 1446 320 
+L 1446 1843 
+Q 1190 1728 944 1616 
+Q 698 1504 474 1395 
+Q 435 1523 387 1616 
+Q 339 1709 237 1818 
+Q 602 1920 886 2013 
+Q 1171 2106 1446 2214 
+L 1446 3616 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-10c1" d="M 1549 1293 
+Q 1549 1350 1549 1433 
+Q 1549 1517 1536 1587 
+Q 1670 1581 1827 1574 
+Q 1984 1568 2185 1565 
+Q 2387 1562 2643 1562 
+Q 2899 1562 3226 1562 
+Q 3565 1562 3821 1562 
+Q 4077 1562 4278 1565 
+Q 4480 1568 4633 1574 
+Q 4787 1581 4922 1587 
+Q 4915 1517 4915 1433 
+Q 4915 1350 4915 1293 
+L 4915 -173 
+Q 5158 -173 5379 -163 
+Q 5600 -154 5824 -122 
+L 5824 -493 
+Q 5670 -486 5504 -480 
+Q 5338 -474 5059 -470 
+Q 4781 -467 4352 -467 
+Q 3923 -467 3245 -467 
+Q 2573 -467 2128 -467 
+Q 1683 -467 1395 -473 
+Q 1107 -480 928 -486 
+Q 749 -493 608 -499 
+L 608 -154 
+Q 832 -166 1069 -169 
+Q 1306 -173 1549 -179 
+L 1549 1293 
+z
+M 1926 -179 
+L 4550 -179 
+L 4550 134 
+L 1926 134 
+L 1926 -179 
+z
+M 1926 717 
+L 1926 378 
+L 4550 378 
+L 4550 717 
+L 1926 717 
+z
+M 4550 960 
+L 4550 1318 
+L 1926 1318 
+L 1926 960 
+L 4550 960 
+z
+M 2022 2874 
+Q 2182 2976 2316 3085 
+Q 2451 3194 2547 3302 
+Q 2061 3302 1731 3302 
+Q 1402 3302 1178 3296 
+Q 954 3290 803 3283 
+Q 653 3277 531 3270 
+L 531 3584 
+Q 653 3571 758 3561 
+Q 864 3552 1001 3549 
+Q 1139 3546 1337 3542 
+Q 1536 3539 1856 3539 
+Q 2157 3539 2355 3539 
+Q 2554 3539 2694 3545 
+Q 2835 3552 2944 3561 
+Q 3053 3571 3181 3584 
+Q 2906 3149 2323 2758 
+Q 2496 2682 2669 2608 
+Q 2842 2534 3008 2464 
+L 2790 2195 
+Q 2464 2426 2061 2592 
+Q 1837 2464 1587 2349 
+Q 1338 2234 1050 2125 
+Q 1427 2112 2048 2109 
+Q 2669 2106 3469 2106 
+Q 3443 2202 3395 2253 
+Q 3347 2304 3245 2355 
+Q 3910 2464 4410 2726 
+Q 4243 2803 4067 2873 
+Q 3891 2944 3686 3014 
+L 3808 3213 
+Q 4038 3142 4259 3065 
+Q 4480 2989 4685 2899 
+Q 4934 3085 5101 3296 
+Q 4390 3315 3958 3305 
+Q 3526 3296 3270 3270 
+L 3270 3578 
+Q 3546 3558 3853 3548 
+Q 4160 3539 4486 3539 
+Q 5146 3539 5696 3578 
+Q 5530 3334 5350 3142 
+Q 5171 2950 4966 2784 
+Q 5139 2707 5302 2627 
+Q 5466 2547 5613 2464 
+L 5370 2182 
+Q 5203 2298 5040 2400 
+Q 4877 2502 4691 2592 
+Q 4480 2458 4227 2339 
+Q 3974 2221 3661 2106 
+Q 4128 2106 4477 2109 
+Q 4826 2112 5091 2115 
+Q 5357 2118 5552 2124 
+Q 5747 2131 5907 2144 
+L 5907 1133 
+L 5523 1133 
+L 5523 1850 
+L 870 1850 
+L 870 992 
+L 486 992 
+L 486 2144 
+Q 563 2138 649 2134 
+Q 736 2131 832 2131 
+Q 800 2189 755 2246 
+Q 710 2304 621 2368 
+Q 890 2400 1181 2493 
+Q 1472 2586 1741 2720 
+Q 1555 2790 1363 2857 
+Q 1171 2925 973 2995 
+L 1056 3238 
+Q 1280 3162 1526 3072 
+Q 1773 2982 2022 2874 
+z
+M 3379 4314 
+Q 3731 4442 4122 4653 
+L 2784 4653 
+Q 2349 4653 2019 4637 
+Q 1690 4621 1363 4589 
+L 1363 4954 
+Q 1651 4934 2131 4924 
+Q 2611 4915 3226 4915 
+Q 4422 4915 5114 4954 
+Q 4973 4845 4841 4749 
+Q 4710 4653 4560 4563 
+Q 4410 4474 4237 4387 
+Q 4064 4301 3846 4205 
+Q 4179 4128 4508 4045 
+Q 4838 3962 5165 3872 
+L 5005 3565 
+Q 4698 3693 4310 3814 
+Q 3923 3936 3456 4051 
+Q 3046 3904 2534 3811 
+Q 2022 3718 1325 3686 
+Q 1299 3802 1241 3878 
+Q 1184 3955 1075 4019 
+Q 1632 4006 2077 4038 
+Q 2522 4070 2925 4179 
+Q 2694 4230 2448 4275 
+Q 2202 4320 1946 4365 
+L 2054 4614 
+Q 2394 4544 2723 4470 
+Q 3053 4397 3379 4314 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#STHeitiTC-Light-1b"/>
+     <use xlink:href="#STHeitiTC-Light-f" transform="translate(55.40625 0)"/>
+     <use xlink:href="#STHeitiTC-Light-13" transform="translate(88.609375 0)"/>
+     <use xlink:href="#STHeitiTC-Light-1a" transform="translate(144.015625 0)"/>
+     <use xlink:href="#STHeitiTC-Light-ca30" transform="translate(199.421875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-2d7" transform="translate(299.421875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-cdb" transform="translate(399.421875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-386" transform="translate(499.421875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-100" transform="translate(599.421875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-2e2" transform="translate(699.421875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-2c8" transform="translate(799.421875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-54f" transform="translate(899.421875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-209" transform="translate(999.421875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-162" transform="translate(1099.421875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-606" transform="translate(1199.421875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-603" transform="translate(1299.421875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-10c1" transform="translate(1399.421875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-54f" transform="translate(1499.421875 0)"/>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- 直接型：每个延迟样本独立加权，再相加 -->
+    <g style="fill: #17324d" transform="translate(234 58.644) scale(0.12 -0.12)">
+     <defs>
+      <path id="STHeitiTC-Light-1b2" d="M 3520 774 
+Q 3450 851 3331 950 
+Q 3213 1050 3078 1155 
+Q 2944 1261 2803 1357 
+Q 2662 1453 2541 1530 
+L 2746 1798 
+Q 2848 1734 2992 1641 
+Q 3136 1549 3280 1446 
+Q 3424 1344 3555 1245 
+Q 3686 1146 3776 1069 
+L 3520 774 
+z
+M 3507 2272 
+Q 3450 2336 3334 2435 
+Q 3219 2534 3091 2640 
+Q 2963 2746 2835 2842 
+Q 2707 2938 2618 2995 
+L 2848 3258 
+Q 2944 3200 3069 3107 
+Q 3194 3014 3322 2915 
+Q 3450 2816 3568 2717 
+Q 3686 2618 3763 2541 
+L 3507 2272 
+z
+M 1702 1888 
+L 1619 672 
+L 4710 672 
+L 4781 1888 
+L 1702 1888 
+z
+M 4794 2208 
+L 4858 3302 
+L 1798 3302 
+L 1722 2208 
+L 4794 2208 
+z
+M 1446 3648 
+Q 1670 3635 1852 3632 
+Q 2035 3629 2233 3622 
+Q 2432 3616 2678 3616 
+Q 2925 3616 3283 3616 
+Q 3693 3616 3987 3619 
+Q 4282 3622 4506 3625 
+Q 4730 3629 4902 3635 
+Q 5075 3642 5248 3654 
+L 5171 2208 
+Q 5517 2214 5712 2224 
+Q 5907 2234 6061 2253 
+L 6061 1856 
+Q 5907 1875 5705 1884 
+Q 5504 1894 5152 1888 
+L 5088 691 
+Q 5318 710 5459 729 
+Q 5600 749 5677 774 
+L 5677 288 
+Q 5587 307 5443 320 
+Q 5299 333 5062 346 
+Q 5037 38 4982 -141 
+Q 4928 -320 4803 -419 
+Q 4678 -518 4460 -566 
+Q 4243 -614 3898 -653 
+Q 3891 -525 3840 -406 
+Q 3789 -288 3699 -160 
+Q 3974 -186 4153 -182 
+Q 4333 -179 4445 -124 
+Q 4557 -70 4611 45 
+Q 4666 160 4685 365 
+L 2707 365 
+Q 2285 365 1888 349 
+Q 1491 333 1222 301 
+L 1331 1888 
+Q 928 1894 717 1884 
+Q 506 1875 378 1862 
+L 378 2253 
+Q 506 2240 752 2227 
+Q 998 2214 1350 2214 
+L 1446 3648 
+z
+M 1702 4230 
+Q 1594 4051 1488 3891 
+Q 1382 3731 1270 3577 
+Q 1158 3424 1033 3267 
+Q 909 3110 762 2938 
+Q 678 3059 582 3126 
+Q 486 3194 339 3232 
+Q 595 3411 822 3660 
+Q 1050 3910 1238 4192 
+Q 1427 4474 1568 4765 
+Q 1709 5056 1792 5306 
+Q 1901 5216 2006 5174 
+Q 2112 5133 2266 5101 
+Q 2336 5088 2336 5043 
+Q 2336 4998 2259 4966 
+Q 2189 4941 2109 4848 
+Q 2029 4755 1901 4557 
+L 4800 4557 
+Q 5082 4557 5318 4569 
+Q 5555 4582 5734 4602 
+L 5734 4192 
+Q 5555 4211 5328 4220 
+Q 5101 4230 4794 4230 
+L 1702 4230 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-10b" d="M 3475 3072 
+Q 3424 3040 3405 2928 
+Q 3386 2816 3386 2573 
+L 3386 557 
+Q 3386 442 3389 291 
+Q 3392 141 3401 -22 
+Q 3411 -186 3424 -352 
+Q 3437 -518 3450 -653 
+L 2918 -653 
+Q 2931 -531 2940 -371 
+Q 2950 -211 2960 -41 
+Q 2970 128 2973 285 
+Q 2976 442 2976 557 
+L 2976 2240 
+Q 2976 2566 2963 2844 
+Q 2950 3123 2918 3264 
+Q 3213 3187 3430 3200 
+Q 3546 3206 3558 3168 
+Q 3571 3130 3475 3072 
+z
+M 3194 4525 
+Q 2970 4154 2662 3818 
+Q 2355 3482 2012 3184 
+Q 1670 2886 1312 2636 
+Q 954 2387 627 2189 
+Q 557 2291 486 2358 
+Q 416 2426 288 2534 
+Q 896 2803 1465 3212 
+Q 2035 3622 2464 4166 
+Q 2682 4442 2829 4698 
+Q 2976 4954 3091 5280 
+Q 3206 5229 3305 5184 
+Q 3405 5139 3494 5088 
+Q 3584 5037 3577 4992 
+Q 3571 4947 3494 4922 
+Q 3430 4902 3347 4781 
+Q 3654 4435 3904 4176 
+Q 4154 3917 4374 3718 
+Q 4595 3520 4793 3373 
+Q 4992 3226 5197 3104 
+Q 5402 2982 5622 2880 
+Q 5843 2778 6106 2675 
+Q 6010 2573 5949 2486 
+Q 5888 2400 5818 2278 
+Q 5440 2483 5107 2704 
+Q 4774 2925 4457 3190 
+Q 4141 3456 3833 3782 
+Q 3526 4109 3194 4525 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-a62" d="M 4070 4384 
+Q 3718 4346 3433 4326 
+Q 3149 4307 2835 4294 
+Q 2867 4397 2844 4473 
+Q 2822 4550 2733 4678 
+Q 3245 4659 3654 4678 
+Q 4064 4698 4393 4742 
+Q 4723 4787 4979 4857 
+Q 5235 4928 5446 5011 
+Q 5523 4851 5577 4777 
+Q 5632 4704 5709 4634 
+Q 5766 4582 5731 4531 
+Q 5696 4480 5600 4499 
+Q 5478 4525 5286 4518 
+Q 5094 4512 4806 4474 
+Q 4704 4461 4614 4451 
+Q 4525 4442 4435 4429 
+L 4435 3046 
+Q 4704 3046 4893 3049 
+Q 5082 3053 5213 3056 
+Q 5344 3059 5433 3065 
+Q 5523 3072 5600 3085 
+L 5600 2701 
+Q 5523 2707 5433 2713 
+Q 5344 2720 5216 2726 
+Q 5088 2733 4899 2733 
+Q 4710 2733 4435 2733 
+L 4435 1165 
+Q 4595 1165 4771 1171 
+Q 4947 1178 5110 1187 
+Q 5274 1197 5411 1203 
+Q 5549 1210 5638 1222 
+L 5638 787 
+Q 5389 813 4995 825 
+Q 4602 838 4051 838 
+Q 3654 838 3417 864 
+Q 3181 890 3053 950 
+Q 2925 1011 2886 1113 
+Q 2848 1216 2848 1363 
+L 2848 2822 
+Q 2848 2982 2845 3094 
+Q 2842 3206 2838 3286 
+Q 2835 3366 2825 3430 
+Q 2816 3494 2803 3565 
+Q 2957 3539 3049 3532 
+Q 3142 3526 3283 3539 
+Q 3373 3546 3382 3501 
+Q 3392 3456 3322 3418 
+Q 3251 3373 3222 3302 
+Q 3194 3232 3194 3142 
+L 3200 1581 
+Q 3200 1446 3219 1363 
+Q 3238 1280 3324 1238 
+Q 3411 1197 3587 1181 
+Q 3763 1165 4070 1165 
+L 4070 4384 
+z
+M 1555 422 
+Q 1370 179 1165 -35 
+Q 960 -250 666 -499 
+Q 576 -371 477 -304 
+Q 378 -237 256 -198 
+Q 589 -26 829 176 
+Q 1069 378 1280 666 
+Q 1101 858 912 1149 
+Q 723 1440 595 1722 
+L 909 1875 
+Q 947 1773 1011 1651 
+Q 1075 1530 1152 1405 
+Q 1229 1280 1312 1165 
+Q 1395 1050 1472 966 
+Q 1856 1626 1933 2554 
+L 1370 2554 
+Q 1126 2554 953 2525 
+Q 781 2496 634 2413 
+Q 614 2522 582 2605 
+Q 550 2688 480 2784 
+Q 627 2822 739 2873 
+Q 851 2925 934 2989 
+Q 1018 3053 1085 3136 
+Q 1152 3219 1210 3328 
+L 1760 4435 
+L 1139 4435 
+Q 986 4435 797 4428 
+Q 608 4422 416 4403 
+L 416 4755 
+Q 621 4742 883 4739 
+Q 1146 4736 1434 4736 
+Q 1728 4736 1945 4739 
+Q 2163 4742 2368 4755 
+L 1357 2829 
+L 1952 2829 
+Q 2061 2829 2195 2841 
+Q 2330 2854 2400 2867 
+Q 2291 2157 2144 1645 
+Q 1997 1133 1760 736 
+Q 2099 506 2464 358 
+Q 2829 211 3325 140 
+Q 3821 70 4499 76 
+Q 5178 83 6144 160 
+Q 6003 38 5968 -80 
+Q 5933 -198 5965 -384 
+Q 5114 -422 4445 -393 
+Q 3776 -365 3248 -265 
+Q 2720 -166 2307 6 
+Q 1894 179 1555 422 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-a26" d="M 4966 4499 
+L 2970 4499 
+L 2970 3098 
+L 4966 3098 
+L 4966 4499 
+z
+M 2970 2790 
+Q 2963 2438 2931 2140 
+Q 2899 1843 2812 1568 
+Q 2726 1293 2582 1024 
+Q 2438 755 2214 461 
+Q 2029 653 1805 742 
+Q 2074 998 2237 1244 
+Q 2400 1491 2480 1811 
+Q 2560 2131 2582 2579 
+Q 2605 3027 2598 3686 
+Q 2598 3878 2592 4064 
+Q 2586 4250 2579 4410 
+Q 2573 4570 2563 4688 
+Q 2554 4806 2547 4864 
+Q 2650 4851 2762 4838 
+Q 2874 4826 3034 4819 
+Q 3194 4813 3421 4809 
+Q 3648 4806 3987 4806 
+Q 4333 4806 4563 4809 
+Q 4794 4813 4947 4819 
+Q 5101 4826 5200 4835 
+Q 5299 4845 5389 4864 
+Q 5370 4755 5360 4553 
+Q 5350 4352 5350 4128 
+L 5350 3437 
+Q 5350 3251 5360 3084 
+Q 5370 2918 5395 2733 
+Q 5210 2765 5011 2777 
+Q 4813 2790 4525 2790 
+L 2970 2790 
+z
+M 1267 2720 
+Q 864 2720 646 2710 
+Q 429 2701 307 2688 
+L 307 3091 
+Q 614 3053 1056 3053 
+Q 1229 3053 1395 3062 
+Q 1562 3072 1696 3098 
+Q 1670 2931 1660 2761 
+Q 1651 2592 1651 2336 
+L 1651 608 
+Q 1722 576 1834 505 
+Q 1946 435 2131 314 
+Q 2259 230 2406 166 
+Q 2554 102 2758 64 
+Q 2963 26 3248 6 
+Q 3533 -13 3933 -9 
+Q 4333 -6 4870 22 
+Q 5408 51 6118 102 
+Q 6010 -19 5965 -131 
+Q 5920 -243 5901 -378 
+Q 5139 -390 4576 -390 
+Q 4013 -390 3606 -377 
+Q 3200 -365 2928 -336 
+Q 2656 -307 2470 -262 
+Q 2285 -218 2163 -154 
+Q 2042 -90 1939 -6 
+Q 1754 147 1603 214 
+Q 1453 282 1305 253 
+Q 1158 224 998 80 
+Q 838 -64 634 -333 
+Q 557 -218 473 -138 
+Q 390 -58 282 -6 
+Q 621 301 861 445 
+Q 1101 589 1267 640 
+L 1267 2720 
+z
+M 1434 3603 
+Q 1286 3923 1104 4201 
+Q 922 4480 691 4768 
+L 998 4998 
+Q 1235 4723 1446 4422 
+Q 1658 4122 1805 3834 
+L 1434 3603 
+z
+M 5523 570 
+Q 5133 1030 4729 1392 
+Q 4326 1754 3840 2099 
+L 4115 2387 
+Q 4614 2016 5036 1661 
+Q 5459 1306 5875 896 
+L 5523 570 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-19f" d="M 1798 3923 
+Q 2061 3923 2291 3936 
+Q 2522 3949 2669 3974 
+L 2669 3552 
+Q 2522 3578 2291 3590 
+Q 2061 3603 1798 3603 
+L 1798 3104 
+Q 1971 2944 2105 2819 
+Q 2240 2694 2349 2588 
+Q 2458 2483 2554 2380 
+Q 2650 2278 2746 2170 
+L 2400 1907 
+Q 2330 2022 2272 2108 
+Q 2214 2195 2147 2278 
+Q 2080 2362 2000 2451 
+Q 1920 2541 1798 2662 
+L 1798 538 
+Q 1798 333 1801 179 
+Q 1805 26 1811 -108 
+Q 1818 -243 1827 -377 
+Q 1837 -512 1850 -666 
+L 1370 -666 
+Q 1382 -512 1392 -377 
+Q 1402 -243 1408 -105 
+Q 1414 32 1417 185 
+Q 1421 339 1421 538 
+L 1421 2643 
+Q 1248 2125 1046 1702 
+Q 845 1280 646 992 
+Q 557 1094 461 1139 
+Q 365 1184 192 1197 
+Q 346 1350 522 1600 
+Q 698 1850 870 2147 
+Q 1043 2445 1187 2768 
+Q 1331 3091 1421 3398 
+L 1421 3603 
+Q 1184 3603 1021 3600 
+Q 858 3597 736 3590 
+Q 614 3584 524 3574 
+Q 435 3565 352 3552 
+L 352 3974 
+Q 435 3962 528 3952 
+Q 621 3942 739 3936 
+Q 858 3930 1024 3926 
+Q 1190 3923 1421 3923 
+Q 1421 4211 1417 4425 
+Q 1414 4640 1404 4800 
+Q 1395 4960 1385 5078 
+Q 1376 5197 1357 5293 
+Q 1478 5261 1612 5248 
+Q 1747 5235 1856 5235 
+Q 1952 5235 1961 5200 
+Q 1971 5165 1894 5075 
+Q 1843 5011 1820 4902 
+Q 1798 4794 1798 4646 
+L 1798 3923 
+z
+M 4454 4045 
+Q 4634 4294 4790 4604 
+Q 4947 4915 5056 5280 
+Q 5190 5190 5270 5155 
+Q 5350 5120 5472 5094 
+Q 5581 5075 5577 4995 
+Q 5574 4915 5472 4883 
+Q 5408 4864 5334 4771 
+Q 5261 4678 5139 4486 
+Q 5050 4339 4992 4256 
+Q 4934 4173 4845 4045 
+Q 5242 4045 5510 4061 
+Q 5779 4077 5984 4109 
+L 5984 3693 
+Q 5734 3725 5363 3741 
+Q 4992 3757 4538 3757 
+L 4538 2758 
+Q 4947 2758 5222 2774 
+Q 5498 2790 5664 2822 
+L 5664 2406 
+Q 5498 2438 5222 2454 
+Q 4947 2470 4538 2470 
+L 4538 1408 
+Q 4864 1408 5113 1411 
+Q 5363 1414 5558 1424 
+Q 5754 1434 5910 1443 
+Q 6067 1453 6208 1472 
+L 6208 1043 
+Q 6067 1062 5910 1072 
+Q 5754 1082 5558 1091 
+Q 5363 1101 5113 1104 
+Q 4864 1107 4538 1107 
+L 4538 474 
+Q 4538 237 4550 -51 
+Q 4563 -339 4595 -627 
+L 4090 -627 
+Q 4122 -339 4134 -51 
+Q 4147 237 4147 474 
+L 4147 1107 
+Q 3533 1107 3149 1091 
+Q 2765 1075 2496 1043 
+L 2496 1472 
+Q 2765 1440 3155 1424 
+Q 3546 1408 4147 1408 
+L 4147 2470 
+Q 3725 2470 3478 2454 
+Q 3232 2438 3053 2406 
+L 3053 2822 
+Q 3232 2790 3488 2774 
+Q 3744 2758 4147 2758 
+L 4147 3757 
+Q 3878 3757 3680 3753 
+Q 3482 3750 3325 3740 
+Q 3168 3731 3043 3718 
+Q 2918 3706 2803 3693 
+L 2803 4109 
+Q 2938 4090 3082 4080 
+Q 3226 4070 3414 4060 
+Q 3603 4051 3852 4048 
+Q 4102 4045 4454 4045 
+z
+M 3834 4128 
+Q 3680 4358 3520 4534 
+Q 3360 4710 3117 4922 
+L 3366 5171 
+Q 3610 4973 3792 4787 
+Q 3974 4602 4160 4371 
+L 3834 4128 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-1d5" d="M 2886 3462 
+Q 2650 2592 2096 1817 
+Q 1542 1043 678 358 
+Q 518 576 275 666 
+Q 666 896 1021 1206 
+Q 1376 1517 1670 1878 
+Q 1965 2240 2195 2640 
+Q 2426 3040 2579 3462 
+Q 2208 3462 1920 3462 
+Q 1632 3462 1395 3456 
+Q 1158 3450 966 3443 
+Q 774 3437 595 3430 
+L 595 3821 
+Q 800 3808 1024 3798 
+Q 1248 3789 1533 3785 
+Q 1818 3782 2179 3779 
+Q 2541 3776 3021 3776 
+Q 3021 4115 3017 4342 
+Q 3014 4570 3011 4730 
+Q 3008 4890 2998 4998 
+Q 2989 5107 2976 5203 
+Q 3104 5171 3225 5155 
+Q 3347 5139 3437 5139 
+Q 3680 5139 3482 4973 
+Q 3430 4922 3411 4749 
+Q 3392 4576 3392 4218 
+L 3392 3776 
+Q 4269 3776 4832 3785 
+Q 5395 3795 5792 3821 
+L 5792 3430 
+Q 5446 3450 4982 3456 
+Q 4518 3462 3834 3462 
+Q 4166 2592 4732 1910 
+Q 5299 1229 6125 813 
+Q 6016 755 5910 649 
+Q 5805 544 5728 429 
+Q 5306 704 4960 1046 
+Q 4614 1389 4339 1782 
+Q 4064 2176 3859 2601 
+Q 3654 3027 3520 3462 
+L 3392 3462 
+L 3392 1062 
+Q 3834 1069 4147 1081 
+Q 4461 1094 4704 1126 
+L 4704 691 
+Q 4461 723 4147 736 
+Q 3834 749 3392 755 
+Q 3398 448 3414 102 
+Q 3430 -243 3456 -608 
+L 2963 -608 
+Q 2989 -250 3001 99 
+Q 3014 448 3021 755 
+Q 2586 749 2278 736 
+Q 1971 723 1728 691 
+L 1728 1126 
+Q 1971 1094 2278 1081 
+Q 2586 1069 3021 1062 
+L 3021 3462 
+L 2886 3462 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-45b" d="M 1427 3648 
+Q 1203 3456 969 3270 
+Q 736 3085 538 2950 
+Q 486 3053 403 3129 
+Q 320 3206 218 3258 
+Q 749 3514 1248 3936 
+Q 832 4486 442 4634 
+L 685 4934 
+Q 787 4877 908 4781 
+Q 1030 4685 1148 4582 
+Q 1267 4480 1369 4377 
+Q 1472 4275 1530 4198 
+Q 1696 4365 1846 4553 
+Q 1997 4742 2125 4947 
+Q 2246 4851 2332 4793 
+Q 2419 4736 2509 4691 
+Q 2579 4659 2579 4614 
+Q 2579 4570 2490 4563 
+Q 2413 4557 2307 4496 
+Q 2202 4435 2112 4326 
+Q 1958 4141 1715 3910 
+Q 1875 3629 1974 3305 
+Q 2074 2982 2122 2598 
+Q 2170 2214 2176 1760 
+Q 2182 1306 2157 768 
+Q 2138 403 2064 169 
+Q 1990 -64 1846 -208 
+Q 1702 -352 1481 -422 
+Q 1261 -493 960 -531 
+Q 947 -390 896 -268 
+Q 845 -147 723 -6 
+Q 1011 -38 1206 -25 
+Q 1402 -13 1520 86 
+Q 1638 186 1699 397 
+Q 1760 608 1792 966 
+Q 1824 1331 1821 1673 
+Q 1818 2016 1786 2330 
+Q 1523 1971 1203 1638 
+Q 883 1306 538 1018 
+Q 493 1126 419 1225 
+Q 346 1325 256 1389 
+Q 640 1613 1027 1968 
+Q 1414 2323 1709 2803 
+Q 1613 3290 1427 3648 
+z
+M 3040 1171 
+L 2630 1171 
+Q 2650 1357 2656 1539 
+Q 2662 1722 2662 1882 
+L 2662 3494 
+Q 2662 3667 2656 3827 
+Q 2650 3987 2637 4051 
+Q 2714 4045 2858 4038 
+Q 3002 4032 3184 4025 
+Q 3366 4019 3577 4016 
+Q 3789 4013 4006 4013 
+Q 4006 4250 4006 4426 
+Q 4006 4602 4000 4742 
+Q 3994 4883 3987 4995 
+Q 3981 5107 3974 5216 
+Q 4115 5190 4233 5180 
+Q 4352 5171 4480 5178 
+Q 4563 5184 4576 5133 
+Q 4589 5082 4506 5043 
+Q 4448 5011 4422 4928 
+Q 4397 4845 4397 4736 
+L 4397 4013 
+Q 4858 4013 5235 4022 
+Q 5613 4032 5760 4051 
+Q 5747 3968 5744 3814 
+Q 5741 3661 5741 3494 
+L 5741 2157 
+Q 5741 1958 5741 1827 
+Q 5741 1696 5744 1603 
+Q 5747 1510 5750 1443 
+Q 5754 1376 5760 1312 
+L 5357 1312 
+L 5357 1664 
+L 4397 1664 
+L 4397 224 
+L 5421 314 
+Q 5331 467 5228 617 
+Q 5126 768 4998 928 
+L 5331 1107 
+Q 5600 730 5798 381 
+Q 5997 32 6176 -352 
+L 5792 -538 
+Q 5683 -237 5574 13 
+L 3942 -160 
+Q 3629 -192 3405 -221 
+Q 3181 -250 3014 -272 
+Q 2848 -294 2723 -316 
+Q 2598 -339 2483 -365 
+Q 2470 -230 2441 -112 
+Q 2413 6 2342 141 
+Q 2502 128 2662 128 
+Q 2822 128 3017 131 
+Q 3213 134 3453 150 
+Q 3693 166 4006 192 
+L 4006 1664 
+L 3040 1664 
+L 3040 1171 
+z
+M 3040 3680 
+L 3040 1990 
+L 4006 1990 
+L 4006 3680 
+L 3040 3680 
+z
+M 5357 3680 
+L 4397 3680 
+L 4397 1990 
+L 5357 1990 
+L 5357 3680 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-4d0" d="M 3501 288 
+Q 3686 678 3862 1094 
+Q 4038 1510 4182 1910 
+Q 4326 2310 4422 2662 
+Q 4518 3014 4550 3277 
+Q 4710 3174 4819 3129 
+Q 4928 3085 5043 3072 
+Q 5146 3059 5155 3004 
+Q 5165 2950 5056 2886 
+Q 5024 2867 4957 2774 
+Q 4890 2682 4774 2406 
+Q 4691 2208 4604 2000 
+Q 4518 1792 4412 1542 
+Q 4307 1293 4179 989 
+Q 4051 685 3885 288 
+Q 4307 288 4624 291 
+Q 4941 294 5187 300 
+Q 5434 307 5619 316 
+Q 5805 326 5958 339 
+L 5958 -122 
+Q 5786 -102 5590 -89 
+Q 5395 -77 5094 -67 
+Q 4794 -58 4339 -54 
+Q 3885 -51 3194 -51 
+Q 2502 -51 2051 -54 
+Q 1600 -58 1296 -67 
+Q 992 -77 800 -89 
+Q 608 -102 435 -122 
+L 435 352 
+Q 608 339 841 323 
+Q 1075 307 1344 297 
+Q 1613 288 1897 285 
+Q 2182 282 2458 282 
+L 3501 288 
+z
+M 3418 4006 
+Q 3859 4006 4195 4012 
+Q 4531 4019 4787 4025 
+Q 5043 4032 5228 4045 
+Q 5414 4058 5555 4070 
+L 5555 3616 
+Q 5402 3635 5200 3648 
+Q 4998 3661 4713 3670 
+Q 4429 3680 4045 3683 
+Q 3661 3686 3149 3686 
+Q 2637 3686 2272 3683 
+Q 1907 3680 1641 3670 
+Q 1376 3661 1193 3648 
+Q 1011 3635 858 3616 
+L 858 4070 
+Q 1005 4058 1184 4045 
+Q 1363 4032 1616 4022 
+Q 1869 4013 2214 4009 
+Q 2560 4006 3040 4006 
+Q 2944 4288 2822 4531 
+Q 2701 4774 2515 5088 
+L 2899 5299 
+Q 2989 5094 3056 4940 
+Q 3123 4787 3180 4643 
+Q 3238 4499 3292 4348 
+Q 3347 4198 3418 4006 
+z
+M 2438 602 
+Q 2349 870 2256 1123 
+Q 2163 1376 2051 1641 
+Q 1939 1907 1795 2201 
+Q 1651 2496 1472 2848 
+L 1792 3034 
+Q 2080 2458 2345 1882 
+Q 2611 1306 2835 762 
+L 2438 602 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-200" d="M 5504 3866 
+L 4301 3866 
+L 4301 563 
+L 5504 563 
+L 5504 3866 
+z
+M 4301 -358 
+L 3885 -358 
+Q 3904 -198 3913 -80 
+Q 3923 38 3926 137 
+Q 3930 237 3933 333 
+Q 3936 429 3936 544 
+L 3936 3693 
+Q 3936 3878 3926 4006 
+Q 3917 4134 3898 4243 
+Q 4192 4218 4425 4208 
+Q 4659 4198 4915 4198 
+Q 5171 4198 5401 4208 
+Q 5632 4218 5907 4243 
+Q 5888 4154 5878 4026 
+Q 5869 3898 5869 3693 
+L 5869 646 
+Q 5869 410 5875 208 
+Q 5882 6 5914 -269 
+L 5504 -269 
+L 5504 243 
+L 4301 243 
+L 4301 -358 
+z
+M 2202 3571 
+Q 2189 2829 2125 2224 
+Q 2061 1619 1913 1120 
+Q 1766 621 1526 214 
+Q 1286 -192 928 -538 
+Q 838 -416 745 -374 
+Q 653 -333 486 -301 
+Q 858 -51 1110 281 
+Q 1363 614 1516 1075 
+Q 1670 1536 1740 2150 
+Q 1811 2765 1818 3571 
+Q 1606 3571 1446 3564 
+Q 1286 3558 1161 3555 
+Q 1037 3552 934 3542 
+Q 832 3533 736 3520 
+L 736 3955 
+Q 845 3942 944 3936 
+Q 1043 3930 1164 3926 
+Q 1286 3923 1440 3920 
+Q 1594 3917 1818 3917 
+Q 1818 4198 1808 4396 
+Q 1798 4595 1788 4732 
+Q 1779 4870 1760 4966 
+Q 1741 5062 1722 5139 
+Q 1971 5069 2240 5082 
+Q 2330 5082 2346 5037 
+Q 2362 4992 2291 4915 
+Q 2253 4877 2237 4829 
+Q 2221 4781 2211 4675 
+Q 2202 4570 2202 4390 
+Q 2202 4211 2202 3917 
+Q 2458 3917 2650 3920 
+Q 2842 3923 2989 3926 
+Q 3136 3930 3257 3936 
+Q 3379 3942 3494 3955 
+L 3386 864 
+Q 3373 480 3331 249 
+Q 3290 19 3174 -109 
+Q 3059 -237 2841 -288 
+Q 2624 -339 2259 -378 
+Q 2259 -301 2249 -249 
+Q 2240 -198 2221 -147 
+Q 2202 -96 2166 -45 
+Q 2131 6 2067 83 
+Q 2387 77 2572 96 
+Q 2758 115 2854 201 
+Q 2950 288 2976 467 
+Q 3002 646 3008 960 
+L 3098 3571 
+L 2202 3571 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-728" d="M 4339 1760 
+Q 4506 2029 4659 2365 
+Q 4813 2701 4931 3046 
+Q 5050 3392 5130 3715 
+Q 5210 4038 5222 4282 
+L 3437 4282 
+Q 3514 3603 3741 2966 
+Q 3968 2330 4339 1760 
+z
+M 4333 1107 
+Q 4026 704 3542 285 
+Q 3059 -134 2426 -518 
+Q 2387 -435 2345 -380 
+Q 2304 -326 2256 -288 
+Q 2208 -250 2137 -221 
+Q 2067 -192 1971 -160 
+Q 2259 -38 2553 125 
+Q 2848 288 3126 493 
+Q 3405 698 3657 934 
+Q 3910 1171 4115 1434 
+Q 3674 2131 3430 2835 
+Q 3187 3539 3072 4275 
+Q 2925 4275 2806 4265 
+Q 2688 4256 2579 4243 
+L 2579 4621 
+Q 2720 4608 2870 4598 
+Q 3021 4589 3200 4585 
+Q 3379 4582 3590 4579 
+Q 3802 4576 4064 4576 
+Q 4621 4576 5014 4585 
+Q 5408 4595 5664 4621 
+Q 5568 3782 5309 2998 
+Q 5050 2214 4557 1440 
+Q 4896 992 5321 611 
+Q 5747 230 6259 -70 
+Q 6150 -102 6003 -204 
+Q 5856 -307 5786 -416 
+Q 5331 -38 4976 342 
+Q 4621 723 4333 1107 
+z
+M 1798 3987 
+Q 2144 3987 2339 4000 
+Q 2534 4013 2675 4038 
+L 2675 3635 
+Q 2605 3648 2528 3657 
+Q 2451 3667 2348 3673 
+Q 2246 3680 2112 3683 
+Q 1978 3686 1798 3686 
+L 1798 3360 
+Q 2163 3002 2419 2714 
+Q 2675 2426 2874 2157 
+L 2515 1824 
+Q 2451 1946 2364 2090 
+Q 2278 2234 2185 2378 
+Q 2093 2522 1993 2662 
+Q 1894 2803 1798 2918 
+L 1798 608 
+Q 1798 256 1808 -13 
+Q 1818 -282 1850 -595 
+L 1363 -595 
+Q 1376 -442 1385 -323 
+Q 1395 -205 1401 -77 
+Q 1408 51 1411 208 
+Q 1414 365 1414 608 
+L 1414 2848 
+Q 1229 2387 1021 1987 
+Q 813 1587 589 1261 
+Q 525 1370 429 1411 
+Q 333 1453 141 1466 
+Q 294 1613 473 1849 
+Q 653 2086 825 2377 
+Q 998 2669 1152 2989 
+Q 1306 3309 1414 3616 
+L 1414 3686 
+Q 1190 3686 1036 3683 
+Q 883 3680 771 3673 
+Q 659 3667 576 3657 
+Q 493 3648 410 3635 
+L 410 4038 
+Q 493 4026 579 4016 
+Q 666 4006 778 4000 
+Q 890 3994 1040 3990 
+Q 1190 3987 1414 3987 
+Q 1414 4160 1408 4349 
+Q 1402 4538 1392 4714 
+Q 1382 4890 1372 5037 
+Q 1363 5184 1350 5267 
+Q 1613 5190 1843 5210 
+Q 1914 5216 1933 5165 
+Q 1952 5114 1882 5037 
+Q 1798 4947 1798 4608 
+L 1798 3987 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-bf37" d="M 3533 2182 
+Q 3533 1350 2867 1178 
+L 2867 1459 
+Q 3072 1517 3155 1661 
+Q 3238 1805 3238 2131 
+L 2867 2131 
+L 2867 2810 
+L 3533 2810 
+L 3533 2182 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-1de" d="M 3430 1402 
+L 4947 1402 
+L 4947 2278 
+L 3430 2278 
+L 3430 1402 
+z
+M 3040 2278 
+L 1472 2278 
+L 1472 1402 
+L 3040 1402 
+L 3040 2278 
+z
+M 3040 3437 
+L 1472 3437 
+L 1472 2586 
+L 3040 2586 
+L 3040 3437 
+z
+M 3430 2586 
+L 4947 2586 
+L 4947 3437 
+L 3430 3437 
+L 3430 2586 
+z
+M 3040 4448 
+Q 2618 4448 2275 4445 
+Q 1933 4442 1641 4432 
+Q 1350 4422 1100 4412 
+Q 851 4403 627 4384 
+L 627 4813 
+Q 864 4794 1126 4784 
+Q 1389 4774 1699 4764 
+Q 2010 4755 2387 4752 
+Q 2765 4749 3226 4749 
+Q 3750 4749 4131 4752 
+Q 4512 4755 4806 4764 
+Q 5101 4774 5337 4784 
+Q 5574 4794 5811 4813 
+L 5811 4384 
+Q 5587 4403 5363 4412 
+Q 5139 4422 4867 4432 
+Q 4595 4442 4246 4445 
+Q 3898 4448 3430 4448 
+L 3430 3744 
+Q 3821 3744 4115 3747 
+Q 4410 3750 4637 3753 
+Q 4864 3757 5043 3766 
+Q 5222 3776 5389 3795 
+Q 5357 3661 5344 3491 
+Q 5331 3322 5331 3155 
+L 5331 1402 
+Q 5459 1402 5552 1408 
+Q 5645 1414 5731 1420 
+Q 5818 1427 5917 1436 
+Q 6016 1446 6157 1459 
+L 6157 1024 
+Q 6022 1037 5923 1046 
+Q 5824 1056 5734 1062 
+Q 5645 1069 5552 1075 
+Q 5459 1082 5331 1082 
+L 5331 58 
+Q 5331 -147 5305 -272 
+Q 5280 -397 5181 -464 
+Q 5082 -531 4880 -553 
+Q 4678 -576 4333 -582 
+Q 4352 -448 4323 -352 
+Q 4294 -256 4186 -128 
+Q 4442 -173 4595 -179 
+Q 4749 -186 4825 -150 
+Q 4902 -115 4924 -35 
+Q 4947 45 4947 173 
+L 4947 1082 
+L 1472 1082 
+L 1472 -576 
+L 1005 -576 
+Q 1024 -461 1040 -358 
+Q 1056 -256 1065 -150 
+Q 1075 -45 1078 73 
+Q 1082 192 1082 339 
+L 1082 1082 
+Q 960 1082 864 1075 
+Q 768 1069 675 1062 
+Q 582 1056 480 1046 
+Q 378 1037 243 1024 
+L 243 1459 
+Q 378 1446 480 1436 
+Q 582 1427 675 1420 
+Q 768 1414 864 1408 
+Q 960 1402 1082 1402 
+L 1082 3155 
+Q 1082 3322 1069 3514 
+Q 1056 3706 1030 3795 
+Q 1357 3763 1846 3753 
+Q 2336 3744 3040 3744 
+L 3040 4448 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-220" d="M 2157 3840 
+Q 2477 3840 2758 3853 
+Q 3040 3866 3213 3891 
+L 3213 3469 
+Q 3040 3488 2758 3504 
+Q 2477 3520 2157 3520 
+L 2157 3021 
+Q 2438 2803 2700 2566 
+Q 2963 2330 3270 2022 
+L 2938 1741 
+Q 2752 2003 2557 2233 
+Q 2362 2464 2157 2650 
+L 2157 525 
+Q 2157 282 2173 -25 
+Q 2189 -333 2221 -640 
+L 1715 -640 
+Q 1734 -486 1744 -352 
+Q 1754 -218 1763 -80 
+Q 1773 58 1776 205 
+Q 1779 352 1779 525 
+L 1779 2656 
+Q 1587 2093 1328 1603 
+Q 1069 1114 762 723 
+Q 672 838 573 915 
+Q 474 992 352 1024 
+Q 570 1222 784 1491 
+Q 998 1760 1187 2080 
+Q 1376 2400 1529 2761 
+Q 1683 3123 1779 3514 
+L 1779 3520 
+Q 1613 3520 1440 3517 
+Q 1267 3514 1110 3504 
+Q 954 3494 822 3484 
+Q 691 3475 608 3469 
+L 608 3891 
+Q 781 3866 1059 3853 
+Q 1338 3840 1779 3840 
+Q 1779 4173 1779 4400 
+Q 1779 4627 1772 4787 
+Q 1766 4947 1760 5052 
+Q 1754 5158 1747 5254 
+Q 1888 5210 1990 5197 
+Q 2093 5184 2221 5190 
+Q 2451 5203 2266 5030 
+Q 2221 4992 2189 4928 
+Q 2157 4864 2157 4813 
+L 2157 3840 
+z
+M 3827 -608 
+L 3398 -608 
+Q 3424 -384 3433 -179 
+Q 3443 26 3443 262 
+L 3443 3821 
+Q 3443 4192 3433 4387 
+Q 3424 4582 3405 4730 
+Q 3526 4704 3865 4688 
+Q 4205 4672 4730 4672 
+Q 5280 4672 5606 4688 
+Q 5933 4704 6042 4730 
+Q 6022 4582 6009 4326 
+Q 5997 4070 5997 3821 
+L 5997 307 
+Q 5997 77 6006 -150 
+Q 6016 -378 6035 -544 
+L 5613 -544 
+L 5613 13 
+L 3827 13 
+L 3827 -608 
+z
+M 3827 333 
+L 5613 333 
+L 5613 1504 
+L 3827 1504 
+L 3827 333 
+z
+M 3827 2938 
+L 3827 1811 
+L 5613 1811 
+L 5613 2938 
+L 3827 2938 
+z
+M 5613 3238 
+L 5613 4365 
+L 3827 4365 
+L 3827 3238 
+L 5613 3238 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#STHeitiTC-Light-2e2"/>
+     <use xlink:href="#STHeitiTC-Light-2c8" transform="translate(100 0)"/>
+     <use xlink:href="#STHeitiTC-Light-54f" transform="translate(200 0)"/>
+     <use xlink:href="#STHeitiTC-Light-ca30" transform="translate(300 0)"/>
+     <use xlink:href="#STHeitiTC-Light-1b2" transform="translate(400 0)"/>
+     <use xlink:href="#STHeitiTC-Light-10b" transform="translate(500 0)"/>
+     <use xlink:href="#STHeitiTC-Light-a62" transform="translate(600 0)"/>
+     <use xlink:href="#STHeitiTC-Light-a26" transform="translate(700 0)"/>
+     <use xlink:href="#STHeitiTC-Light-19f" transform="translate(800 0)"/>
+     <use xlink:href="#STHeitiTC-Light-1d5" transform="translate(900 0)"/>
+     <use xlink:href="#STHeitiTC-Light-45b" transform="translate(1000 0)"/>
+     <use xlink:href="#STHeitiTC-Light-4d0" transform="translate(1100 0)"/>
+     <use xlink:href="#STHeitiTC-Light-200" transform="translate(1200 0)"/>
+     <use xlink:href="#STHeitiTC-Light-728" transform="translate(1300 0)"/>
+     <use xlink:href="#STHeitiTC-Light-bf37" transform="translate(1400 0)"/>
+     <use xlink:href="#STHeitiTC-Light-1de" transform="translate(1500 0)"/>
+     <use xlink:href="#STHeitiTC-Light-220" transform="translate(1600 0)"/>
+     <use xlink:href="#STHeitiTC-Light-200" transform="translate(1700 0)"/>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- r[n] -->
+    <g style="fill: #17324d" transform="translate(54.935938 80.1) scale(0.1 -0.1)">
+     <defs>
+      <path id="STHeitiTC-Light-54" d="M 320 3782 
+L 768 3782 
+L 768 3290 
+Q 947 3590 1116 3731 
+Q 1286 3872 1494 3872 
+Q 1702 3872 1914 3757 
+L 1683 3386 
+Q 1587 3443 1485 3443 
+Q 1286 3443 1110 3238 
+Q 934 3034 851 2710 
+Q 768 2387 768 1536 
+L 768 384 
+L 320 384 
+L 320 3782 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-3d" d="M 909 5280 
+L 1958 5280 
+L 1958 4838 
+L 1344 4838 
+L 1344 -243 
+L 1958 -243 
+L 1958 -672 
+L 909 -672 
+L 909 5280 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-50" d="M 486 3782 
+L 928 3782 
+L 928 3174 
+Q 1453 3872 2202 3872 
+Q 2586 3872 2893 3664 
+Q 3200 3456 3328 3120 
+Q 3456 2784 3456 2131 
+L 3456 384 
+L 3021 384 
+L 3021 2003 
+Q 3021 2598 2966 2809 
+Q 2912 3021 2800 3168 
+Q 2688 3315 2515 3392 
+Q 2342 3469 2096 3469 
+Q 1850 3469 1613 3347 
+Q 1376 3226 1209 3008 
+Q 1043 2790 985 2560 
+Q 928 2330 928 1632 
+L 928 384 
+L 486 384 
+L 486 3782 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-3f" d="M 1338 -672 
+L 288 -672 
+L 288 -243 
+L 902 -243 
+L 902 4838 
+L 288 4838 
+L 288 5280 
+L 1338 5280 
+L 1338 -672 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#STHeitiTC-Light-54"/>
+     <use xlink:href="#STHeitiTC-Light-3d" transform="translate(30.09375 0)"/>
+     <use xlink:href="#STHeitiTC-Light-50" transform="translate(65.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-3f" transform="translate(126.1875 0)"/>
+    </g>
+   </g>
+   <g id="text_4">
+    <!-- $z^{-1}$ -->
+    <g style="fill: #17324d" transform="translate(118.205 97.477) scale(0.11 -0.11)">
+     <defs>
+      <path id="DejaVuSans-Oblique-5d" d="M 744 3500 
+L 3475 3500 
+L 3372 2975 
+L 738 459 
+L 2913 459 
+L 2822 0 
+L -19 0 
+L 84 525 
+L 2719 3041 
+L 653 3041 
+L 744 3500 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-c9c" d="M 678 2272 
+L 4684 2272 
+L 4684 1741 
+L 678 1741 
+L 678 2272 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-14" d="M 794 531 
+L 1825 531 
+L 1825 4091 
+L 703 3866 
+L 703 4441 
+L 1819 4666 
+L 2450 4666 
+L 2450 531 
+L 3481 531 
+L 3481 0 
+L 794 0 
+L 794 531 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#DejaVuSans-Oblique-5d" transform="translate(0 0.665625)"/>
+     <use xlink:href="#DejaVuSans-c9c" transform="translate(56.95638 41.965625) scale(0.7)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(115.608724 41.965625) scale(0.7)"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <!-- r[n−1] -->
+    <g style="fill: #17324d" transform="translate(177.475937 80.1) scale(0.1 -0.1)">
+     <defs>
+      <path id="STHeitiTC-Light-bf48" d="M 358 2899 
+L 3520 2899 
+L 3520 2470 
+L 358 2470 
+L 358 2899 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#STHeitiTC-Light-54"/>
+     <use xlink:href="#STHeitiTC-Light-3d" transform="translate(30.09375 0)"/>
+     <use xlink:href="#STHeitiTC-Light-50" transform="translate(65.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-bf48" transform="translate(126.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-13" transform="translate(186.78125 0)"/>
+     <use xlink:href="#STHeitiTC-Light-3f" transform="translate(242.1875 0)"/>
+    </g>
+   </g>
+   <g id="text_6">
+    <!-- $z^{-1}$ -->
+    <g style="fill: #17324d" transform="translate(246.545 97.477) scale(0.11 -0.11)">
+     <use xlink:href="#DejaVuSans-Oblique-5d" transform="translate(0 0.665625)"/>
+     <use xlink:href="#DejaVuSans-c9c" transform="translate(56.95638 41.965625) scale(0.7)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(115.608724 41.965625) scale(0.7)"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <!-- r[n−2] -->
+    <g style="fill: #17324d" transform="translate(305.815937 80.1) scale(0.1 -0.1)">
+     <defs>
+      <path id="STHeitiTC-Light-14" d="M 742 3539 
+L 301 3539 
+Q 333 4243 768 4668 
+Q 1203 5094 1820 5094 
+Q 2438 5094 2844 4694 
+Q 3251 4294 3251 3718 
+Q 3251 3290 3024 2925 
+Q 2797 2560 2336 2061 
+L 1190 826 
+L 3315 826 
+L 3315 384 
+L 192 384 
+L 1946 2278 
+Q 2406 2778 2604 3066 
+Q 2803 3354 2803 3725 
+Q 2803 4096 2512 4377 
+Q 2221 4659 1789 4659 
+Q 1357 4659 1072 4368 
+Q 787 4077 742 3539 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#STHeitiTC-Light-54"/>
+     <use xlink:href="#STHeitiTC-Light-3d" transform="translate(30.09375 0)"/>
+     <use xlink:href="#STHeitiTC-Light-50" transform="translate(65.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-bf48" transform="translate(126.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-14" transform="translate(186.78125 0)"/>
+     <use xlink:href="#STHeitiTC-Light-3f" transform="translate(242.1875 0)"/>
+    </g>
+   </g>
+   <g id="text_8">
+    <!-- $z^{-1}$ -->
+    <g style="fill: #17324d" transform="translate(374.885 97.477) scale(0.11 -0.11)">
+     <use xlink:href="#DejaVuSans-Oblique-5d" transform="translate(0 0.665625)"/>
+     <use xlink:href="#DejaVuSans-c9c" transform="translate(56.95638 41.965625) scale(0.7)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(115.608724 41.965625) scale(0.7)"/>
+    </g>
+   </g>
+   <g id="text_9">
+    <!-- r[n−3] -->
+    <g style="fill: #17324d" transform="translate(434.155937 80.1) scale(0.1 -0.1)">
+     <defs>
+      <path id="STHeitiTC-Light-15" d="M 845 3917 
+L 378 3917 
+Q 506 4486 867 4790 
+Q 1229 5094 1750 5094 
+Q 2272 5094 2659 4748 
+Q 3046 4403 3046 3910 
+Q 3046 3315 2458 2970 
+Q 2861 2803 3081 2473 
+Q 3302 2144 3302 1754 
+Q 3302 1146 2857 707 
+Q 2413 269 1734 269 
+Q 1133 269 742 611 
+Q 352 954 224 1613 
+L 672 1613 
+Q 794 1158 1046 937 
+Q 1299 717 1760 717 
+Q 2221 717 2534 1011 
+Q 2848 1306 2848 1741 
+Q 2848 2176 2502 2441 
+Q 2157 2707 1498 2720 
+L 1498 3142 
+Q 1971 3142 2268 3360 
+Q 2566 3578 2566 3901 
+Q 2566 4224 2326 4438 
+Q 2086 4653 1747 4653 
+Q 1408 4653 1200 4470 
+Q 992 4288 845 3917 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#STHeitiTC-Light-54"/>
+     <use xlink:href="#STHeitiTC-Light-3d" transform="translate(30.09375 0)"/>
+     <use xlink:href="#STHeitiTC-Light-50" transform="translate(65.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-bf48" transform="translate(126.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-15" transform="translate(186.78125 0)"/>
+     <use xlink:href="#STHeitiTC-Light-3f" transform="translate(242.1875 0)"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <!-- $z^{-1}$ -->
+    <g style="fill: #17324d" transform="translate(503.225 97.477) scale(0.11 -0.11)">
+     <use xlink:href="#DejaVuSans-Oblique-5d" transform="translate(0 0.665625)"/>
+     <use xlink:href="#DejaVuSans-c9c" transform="translate(56.95638 41.965625) scale(0.7)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(115.608724 41.965625) scale(0.7)"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <!-- r[n−4] -->
+    <g style="fill: #17324d" transform="translate(562.495937 80.1) scale(0.1 -0.1)">
+     <defs>
+      <path id="STHeitiTC-Light-16" d="M 2726 5094 
+L 2816 5094 
+L 2816 1894 
+L 3373 1894 
+L 3373 1453 
+L 2816 1453 
+L 2816 384 
+L 2362 384 
+L 2362 1453 
+L 160 1453 
+L 2726 5094 
+z
+M 2362 1894 
+L 2362 3808 
+L 1005 1894 
+L 2362 1894 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#STHeitiTC-Light-54"/>
+     <use xlink:href="#STHeitiTC-Light-3d" transform="translate(30.09375 0)"/>
+     <use xlink:href="#STHeitiTC-Light-50" transform="translate(65.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-bf48" transform="translate(126.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-16" transform="translate(186.78125 0)"/>
+     <use xlink:href="#STHeitiTC-Light-3f" transform="translate(242.1875 0)"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <!-- r -->
+    <g style="fill: #17324d" transform="translate(22.284844 97.092) scale(0.11 -0.11)">
+     <use xlink:href="#STHeitiTC-Light-54"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <!-- $c_0$ -->
+    <g style="fill: #17324d" transform="translate(57.335 139.6708) scale(0.11 -0.11)">
+     <defs>
+      <path id="DejaVuSans-Oblique-46" d="M 3431 3366 
+L 3316 2797 
+Q 3109 2947 2876 3022 
+Q 2644 3097 2394 3097 
+Q 2119 3097 1870 3000 
+Q 1622 2903 1453 2725 
+Q 1184 2453 1037 2087 
+Q 891 1722 891 1331 
+Q 891 859 1127 628 
+Q 1363 397 1844 397 
+Q 2081 397 2348 469 
+Q 2616 541 2906 684 
+L 2797 116 
+Q 2547 13 2283 -39 
+Q 2019 -91 1741 -91 
+Q 1044 -91 669 257 
+Q 294 606 294 1253 
+Q 294 1797 489 2255 
+Q 684 2713 1069 3078 
+Q 1331 3328 1684 3456 
+Q 2038 3584 2456 3584 
+Q 2700 3584 2940 3529 
+Q 3181 3475 3431 3366 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-13" d="M 2034 4250 
+Q 1547 4250 1301 3770 
+Q 1056 3291 1056 2328 
+Q 1056 1369 1301 889 
+Q 1547 409 2034 409 
+Q 2525 409 2770 889 
+Q 3016 1369 3016 2328 
+Q 3016 3291 2770 3770 
+Q 2525 4250 2034 4250 
+z
+M 2034 4750 
+Q 2819 4750 3233 4129 
+Q 3647 3509 3647 2328 
+Q 3647 1150 3233 529 
+Q 2819 -91 2034 -91 
+Q 1250 -91 836 529 
+Q 422 1150 422 2328 
+Q 422 3509 836 4129 
+Q 1250 4750 2034 4750 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#DejaVuSans-Oblique-46"/>
+     <use xlink:href="#DejaVuSans-13" transform="translate(54.980469 -14.999951) scale(0.7)"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <!-- $c_1$ -->
+    <g style="fill: #17324d" transform="translate(185.675 139.7258) scale(0.11 -0.11)">
+     <use xlink:href="#DejaVuSans-Oblique-46"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(54.980469 -14.999951) scale(0.7)"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- $c_2$ -->
+    <g style="fill: #17324d" transform="translate(314.015 139.7258) scale(0.11 -0.11)">
+     <defs>
+      <path id="DejaVuSans-15" d="M 1228 531 
+L 3431 531 
+L 3431 0 
+L 469 0 
+L 469 531 
+Q 828 903 1448 1529 
+Q 2069 2156 2228 2338 
+Q 2531 2678 2651 2914 
+Q 2772 3150 2772 3378 
+Q 2772 3750 2511 3984 
+Q 2250 4219 1831 4219 
+Q 1534 4219 1204 4116 
+Q 875 4013 500 3803 
+L 500 4441 
+Q 881 4594 1212 4672 
+Q 1544 4750 1819 4750 
+Q 2544 4750 2975 4387 
+Q 3406 4025 3406 3419 
+Q 3406 3131 3298 2873 
+Q 3191 2616 2906 2266 
+Q 2828 2175 2409 1742 
+Q 1991 1309 1228 531 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#DejaVuSans-Oblique-46"/>
+     <use xlink:href="#DejaVuSans-15" transform="translate(54.980469 -14.999951) scale(0.7)"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <!-- $c_1$ -->
+    <g style="fill: #17324d" transform="translate(442.355 139.7258) scale(0.11 -0.11)">
+     <use xlink:href="#DejaVuSans-Oblique-46"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(54.980469 -14.999951) scale(0.7)"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- $c_0$ -->
+    <g style="fill: #17324d" transform="translate(570.695 139.6708) scale(0.11 -0.11)">
+     <use xlink:href="#DejaVuSans-Oblique-46"/>
+     <use xlink:href="#DejaVuSans-13" transform="translate(54.980469 -14.999951) scale(0.7)"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <!-- + -->
+    <g style="fill: #17324d" transform="translate(616.248375 175.068) scale(0.12 -0.12)">
+     <defs>
+      <path id="STHeitiTC-Light-d" d="M 1728 2899 
+L 1728 4250 
+L 2150 4250 
+L 2150 2899 
+L 3520 2899 
+L 3520 2470 
+L 2150 2470 
+L 2150 1114 
+L 1728 1114 
+L 1728 2470 
+L 358 2470 
+L 358 2899 
+L 1728 2899 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#STHeitiTC-Light-d"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <!-- 输出 -->
+    <g style="fill: #17324d" transform="translate(643.48 155.304) scale(0.11 -0.11)">
+     <defs>
+      <path id="STHeitiTC-Light-8a9" d="M 4218 3290 
+Q 4435 3290 4576 3290 
+Q 4717 3290 4819 3296 
+Q 4922 3302 4998 3308 
+Q 5075 3315 5165 3328 
+L 5165 2963 
+Q 5075 2976 5001 2982 
+Q 4928 2989 4832 2995 
+Q 4736 3002 4595 3002 
+Q 4454 3002 4218 3002 
+Q 3987 3002 3840 3002 
+Q 3693 3002 3593 2995 
+Q 3494 2989 3417 2982 
+Q 3341 2976 3251 2963 
+L 3251 3328 
+Q 3341 3315 3421 3308 
+Q 3501 3302 3603 3296 
+Q 3706 3290 3850 3290 
+Q 3994 3290 4218 3290 
+z
+M 5798 2522 
+Q 5715 2477 5715 2349 
+L 5715 -26 
+Q 5715 -205 5686 -317 
+Q 5658 -429 5565 -496 
+Q 5472 -563 5299 -592 
+Q 5126 -621 4845 -627 
+Q 4845 -480 4813 -374 
+Q 4781 -269 4672 -154 
+Q 4896 -192 5030 -211 
+Q 5165 -230 5238 -214 
+Q 5312 -198 5337 -144 
+Q 5363 -90 5363 13 
+L 5363 1677 
+Q 5363 2016 5347 2304 
+Q 5331 2592 5312 2726 
+Q 5440 2694 5533 2681 
+Q 5626 2669 5747 2682 
+Q 5837 2688 5853 2624 
+Q 5869 2560 5798 2522 
+z
+M 4979 2029 
+Q 4947 2010 4928 1952 
+Q 4909 1894 4909 1779 
+L 4909 864 
+Q 4909 698 4915 557 
+Q 4922 416 4954 230 
+L 4538 230 
+Q 4563 416 4572 566 
+Q 4582 717 4582 864 
+L 4582 1574 
+Q 4582 1798 4572 1948 
+Q 4563 2099 4531 2253 
+Q 4659 2208 4768 2192 
+Q 4877 2176 4947 2189 
+Q 5018 2195 5034 2134 
+Q 5050 2074 4979 2029 
+z
+M 3046 -627 
+L 2662 -627 
+Q 2675 -518 2681 -435 
+Q 2688 -352 2694 -272 
+Q 2701 -192 2701 -109 
+Q 2701 -26 2701 83 
+L 2701 1862 
+Q 2701 2067 2697 2268 
+Q 2694 2470 2682 2573 
+Q 2739 2560 2803 2553 
+Q 2867 2547 2950 2540 
+Q 3034 2534 3155 2534 
+Q 3277 2534 3450 2534 
+Q 3782 2534 3948 2544 
+Q 4115 2554 4230 2573 
+Q 4218 2362 4214 2218 
+Q 4211 2074 4211 1888 
+L 4211 -128 
+Q 4211 -282 4192 -374 
+Q 4173 -467 4099 -518 
+Q 4026 -570 3882 -586 
+Q 3738 -602 3488 -602 
+Q 3488 -474 3472 -400 
+Q 3456 -326 3373 -205 
+Q 3539 -243 3641 -252 
+Q 3744 -262 3798 -236 
+Q 3853 -211 3872 -153 
+Q 3891 -96 3891 -6 
+L 3891 646 
+L 3046 646 
+L 3046 -627 
+z
+M 3046 1446 
+L 3046 915 
+L 3891 915 
+L 3891 1446 
+L 3046 1446 
+z
+M 3891 1709 
+L 3891 2253 
+L 3046 2253 
+L 3046 1709 
+L 3891 1709 
+z
+M 4179 4512 
+Q 3994 4198 3600 3760 
+Q 3206 3322 2637 2893 
+Q 2586 3014 2483 3084 
+Q 2381 3155 2189 3206 
+Q 2502 3315 2780 3497 
+Q 3059 3680 3341 3974 
+Q 3616 4262 3789 4579 
+Q 3962 4896 4019 5197 
+Q 4128 5126 4208 5094 
+Q 4288 5062 4410 5043 
+Q 4499 5030 4502 4972 
+Q 4506 4915 4429 4883 
+Q 4378 4851 4307 4755 
+Q 4410 4621 4595 4441 
+Q 4781 4262 5107 3981 
+Q 5248 3853 5379 3763 
+Q 5510 3674 5641 3603 
+Q 5773 3533 5917 3475 
+Q 6061 3418 6240 3360 
+Q 6112 3283 6045 3193 
+Q 5978 3104 5946 2963 
+Q 5798 3053 5680 3129 
+Q 5562 3206 5440 3299 
+Q 5318 3392 5180 3504 
+Q 5043 3616 4858 3770 
+Q 4678 3917 4492 4121 
+Q 4307 4326 4179 4512 
+z
+M 998 3968 
+Q 774 3968 601 3958 
+Q 429 3949 230 3917 
+L 230 4326 
+Q 442 4301 630 4288 
+Q 819 4275 1069 4269 
+Q 1114 4480 1149 4726 
+Q 1184 4973 1216 5267 
+Q 1421 5190 1734 5152 
+Q 1786 5146 1798 5091 
+Q 1811 5037 1747 4998 
+Q 1677 4960 1590 4749 
+Q 1504 4538 1421 4269 
+Q 1766 4269 2044 4281 
+Q 2323 4294 2611 4326 
+L 2611 3917 
+Q 2458 3936 2333 3945 
+Q 2208 3955 2067 3961 
+Q 1926 3968 1753 3971 
+Q 1581 3974 1338 3974 
+L 851 2342 
+L 1459 2342 
+Q 1459 2650 1459 2845 
+Q 1459 3040 1456 3155 
+Q 1453 3270 1446 3331 
+Q 1440 3392 1434 3430 
+Q 1670 3379 1901 3379 
+Q 1965 3379 1981 3315 
+Q 1997 3251 1920 3213 
+Q 1843 3174 1843 3034 
+L 1843 2349 
+Q 2048 2362 2182 2371 
+Q 2317 2381 2451 2400 
+L 2451 2029 
+L 1843 2029 
+L 1843 1197 
+Q 2086 1254 2227 1296 
+Q 2368 1338 2458 1370 
+Q 2426 1210 2496 1018 
+Q 2374 998 2220 969 
+Q 2067 941 1843 890 
+Q 1843 410 1856 16 
+Q 1869 -378 1901 -723 
+L 1402 -723 
+Q 1414 -550 1427 -390 
+Q 1440 -230 1446 -51 
+Q 1453 128 1456 336 
+Q 1459 544 1459 806 
+Q 1210 749 1034 710 
+Q 858 672 723 637 
+Q 589 602 486 576 
+Q 384 550 288 525 
+Q 262 787 154 954 
+Q 307 960 454 969 
+Q 602 979 758 998 
+Q 915 1018 1084 1046 
+Q 1254 1075 1459 1114 
+L 1459 2029 
+Q 1280 2029 1145 2025 
+Q 1011 2022 899 2019 
+Q 787 2016 681 2006 
+Q 576 1997 454 1978 
+Q 422 2144 393 2211 
+Q 365 2278 301 2349 
+Q 397 2406 477 2492 
+Q 557 2579 633 2752 
+Q 710 2925 796 3216 
+Q 883 3507 998 3968 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-15b" d="M 1146 -576 
+L 710 -576 
+Q 723 -512 732 -448 
+Q 742 -384 745 -291 
+Q 749 -198 752 -70 
+Q 755 58 755 243 
+L 755 979 
+Q 755 1210 755 1357 
+Q 755 1504 748 1597 
+Q 742 1690 736 1741 
+Q 730 1792 723 1830 
+Q 870 1798 985 1792 
+Q 1101 1786 1222 1792 
+Q 1299 1798 1305 1753 
+Q 1312 1709 1242 1658 
+Q 1190 1626 1168 1555 
+Q 1146 1485 1146 1395 
+L 1146 262 
+L 2957 262 
+L 2957 2496 
+Q 2618 2496 2310 2489 
+Q 2003 2483 1747 2473 
+Q 1491 2464 1302 2454 
+Q 1114 2445 1018 2438 
+Q 1043 2560 1052 2701 
+Q 1062 2842 1062 3110 
+L 1062 3936 
+Q 1062 4205 1049 4374 
+Q 1037 4544 1011 4627 
+Q 1158 4595 1273 4579 
+Q 1389 4563 1523 4563 
+Q 1606 4563 1616 4512 
+Q 1626 4461 1542 4410 
+Q 1440 4346 1440 4090 
+L 1440 2842 
+L 2957 2842 
+L 2957 4205 
+Q 2957 4634 2947 4848 
+Q 2938 5062 2906 5184 
+Q 3040 5158 3177 5145 
+Q 3315 5133 3430 5139 
+Q 3552 5146 3568 5098 
+Q 3584 5050 3494 4979 
+Q 3424 4928 3401 4848 
+Q 3379 4768 3379 4678 
+L 3379 2842 
+L 4864 2842 
+L 4864 3942 
+Q 4864 4128 4854 4317 
+Q 4845 4506 4826 4634 
+Q 4973 4608 5088 4601 
+Q 5203 4595 5293 4595 
+Q 5382 4595 5392 4553 
+Q 5402 4512 5331 4461 
+Q 5299 4442 5283 4384 
+Q 5267 4326 5267 4256 
+L 5267 3072 
+Q 5267 2950 5273 2771 
+Q 5280 2592 5293 2438 
+Q 5152 2445 4944 2454 
+Q 4736 2464 4486 2473 
+Q 4237 2483 3952 2489 
+Q 3667 2496 3379 2496 
+L 3379 262 
+L 5152 262 
+L 5152 1133 
+Q 5152 1318 5142 1507 
+Q 5133 1696 5114 1824 
+Q 5242 1798 5347 1788 
+Q 5453 1779 5581 1779 
+Q 5664 1779 5677 1734 
+Q 5690 1690 5619 1638 
+Q 5587 1619 5571 1561 
+Q 5555 1504 5555 1434 
+L 5555 346 
+Q 5555 192 5555 77 
+Q 5555 -38 5558 -137 
+Q 5562 -237 5568 -333 
+Q 5574 -429 5581 -538 
+L 5152 -538 
+L 5152 -83 
+L 1146 -83 
+L 1146 -576 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#STHeitiTC-Light-8a9"/>
+     <use xlink:href="#STHeitiTC-Light-15b" transform="translate(100 0)"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <!-- 折叠型：先配对相加，再乘三个独立系数（仍保留4个延迟） -->
+    <g style="fill: #17324d" transform="translate(182.675625 211.104) scale(0.12 -0.12)">
+     <defs>
+      <path id="STHeitiTC-Light-3f5" d="M 1530 3616 
+Q 1421 3392 1289 3152 
+Q 1158 2912 1043 2733 
+Q 960 2842 873 2886 
+Q 787 2931 621 2963 
+Q 934 3264 1187 3734 
+Q 1440 4205 1638 4902 
+Q 1792 4832 1881 4800 
+Q 1971 4768 2080 4742 
+Q 2157 4730 2166 4682 
+Q 2176 4634 2086 4582 
+Q 2016 4538 1910 4378 
+Q 1805 4218 1670 3936 
+L 2957 3936 
+L 2957 4198 
+Q 2957 4352 2950 4512 
+Q 2944 4672 2937 4813 
+Q 2931 4954 2918 5066 
+Q 2906 5178 2899 5242 
+Q 3046 5210 3168 5200 
+Q 3290 5190 3443 5203 
+Q 3552 5216 3565 5177 
+Q 3578 5139 3501 5075 
+Q 3437 5024 3405 4921 
+Q 3373 4819 3373 4749 
+L 3373 3936 
+Q 4109 3942 4557 3955 
+Q 5005 3968 5165 3987 
+L 5165 3558 
+Q 5005 3578 4557 3594 
+Q 4109 3610 3373 3616 
+L 3373 2522 
+Q 4006 2522 4422 2525 
+Q 4838 2528 5110 2537 
+Q 5382 2547 5542 2556 
+Q 5702 2566 5811 2579 
+L 5811 2157 
+Q 5715 2170 5580 2179 
+Q 5446 2189 5244 2195 
+Q 5043 2202 4758 2208 
+Q 4474 2214 4077 2214 
+L 4077 314 
+Q 4077 192 4102 105 
+Q 4128 19 4214 -32 
+Q 4301 -83 4461 -108 
+Q 4621 -134 4896 -134 
+Q 5133 -134 5273 -108 
+Q 5414 -83 5497 -3 
+Q 5581 77 5619 217 
+Q 5658 358 5690 589 
+Q 5856 410 6138 378 
+Q 6061 90 5984 -80 
+Q 5907 -250 5779 -336 
+Q 5651 -422 5443 -448 
+Q 5235 -474 4896 -474 
+Q 4486 -474 4246 -451 
+Q 4006 -429 3881 -368 
+Q 3757 -307 3721 -204 
+Q 3686 -102 3686 64 
+L 3686 2214 
+L 2592 2214 
+Q 2573 1626 2464 1190 
+Q 2355 755 2131 428 
+Q 1907 102 1542 -150 
+Q 1178 -403 646 -627 
+Q 602 -499 512 -403 
+Q 422 -307 256 -237 
+Q 800 -83 1171 121 
+Q 1542 326 1766 614 
+Q 1990 902 2092 1292 
+Q 2195 1683 2208 2214 
+Q 1926 2214 1667 2211 
+Q 1408 2208 1184 2198 
+Q 960 2189 784 2179 
+Q 608 2170 499 2157 
+L 499 2579 
+Q 634 2566 838 2553 
+Q 1043 2541 1340 2534 
+Q 1638 2528 2038 2525 
+Q 2438 2522 2957 2522 
+L 2957 3616 
+L 1530 3616 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-51c" d="M 5210 4410 
+L 4186 4410 
+Q 4096 4410 3984 4403 
+Q 3872 4397 3763 4384 
+Q 3654 4371 3561 4355 
+Q 3469 4339 3411 4320 
+L 3411 4819 
+Q 3546 4774 3808 4755 
+Q 4070 4736 4512 4736 
+Q 4954 4736 5206 4755 
+Q 5459 4774 5613 4819 
+Q 5594 4691 5587 4572 
+Q 5581 4454 5581 4230 
+L 5581 2963 
+Q 5581 2682 5587 2435 
+Q 5594 2189 5613 1914 
+L 5210 1914 
+L 5210 2394 
+L 3866 2394 
+L 3866 538 
+Q 3866 352 3901 237 
+Q 3936 122 4032 58 
+Q 4128 -6 4291 -32 
+Q 4454 -58 4717 -58 
+Q 4998 -58 5177 -22 
+Q 5357 13 5465 105 
+Q 5574 198 5622 358 
+Q 5670 518 5690 768 
+Q 5760 691 5811 646 
+Q 5862 602 5910 573 
+Q 5958 544 6006 525 
+Q 6054 506 6125 493 
+Q 6048 198 5958 22 
+Q 5869 -154 5718 -250 
+Q 5568 -346 5341 -378 
+Q 5114 -410 4768 -410 
+Q 4371 -410 4128 -381 
+Q 3885 -352 3744 -262 
+Q 3603 -173 3555 -6 
+Q 3507 160 3507 435 
+L 3507 2170 
+Q 3507 2394 3500 2525 
+Q 3494 2656 3475 2765 
+Q 3546 2752 3616 2745 
+Q 3686 2739 3779 2732 
+Q 3872 2726 4000 2726 
+Q 4128 2726 4314 2726 
+L 5210 2726 
+L 5210 4410 
+z
+M 851 218 
+L 2605 218 
+L 2605 909 
+L 851 909 
+L 851 218 
+z
+M 851 1818 
+Q 966 1952 1043 2096 
+Q 1120 2240 1168 2425 
+Q 1216 2611 1235 2851 
+Q 1254 3091 1261 3418 
+L 851 3418 
+L 851 1818 
+z
+M 2272 2240 
+Q 2272 2163 2336 2112 
+Q 2400 2061 2605 2061 
+L 2605 3418 
+L 2272 3418 
+L 2272 2240 
+z
+M 2605 1728 
+Q 2541 1728 2470 1728 
+Q 2400 1728 2310 1734 
+Q 2112 1741 2032 1837 
+Q 1952 1933 1952 2150 
+L 1952 3418 
+L 1587 3418 
+Q 1581 3059 1558 2790 
+Q 1536 2522 1485 2307 
+Q 1434 2093 1354 1907 
+Q 1274 1722 1158 1542 
+Q 1088 1613 1021 1651 
+Q 954 1690 851 1722 
+L 851 1203 
+L 2605 1203 
+L 2605 1728 
+z
+M 1587 4493 
+L 1587 3718 
+L 1952 3718 
+L 1952 4493 
+L 1587 4493 
+z
+M 1261 4493 
+Q 992 4493 723 4483 
+Q 454 4474 269 4461 
+L 269 4870 
+Q 461 4838 829 4822 
+Q 1197 4806 1734 4806 
+Q 2330 4806 2666 4822 
+Q 3002 4838 3194 4870 
+L 3194 4461 
+Q 3014 4474 2777 4483 
+Q 2541 4493 2272 4493 
+L 2272 3718 
+Q 2477 3725 2681 3737 
+Q 2886 3750 3014 3776 
+Q 2995 3648 2982 3501 
+Q 2970 3354 2970 3206 
+L 2970 698 
+Q 2970 288 2979 45 
+Q 2989 -198 3014 -397 
+L 2605 -397 
+L 2605 -83 
+L 851 -83 
+L 851 -525 
+L 461 -525 
+Q 480 -282 493 12 
+Q 506 307 506 563 
+L 506 3206 
+Q 506 3354 496 3501 
+Q 486 3648 467 3776 
+Q 595 3750 822 3734 
+Q 1050 3718 1261 3718 
+L 1261 4493 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-b79" d="M 4000 2650 
+Q 4000 2893 3990 3011 
+Q 3981 3130 3955 3232 
+Q 4077 3206 4179 3200 
+Q 4282 3194 4390 3200 
+Q 4461 3206 4470 3171 
+Q 4480 3136 4416 3085 
+Q 4365 3046 4349 2972 
+Q 4333 2899 4333 2803 
+L 4333 2522 
+Q 4678 2637 4934 2761 
+Q 5190 2886 5318 2995 
+Q 5376 2874 5421 2803 
+Q 5466 2733 5542 2650 
+Q 5600 2592 5584 2557 
+Q 5568 2522 5478 2534 
+Q 5440 2541 5369 2534 
+Q 5299 2528 5171 2493 
+Q 5043 2458 4841 2397 
+Q 4640 2336 4333 2234 
+L 4333 1914 
+Q 4333 1856 4355 1817 
+Q 4378 1779 4438 1756 
+Q 4499 1734 4614 1724 
+Q 4730 1715 4922 1715 
+Q 5126 1715 5353 1744 
+Q 5581 1773 5811 1843 
+Q 5760 1734 5744 1644 
+Q 5728 1555 5734 1459 
+Q 5562 1427 5357 1408 
+Q 5152 1389 4941 1389 
+Q 4640 1389 4454 1414 
+Q 4269 1440 4166 1494 
+Q 4064 1549 4032 1635 
+Q 4000 1722 4000 1843 
+L 4000 2650 
+z
+M 1946 2483 
+Q 1658 2483 1462 2480 
+Q 1267 2477 1132 2473 
+Q 998 2470 905 2460 
+Q 813 2451 730 2438 
+L 730 2810 
+Q 813 2797 909 2787 
+Q 1005 2778 1142 2771 
+Q 1280 2765 1472 2761 
+Q 1664 2758 1946 2758 
+Q 1946 2944 1939 3046 
+Q 1933 3149 1914 3219 
+Q 2022 3200 2105 3193 
+Q 2189 3187 2298 3194 
+Q 2374 3200 2380 3158 
+Q 2387 3117 2330 3078 
+Q 2272 3040 2272 2918 
+L 2272 1862 
+Q 2355 1882 2438 1904 
+Q 2522 1926 2611 1952 
+Q 2586 1869 2586 1795 
+Q 2586 1722 2598 1632 
+Q 2170 1536 1715 1421 
+Q 1261 1306 768 1139 
+Q 749 1261 713 1350 
+Q 678 1440 608 1542 
+Q 979 1594 1312 1651 
+Q 1645 1709 1946 1779 
+L 1946 2483 
+z
+M 2989 4403 
+Q 2413 4358 1913 4329 
+Q 1414 4301 1094 4288 
+Q 1082 4416 1053 4505 
+Q 1024 4595 966 4685 
+Q 1978 4653 2992 4729 
+Q 4006 4806 5037 5018 
+Q 5069 4890 5107 4803 
+Q 5146 4717 5216 4614 
+Q 5248 4563 5229 4528 
+Q 5210 4493 5126 4512 
+Q 4979 4544 4742 4547 
+Q 4506 4550 4179 4518 
+Q 3955 4493 3763 4473 
+Q 3571 4454 3366 4442 
+L 3366 3693 
+Q 4224 3693 4864 3705 
+Q 5504 3718 5958 3738 
+L 5958 3347 
+Q 5498 3373 4861 3382 
+Q 4224 3392 3366 3392 
+L 3366 1798 
+Q 3706 1478 4010 1248 
+Q 4314 1018 4634 842 
+Q 4954 666 5318 528 
+Q 5683 390 6157 269 
+Q 6042 160 5974 51 
+Q 5907 -58 5869 -192 
+Q 5434 -13 5069 166 
+Q 4704 346 4400 538 
+Q 4096 730 3840 944 
+Q 3584 1158 3366 1402 
+L 3366 307 
+Q 3366 38 3376 -189 
+Q 3386 -416 3418 -666 
+L 2931 -666 
+Q 2963 -410 2976 -186 
+Q 2989 38 2989 307 
+L 2989 1427 
+Q 2842 1261 2646 1078 
+Q 2451 896 2166 691 
+Q 1882 486 1498 249 
+Q 1114 13 595 -262 
+Q 538 -154 454 -64 
+Q 371 26 243 96 
+Q 826 346 1251 566 
+Q 1677 787 2000 998 
+Q 2323 1210 2556 1424 
+Q 2790 1638 2989 1875 
+L 2989 3392 
+Q 2170 3398 1549 3388 
+Q 928 3379 480 3347 
+L 480 3738 
+Q 934 3712 1552 3702 
+Q 2170 3693 2989 3693 
+L 2989 4403 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-181" d="M 5446 4070 
+Q 5171 4083 4966 4092 
+Q 4762 4102 4525 4105 
+Q 4288 4109 3974 4112 
+Q 3661 4115 3174 4115 
+Q 2701 4115 2393 4112 
+Q 2086 4109 1846 4105 
+Q 1606 4102 1395 4092 
+Q 1184 4083 909 4070 
+L 909 4499 
+Q 1184 4486 1395 4476 
+Q 1606 4467 1846 4460 
+Q 2086 4454 2396 4454 
+Q 2707 4454 3174 4454 
+Q 3661 4454 3974 4454 
+Q 4288 4454 4525 4460 
+Q 4762 4467 4966 4476 
+Q 5171 4486 5446 4499 
+L 5446 4070 
+z
+M 5088 2144 
+Q 4934 2157 4790 2166 
+Q 4646 2176 4444 2179 
+Q 4243 2182 3952 2185 
+Q 3661 2189 3219 2189 
+Q 2842 2189 2560 2185 
+Q 2278 2182 2060 2179 
+Q 1843 2176 1673 2166 
+Q 1504 2157 1350 2144 
+L 1350 2566 
+Q 1504 2554 1657 2544 
+Q 1811 2534 2022 2531 
+Q 2234 2528 2518 2525 
+Q 2803 2522 3219 2522 
+Q 3629 2522 3917 2522 
+Q 4205 2522 4416 2528 
+Q 4627 2534 4780 2544 
+Q 4934 2554 5088 2566 
+L 5088 2144 
+z
+M 5990 486 
+L 5990 32 
+Q 5664 51 5411 60 
+Q 5158 70 4867 73 
+Q 4576 77 4185 80 
+Q 3795 83 3194 83 
+Q 2630 83 2249 80 
+Q 1869 77 1568 73 
+Q 1267 70 998 60 
+Q 730 51 403 32 
+L 403 486 
+Q 730 467 1005 457 
+Q 1280 448 1587 445 
+Q 1894 442 2275 438 
+Q 2656 435 3194 435 
+Q 3795 435 4185 438 
+Q 4576 442 4867 445 
+Q 5158 448 5411 457 
+Q 5664 467 5990 486 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-376" d="M 1562 3264 
+Q 1696 3347 1856 3468 
+Q 2016 3590 2189 3731 
+Q 2362 3872 2538 4029 
+Q 2714 4186 2886 4346 
+Q 2758 4333 2588 4317 
+Q 2419 4301 2188 4288 
+Q 1958 4275 1657 4259 
+Q 1357 4243 966 4224 
+Q 947 4320 880 4435 
+Q 813 4550 704 4646 
+Q 922 4634 1152 4627 
+Q 1382 4621 1648 4624 
+Q 1914 4627 2230 4640 
+Q 2547 4653 2938 4685 
+Q 3821 4749 4400 4841 
+Q 4979 4934 5370 5069 
+Q 5414 4973 5478 4880 
+Q 5542 4787 5613 4730 
+Q 5690 4653 5667 4605 
+Q 5645 4557 5555 4570 
+Q 5446 4582 5273 4579 
+Q 5101 4576 4832 4557 
+Q 4563 4538 4179 4496 
+Q 3795 4454 3270 4390 
+Q 3354 4346 3424 4320 
+Q 3533 4288 3533 4249 
+Q 3533 4211 3418 4179 
+Q 3341 4160 3232 4099 
+Q 3123 4038 2963 3910 
+Q 2893 3853 2790 3776 
+Q 2688 3699 2569 3612 
+Q 2451 3526 2326 3440 
+Q 2202 3354 2093 3277 
+Q 2323 3283 2572 3286 
+Q 2822 3290 3068 3293 
+Q 3315 3296 3542 3299 
+Q 3770 3302 3962 3309 
+Q 4141 3411 4253 3481 
+Q 4365 3552 4432 3603 
+Q 4499 3654 4537 3696 
+Q 4576 3738 4614 3789 
+Q 4838 3578 5056 3494 
+Q 5158 3456 5126 3405 
+Q 5094 3354 4915 3347 
+Q 4864 3347 4793 3328 
+Q 4723 3309 4617 3261 
+Q 4512 3213 4368 3136 
+Q 4224 3059 4019 2944 
+Q 3558 2675 3113 2448 
+Q 2669 2221 2189 2016 
+Q 2477 2022 2765 2032 
+Q 3053 2042 3357 2051 
+Q 3661 2061 3984 2073 
+Q 4307 2086 4672 2099 
+Q 4563 2208 4464 2301 
+Q 4365 2394 4288 2464 
+L 4589 2669 
+Q 4883 2413 5177 2099 
+Q 5472 1786 5715 1491 
+L 5357 1235 
+Q 5299 1357 5193 1501 
+Q 5088 1645 4960 1792 
+L 3475 1715 
+L 3475 154 
+Q 3475 45 3484 -153 
+Q 3494 -352 3507 -634 
+L 3021 -634 
+Q 3046 -358 3056 -156 
+Q 3066 45 3066 154 
+L 3066 1696 
+Q 2534 1670 2198 1651 
+Q 1862 1632 1651 1609 
+Q 1440 1587 1321 1564 
+Q 1203 1542 1114 1517 
+Q 1114 1645 1085 1760 
+Q 1056 1875 998 1997 
+Q 1120 1997 1235 2000 
+Q 1350 2003 1459 2003 
+Q 1658 2086 1907 2204 
+Q 2157 2323 2425 2460 
+Q 2694 2598 2960 2739 
+Q 3226 2880 3450 3008 
+L 2150 2944 
+Q 1811 2931 1644 2908 
+Q 1478 2886 1376 2848 
+Q 1389 2976 1366 3065 
+Q 1344 3155 1267 3258 
+Q 1331 3258 1404 3261 
+Q 1478 3264 1562 3264 
+z
+M 5594 -282 
+Q 5446 -122 5267 48 
+Q 5088 218 4896 381 
+Q 4704 544 4509 691 
+Q 4314 838 4134 954 
+L 4378 1235 
+Q 4787 947 5155 652 
+Q 5523 358 5920 6 
+L 5594 -282 
+z
+M 2336 1024 
+Q 2426 979 2422 931 
+Q 2419 883 2291 851 
+Q 2240 838 2173 796 
+Q 2106 755 1962 630 
+Q 1818 506 1558 262 
+Q 1299 19 858 -397 
+Q 806 -269 729 -189 
+Q 653 -109 480 -64 
+Q 1069 275 1417 614 
+Q 1766 954 1971 1299 
+Q 2042 1222 2141 1148 
+Q 2240 1075 2336 1024 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-33d" d="M 3104 1485 
+Q 2970 1126 2858 899 
+Q 2746 672 2573 474 
+Q 2957 320 3277 160 
+Q 3200 90 3139 13 
+Q 3078 -64 3021 -160 
+Q 2854 -58 2678 35 
+Q 2502 128 2304 218 
+Q 2016 -13 1625 -185 
+Q 1235 -358 666 -525 
+Q 640 -410 589 -314 
+Q 538 -218 442 -109 
+Q 941 -51 1305 70 
+Q 1670 192 1939 371 
+Q 1670 474 1398 554 
+Q 1126 634 858 685 
+Q 979 851 1104 1059 
+Q 1229 1267 1344 1491 
+Q 986 1485 771 1472 
+Q 557 1459 378 1440 
+L 378 1824 
+Q 563 1805 844 1795 
+Q 1126 1786 1491 1786 
+Q 1626 2048 1702 2298 
+Q 1811 2246 1907 2211 
+Q 2003 2176 2125 2157 
+Q 2214 2144 2214 2096 
+Q 2214 2048 2118 1997 
+Q 2010 1946 1901 1786 
+L 2733 1786 
+Q 3046 1786 3254 1795 
+Q 3462 1805 3610 1818 
+L 3610 1466 
+Q 3526 1472 3398 1478 
+Q 3270 1485 3104 1485 
+z
+M 1402 864 
+Q 1606 813 1820 742 
+Q 2035 672 2221 602 
+Q 2368 749 2483 957 
+Q 2598 1165 2707 1491 
+L 1741 1491 
+L 1402 864 
+z
+M 1498 3539 
+Q 1171 3539 899 3529 
+Q 627 3520 416 3494 
+L 416 3872 
+Q 666 3853 1018 3840 
+Q 1370 3827 1792 3827 
+L 1792 4512 
+Q 1792 4858 1728 5178 
+Q 1875 5165 1980 5158 
+Q 2086 5152 2176 5152 
+Q 2266 5152 2272 5113 
+Q 2278 5075 2221 5043 
+Q 2189 5024 2160 4963 
+Q 2131 4902 2131 4813 
+L 2131 3827 
+Q 2522 3834 2883 3846 
+Q 3245 3859 3443 3872 
+L 3443 3494 
+Q 3238 3514 2924 3526 
+Q 2611 3539 2131 3539 
+Q 2451 3315 2704 3104 
+Q 2957 2893 3187 2669 
+L 2906 2381 
+Q 2797 2515 2707 2617 
+Q 2618 2720 2531 2813 
+Q 2445 2906 2349 2995 
+Q 2253 3085 2131 3194 
+Q 2138 2963 2150 2748 
+Q 2163 2534 2176 2336 
+L 1747 2336 
+Q 1773 2579 1782 2857 
+Q 1792 3136 1792 3450 
+Q 1542 3008 1235 2653 
+Q 928 2298 582 2010 
+Q 531 2080 473 2137 
+Q 416 2195 294 2266 
+Q 499 2419 665 2560 
+Q 832 2701 973 2848 
+Q 1114 2995 1242 3164 
+Q 1370 3334 1498 3539 
+z
+M 4666 1178 
+Q 4877 1619 4969 2195 
+Q 5062 2771 5094 3507 
+L 4051 3507 
+Q 3808 2739 3494 2221 
+Q 3405 2278 3318 2320 
+Q 3232 2362 3123 2400 
+Q 3296 2605 3446 2921 
+Q 3597 3238 3712 3612 
+Q 3827 3987 3900 4387 
+Q 3974 4787 3994 5165 
+Q 4256 5056 4525 5056 
+Q 4621 5056 4627 4989 
+Q 4634 4922 4506 4845 
+Q 4467 4819 4435 4774 
+Q 4403 4730 4364 4624 
+Q 4326 4518 4275 4329 
+Q 4224 4141 4147 3834 
+L 5235 3834 
+Q 5517 3834 5709 3846 
+Q 5901 3859 6022 3885 
+L 6022 3462 
+Q 5830 3501 5459 3501 
+Q 5427 3091 5382 2710 
+Q 5338 2330 5267 1987 
+Q 5197 1645 5101 1353 
+Q 5005 1062 4870 838 
+Q 5363 147 6106 -128 
+Q 5997 -230 5933 -313 
+Q 5869 -397 5798 -525 
+Q 5466 -282 5197 -26 
+Q 4928 230 4672 550 
+Q 4358 154 3971 -137 
+Q 3584 -429 3174 -659 
+Q 3110 -570 3030 -490 
+Q 2950 -410 2816 -301 
+Q 3027 -243 3254 -128 
+Q 3482 -13 3702 134 
+Q 3923 282 4115 461 
+Q 4307 640 4454 832 
+Q 4262 1120 4096 1555 
+Q 3930 1990 3808 2554 
+L 4154 2790 
+Q 4179 2586 4224 2374 
+Q 4269 2163 4333 1952 
+Q 4397 1741 4480 1545 
+Q 4563 1350 4666 1178 
+z
+M 3258 4582 
+Q 3226 4576 3187 4547 
+Q 3149 4518 3085 4451 
+Q 3021 4384 2921 4262 
+Q 2822 4141 2682 3942 
+Q 2611 3987 2540 4016 
+Q 2470 4045 2387 4077 
+Q 2592 4301 2729 4528 
+Q 2867 4755 2944 4973 
+Q 3034 4896 3110 4845 
+Q 3187 4794 3258 4755 
+Q 3360 4704 3350 4653 
+Q 3341 4602 3258 4582 
+z
+M 1114 3981 
+Q 986 4205 870 4384 
+Q 755 4563 608 4730 
+L 883 4896 
+Q 1050 4710 1178 4544 
+Q 1306 4378 1440 4173 
+L 1114 3981 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-ca1e" d="M 5786 4902 
+Q 5229 4275 4960 3692 
+Q 4691 3110 4691 2496 
+Q 4691 1421 4950 861 
+Q 5210 301 5754 -275 
+L 5504 -525 
+Q 4890 77 4586 784 
+Q 4282 1491 4282 2490 
+Q 4282 3149 4611 3862 
+Q 4941 4576 5555 5126 
+L 5786 4902 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-99e" d="M 1306 3091 
+Q 1171 2861 1030 2656 
+Q 890 2451 768 2304 
+Q 678 2374 588 2425 
+Q 499 2477 390 2534 
+Q 602 2720 848 3091 
+Q 1094 3462 1331 3949 
+Q 1427 4141 1507 4336 
+Q 1587 4531 1648 4710 
+Q 1709 4890 1750 5037 
+Q 1792 5184 1805 5293 
+Q 1939 5222 2032 5187 
+Q 2125 5152 2234 5133 
+Q 2323 5120 2326 5053 
+Q 2330 4986 2246 4947 
+Q 2214 4934 2179 4896 
+Q 2144 4858 2083 4749 
+Q 2022 4640 1926 4435 
+Q 1830 4230 1690 3885 
+L 1690 -544 
+L 1235 -544 
+Q 1267 -269 1286 86 
+Q 1306 442 1306 787 
+L 1306 3091 
+z
+M 3693 4358 
+Q 3718 3482 3657 2771 
+Q 3597 2061 3469 1549 
+Q 3354 1088 3075 566 
+Q 2797 45 2298 -480 
+Q 2208 -397 2125 -355 
+Q 2042 -314 1894 -275 
+Q 2163 -58 2355 166 
+Q 2547 390 2691 630 
+Q 2835 870 2937 1129 
+Q 3040 1389 3130 1690 
+Q 3181 1862 3216 2070 
+Q 3251 2278 3276 2585 
+Q 3302 2893 3312 3321 
+Q 3322 3750 3322 4358 
+Q 2861 4358 2413 4301 
+L 2413 4742 
+Q 2611 4723 2768 4710 
+Q 2925 4698 3091 4691 
+Q 3258 4685 3456 4681 
+Q 3654 4678 3942 4678 
+Q 4224 4678 4422 4681 
+Q 4621 4685 4784 4691 
+Q 4947 4698 5104 4710 
+Q 5261 4723 5466 4742 
+Q 5421 4627 5353 4361 
+Q 5286 4096 5219 3785 
+Q 5152 3475 5094 3171 
+Q 5037 2867 5011 2669 
+Q 5267 2669 5436 2669 
+Q 5606 2669 5718 2672 
+Q 5830 2675 5894 2678 
+Q 5958 2682 6010 2688 
+Q 5978 2259 5952 1942 
+Q 5926 1626 5904 1386 
+Q 5882 1146 5859 966 
+Q 5837 787 5818 627 
+Q 5779 352 5708 176 
+Q 5638 0 5481 -109 
+Q 5325 -218 5046 -275 
+Q 4768 -333 4314 -358 
+Q 4339 -211 4310 -124 
+Q 4282 -38 4179 70 
+Q 4576 45 4816 57 
+Q 5056 70 5190 150 
+Q 5325 230 5382 393 
+Q 5440 557 5472 832 
+Q 5485 954 5501 1123 
+Q 5517 1293 5533 1494 
+Q 5549 1696 5565 1917 
+Q 5581 2138 5594 2349 
+Q 5382 2349 5232 2349 
+Q 5082 2349 4966 2342 
+Q 4851 2336 4758 2329 
+Q 4666 2323 4570 2317 
+L 4973 4358 
+L 3693 4358 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-31d" d="M 5248 4499 
+L 2970 4499 
+L 2970 3264 
+L 5248 3264 
+L 5248 4499 
+z
+M 4275 2118 
+Q 4986 2118 5424 2134 
+Q 5862 2150 6125 2182 
+L 6125 1766 
+Q 5888 1792 5510 1801 
+Q 5133 1811 4672 1811 
+Q 4845 1485 5017 1225 
+Q 5190 966 5376 758 
+Q 5562 550 5763 380 
+Q 5965 211 6208 70 
+Q 6099 -6 6016 -96 
+Q 5933 -186 5862 -288 
+Q 5344 90 4976 630 
+Q 4608 1171 4390 1811 
+L 4275 1811 
+L 4275 70 
+Q 4275 -77 4284 -253 
+Q 4294 -429 4314 -595 
+L 3846 -595 
+Q 3872 -416 3885 -246 
+Q 3898 -77 3898 70 
+L 3898 1811 
+L 3776 1811 
+Q 3552 1184 3155 653 
+Q 2758 122 2131 -384 
+Q 2061 -288 1974 -214 
+Q 1888 -141 1760 -90 
+Q 2342 243 2748 704 
+Q 3155 1165 3456 1811 
+Q 3053 1811 2678 1798 
+Q 2304 1786 2035 1766 
+L 2035 2182 
+Q 2176 2163 2352 2153 
+Q 2528 2144 2752 2134 
+Q 2976 2125 3257 2121 
+Q 3539 2118 3898 2118 
+L 3898 2963 
+Q 3514 2957 3171 2950 
+Q 2829 2944 2560 2931 
+Q 2573 3085 2579 3299 
+Q 2586 3514 2586 3891 
+Q 2586 4077 2586 4214 
+Q 2586 4352 2582 4464 
+Q 2579 4576 2572 4669 
+Q 2566 4762 2560 4851 
+Q 2842 4826 3254 4813 
+Q 3667 4800 4102 4800 
+Q 4563 4800 4985 4813 
+Q 5408 4826 5670 4851 
+Q 5658 4762 5651 4669 
+Q 5645 4576 5638 4464 
+Q 5632 4352 5632 4214 
+Q 5632 4077 5632 3891 
+Q 5632 3514 5641 3299 
+Q 5651 3085 5670 2931 
+Q 5427 2944 5056 2953 
+Q 4685 2963 4275 2963 
+L 4275 2118 
+z
+M 1222 3290 
+Q 1056 3046 867 2809 
+Q 678 2573 512 2394 
+Q 442 2515 362 2592 
+Q 282 2669 192 2720 
+Q 294 2803 409 2915 
+Q 525 3027 656 3184 
+Q 787 3341 937 3561 
+Q 1088 3782 1267 4090 
+Q 1427 4358 1552 4649 
+Q 1677 4941 1747 5203 
+Q 1875 5114 1968 5072 
+Q 2061 5030 2163 5005 
+Q 2406 4934 2189 4838 
+Q 2131 4806 1984 4572 
+Q 1837 4339 1594 3904 
+L 1594 -589 
+L 1152 -589 
+Q 1184 -314 1203 41 
+Q 1222 397 1222 742 
+L 1222 3290 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-4a2" d="M 3482 858 
+L 3482 77 
+L 5062 77 
+L 5062 858 
+L 3482 858 
+z
+M 1600 -602 
+L 1190 -602 
+Q 1203 -499 1212 -416 
+Q 1222 -333 1225 -243 
+Q 1229 -154 1232 -45 
+Q 1235 64 1235 218 
+L 1235 1645 
+Q 1235 1990 1197 2240 
+Q 1542 2214 2044 2201 
+Q 2547 2189 3315 2189 
+Q 4083 2189 4614 2201 
+Q 5146 2214 5466 2240 
+Q 5427 2010 5427 1645 
+L 5427 269 
+Q 5427 6 5436 -182 
+Q 5446 -371 5472 -550 
+L 5062 -550 
+L 5062 -224 
+L 1600 -224 
+L 1600 -602 
+z
+M 5062 1146 
+L 5062 1894 
+L 3482 1894 
+L 3482 1146 
+L 5062 1146 
+z
+M 3130 1146 
+L 3130 1894 
+L 1600 1894 
+L 1600 1146 
+L 3130 1146 
+z
+M 1600 858 
+L 1600 77 
+L 3130 77 
+L 3130 858 
+L 1600 858 
+z
+M 954 4301 
+Q 954 4634 934 4768 
+Q 1446 4768 1904 4857 
+Q 2362 4947 2707 5114 
+Q 2784 4998 2848 4928 
+Q 2912 4858 2995 4787 
+Q 3066 4730 3046 4691 
+Q 3027 4653 2938 4653 
+Q 2797 4659 2659 4646 
+Q 2522 4634 2272 4595 
+Q 2170 4582 2042 4563 
+Q 1914 4544 1786 4525 
+Q 1658 4506 1533 4490 
+Q 1408 4474 1312 4461 
+L 1312 3002 
+Q 1594 3117 1901 3257 
+Q 2208 3398 2432 3526 
+Q 2330 3667 2240 3785 
+Q 2150 3904 2067 4000 
+L 2330 4192 
+Q 2464 4026 2579 3878 
+Q 2694 3731 2796 3590 
+Q 2899 3450 2998 3306 
+Q 3098 3162 3200 3002 
+L 2886 2803 
+Q 2822 2912 2755 3027 
+Q 2688 3142 2611 3258 
+Q 2413 3168 2169 3053 
+Q 1926 2938 1686 2813 
+Q 1446 2688 1235 2569 
+Q 1024 2451 883 2368 
+Q 851 2464 796 2557 
+Q 742 2650 640 2746 
+Q 717 2778 793 2803 
+Q 870 2829 954 2861 
+L 954 4301 
+z
+M 4051 4454 
+Q 3706 4454 3494 4444 
+Q 3283 4435 3110 4422 
+L 3110 4787 
+Q 3194 4781 3309 4777 
+Q 3424 4774 3584 4771 
+Q 3744 4768 3952 4765 
+Q 4160 4762 4435 4762 
+Q 4934 4762 5260 4768 
+Q 5587 4774 5754 4787 
+L 5600 3258 
+Q 5568 2995 5513 2832 
+Q 5459 2669 5344 2573 
+Q 5229 2477 5030 2432 
+Q 4832 2387 4506 2368 
+Q 4506 2496 4470 2579 
+Q 4435 2662 4320 2790 
+Q 4608 2765 4781 2774 
+Q 4954 2784 5046 2848 
+Q 5139 2912 5177 3033 
+Q 5216 3155 5235 3347 
+L 5344 4454 
+L 4410 4454 
+Q 4378 4032 4307 3721 
+Q 4237 3411 4096 3161 
+Q 3955 2912 3731 2694 
+Q 3507 2477 3174 2246 
+Q 3149 2336 3085 2419 
+Q 3021 2502 2874 2573 
+Q 3187 2726 3404 2902 
+Q 3622 3078 3763 3305 
+Q 3904 3533 3971 3814 
+Q 4038 4096 4051 4454 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-ca1f" d="M 845 5126 
+Q 1459 4576 1788 3862 
+Q 2118 3149 2118 2490 
+Q 2118 1491 1814 784 
+Q 1510 77 896 -525 
+L 646 -275 
+Q 1190 301 1449 861 
+Q 1709 1421 1709 2496 
+Q 1709 3110 1440 3692 
+Q 1171 4275 614 4902 
+L 845 5126 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#STHeitiTC-Light-603"/>
+     <use xlink:href="#STHeitiTC-Light-10c1" transform="translate(100 0)"/>
+     <use xlink:href="#STHeitiTC-Light-54f" transform="translate(200 0)"/>
+     <use xlink:href="#STHeitiTC-Light-ca30" transform="translate(300 0)"/>
+     <use xlink:href="#STHeitiTC-Light-3f5" transform="translate(400 0)"/>
+     <use xlink:href="#STHeitiTC-Light-51c" transform="translate(500 0)"/>
+     <use xlink:href="#STHeitiTC-Light-162" transform="translate(600 0)"/>
+     <use xlink:href="#STHeitiTC-Light-220" transform="translate(700 0)"/>
+     <use xlink:href="#STHeitiTC-Light-200" transform="translate(800 0)"/>
+     <use xlink:href="#STHeitiTC-Light-bf37" transform="translate(900 0)"/>
+     <use xlink:href="#STHeitiTC-Light-1de" transform="translate(1000 0)"/>
+     <use xlink:href="#STHeitiTC-Light-b79" transform="translate(1100 0)"/>
+     <use xlink:href="#STHeitiTC-Light-181" transform="translate(1200 0)"/>
+     <use xlink:href="#STHeitiTC-Light-10b" transform="translate(1300 0)"/>
+     <use xlink:href="#STHeitiTC-Light-45b" transform="translate(1400 0)"/>
+     <use xlink:href="#STHeitiTC-Light-4d0" transform="translate(1500 0)"/>
+     <use xlink:href="#STHeitiTC-Light-376" transform="translate(1600 0)"/>
+     <use xlink:href="#STHeitiTC-Light-33d" transform="translate(1700 0)"/>
+     <use xlink:href="#STHeitiTC-Light-ca1e" transform="translate(1800 0)"/>
+     <use xlink:href="#STHeitiTC-Light-99e" transform="translate(1900 0)"/>
+     <use xlink:href="#STHeitiTC-Light-31d" transform="translate(2000 0)"/>
+     <use xlink:href="#STHeitiTC-Light-4a2" transform="translate(2100 0)"/>
+     <use xlink:href="#STHeitiTC-Light-16" transform="translate(2200 0)"/>
+     <use xlink:href="#STHeitiTC-Light-10b" transform="translate(2255.40625 0)"/>
+     <use xlink:href="#STHeitiTC-Light-a62" transform="translate(2355.40625 0)"/>
+     <use xlink:href="#STHeitiTC-Light-a26" transform="translate(2455.40625 0)"/>
+     <use xlink:href="#STHeitiTC-Light-ca1f" transform="translate(2555.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <!-- r[n] -->
+    <g style="fill: #17324d" transform="translate(54.935938 232.56) scale(0.1 -0.1)">
+     <use xlink:href="#STHeitiTC-Light-54"/>
+     <use xlink:href="#STHeitiTC-Light-3d" transform="translate(30.09375 0)"/>
+     <use xlink:href="#STHeitiTC-Light-50" transform="translate(65.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-3f" transform="translate(126.1875 0)"/>
+    </g>
+   </g>
+   <g id="text_22">
+    <!-- $z^{-1}$ -->
+    <g style="fill: #17324d" transform="translate(118.205 249.937) scale(0.11 -0.11)">
+     <use xlink:href="#DejaVuSans-Oblique-5d" transform="translate(0 0.665625)"/>
+     <use xlink:href="#DejaVuSans-c9c" transform="translate(56.95638 41.965625) scale(0.7)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(115.608724 41.965625) scale(0.7)"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <!-- r[n−1] -->
+    <g style="fill: #17324d" transform="translate(177.475937 232.56) scale(0.1 -0.1)">
+     <use xlink:href="#STHeitiTC-Light-54"/>
+     <use xlink:href="#STHeitiTC-Light-3d" transform="translate(30.09375 0)"/>
+     <use xlink:href="#STHeitiTC-Light-50" transform="translate(65.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-bf48" transform="translate(126.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-13" transform="translate(186.78125 0)"/>
+     <use xlink:href="#STHeitiTC-Light-3f" transform="translate(242.1875 0)"/>
+    </g>
+   </g>
+   <g id="text_24">
+    <!-- $z^{-1}$ -->
+    <g style="fill: #17324d" transform="translate(246.545 249.937) scale(0.11 -0.11)">
+     <use xlink:href="#DejaVuSans-Oblique-5d" transform="translate(0 0.665625)"/>
+     <use xlink:href="#DejaVuSans-c9c" transform="translate(56.95638 41.965625) scale(0.7)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(115.608724 41.965625) scale(0.7)"/>
+    </g>
+   </g>
+   <g id="text_25">
+    <!-- r[n−2] -->
+    <g style="fill: #17324d" transform="translate(305.815937 232.56) scale(0.1 -0.1)">
+     <use xlink:href="#STHeitiTC-Light-54"/>
+     <use xlink:href="#STHeitiTC-Light-3d" transform="translate(30.09375 0)"/>
+     <use xlink:href="#STHeitiTC-Light-50" transform="translate(65.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-bf48" transform="translate(126.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-14" transform="translate(186.78125 0)"/>
+     <use xlink:href="#STHeitiTC-Light-3f" transform="translate(242.1875 0)"/>
+    </g>
+   </g>
+   <g id="text_26">
+    <!-- $z^{-1}$ -->
+    <g style="fill: #17324d" transform="translate(374.885 249.937) scale(0.11 -0.11)">
+     <use xlink:href="#DejaVuSans-Oblique-5d" transform="translate(0 0.665625)"/>
+     <use xlink:href="#DejaVuSans-c9c" transform="translate(56.95638 41.965625) scale(0.7)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(115.608724 41.965625) scale(0.7)"/>
+    </g>
+   </g>
+   <g id="text_27">
+    <!-- r[n−3] -->
+    <g style="fill: #17324d" transform="translate(434.155937 232.56) scale(0.1 -0.1)">
+     <use xlink:href="#STHeitiTC-Light-54"/>
+     <use xlink:href="#STHeitiTC-Light-3d" transform="translate(30.09375 0)"/>
+     <use xlink:href="#STHeitiTC-Light-50" transform="translate(65.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-bf48" transform="translate(126.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-15" transform="translate(186.78125 0)"/>
+     <use xlink:href="#STHeitiTC-Light-3f" transform="translate(242.1875 0)"/>
+    </g>
+   </g>
+   <g id="text_28">
+    <!-- $z^{-1}$ -->
+    <g style="fill: #17324d" transform="translate(503.225 249.937) scale(0.11 -0.11)">
+     <use xlink:href="#DejaVuSans-Oblique-5d" transform="translate(0 0.665625)"/>
+     <use xlink:href="#DejaVuSans-c9c" transform="translate(56.95638 41.965625) scale(0.7)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(115.608724 41.965625) scale(0.7)"/>
+    </g>
+   </g>
+   <g id="text_29">
+    <!-- r[n−4] -->
+    <g style="fill: #17324d" transform="translate(562.495937 232.56) scale(0.1 -0.1)">
+     <use xlink:href="#STHeitiTC-Light-54"/>
+     <use xlink:href="#STHeitiTC-Light-3d" transform="translate(30.09375 0)"/>
+     <use xlink:href="#STHeitiTC-Light-50" transform="translate(65.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-bf48" transform="translate(126.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-16" transform="translate(186.78125 0)"/>
+     <use xlink:href="#STHeitiTC-Light-3f" transform="translate(242.1875 0)"/>
+    </g>
+   </g>
+   <g id="text_30">
+    <!-- r -->
+    <g style="fill: #17324d" transform="translate(22.284844 249.552) scale(0.11 -0.11)">
+     <use xlink:href="#STHeitiTC-Light-54"/>
+    </g>
+   </g>
+   <g id="text_31">
+    <!-- + -->
+    <g style="fill: #17324d" transform="translate(115.164375 344.16) scale(0.12 -0.12)">
+     <use xlink:href="#STHeitiTC-Light-d"/>
+    </g>
+   </g>
+   <g id="text_32">
+    <!-- + -->
+    <g style="fill: #17324d" transform="translate(338.364375 344.16) scale(0.12 -0.12)">
+     <use xlink:href="#STHeitiTC-Light-d"/>
+    </g>
+   </g>
+   <g id="text_33">
+    <!-- r[n−2] -->
+    <g style="fill: #17324d" transform="translate(551.335938 343.44) scale(0.1 -0.1)">
+     <use xlink:href="#STHeitiTC-Light-54"/>
+     <use xlink:href="#STHeitiTC-Light-3d" transform="translate(30.09375 0)"/>
+     <use xlink:href="#STHeitiTC-Light-50" transform="translate(65.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-bf48" transform="translate(126.1875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-14" transform="translate(186.78125 0)"/>
+     <use xlink:href="#STHeitiTC-Light-3f" transform="translate(242.1875 0)"/>
+    </g>
+   </g>
+   <g id="text_34">
+    <!-- $c_0$ -->
+    <g style="fill: #17324d" transform="translate(113.135 382.498) scale(0.11 -0.11)">
+     <use xlink:href="#DejaVuSans-Oblique-46"/>
+     <use xlink:href="#DejaVuSans-13" transform="translate(54.980469 -14.999951) scale(0.7)"/>
+    </g>
+   </g>
+   <g id="text_35">
+    <!-- $c_1$ -->
+    <g style="fill: #17324d" transform="translate(336.335 382.553) scale(0.11 -0.11)">
+     <use xlink:href="#DejaVuSans-Oblique-46"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(54.980469 -14.999951) scale(0.7)"/>
+    </g>
+   </g>
+   <g id="text_36">
+    <!-- $c_2$ -->
+    <g style="fill: #17324d" transform="translate(559.535 382.553) scale(0.11 -0.11)">
+     <use xlink:href="#DejaVuSans-Oblique-46"/>
+     <use xlink:href="#DejaVuSans-15" transform="translate(54.980469 -14.999951) scale(0.7)"/>
+    </g>
+   </g>
+   <g id="text_37">
+    <!-- + -->
+    <g style="fill: #17324d" transform="translate(616.248375 410.688) scale(0.12 -0.12)">
+     <use xlink:href="#STHeitiTC-Light-d"/>
+    </g>
+   </g>
+   <g id="text_38">
+    <!-- 输出 -->
+    <g style="fill: #17324d" transform="translate(643.48 390.924) scale(0.11 -0.11)">
+     <use xlink:href="#STHeitiTC-Light-8a9"/>
+     <use xlink:href="#STHeitiTC-Light-15b" transform="translate(100 0)"/>
+    </g>
+   </g>
+   <g id="text_39">
+    <!-- x[n] -->
+    <g style="fill: #17324d" transform="translate(69.884687 468.54) scale(0.11 -0.11)">
+     <defs>
+      <path id="STHeitiTC-Light-5a" d="M 1530 1805 
+L 544 384 
+L 26 384 
+L 1267 2176 
+L 147 3782 
+L 672 3782 
+L 1530 2554 
+L 2381 3782 
+L 2906 3782 
+L 1792 2182 
+L 3053 384 
+L 2522 384 
+L 1530 1805 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#STHeitiTC-Light-5a"/>
+     <use xlink:href="#STHeitiTC-Light-3d" transform="translate(48 0)"/>
+     <use xlink:href="#STHeitiTC-Light-50" transform="translate(83.09375 0)"/>
+     <use xlink:href="#STHeitiTC-Light-3f" transform="translate(144.09375 0)"/>
+    </g>
+   </g>
+   <g id="text_40">
+    <!-- A节：($c_0$,$c_1$,$c_2$)=(1,2,2) -->
+    <g style="fill: #17324d" transform="translate(171.77 468.43) scale(0.11 -0.11)">
+     <defs>
+      <path id="STHeitiTC-Light-23" d="M 2438 5165 
+L 4582 384 
+L 4090 384 
+L 3366 1952 
+L 1382 1952 
+L 666 384 
+L 154 384 
+L 2323 5165 
+L 2438 5165 
+z
+M 2381 4147 
+L 1594 2419 
+L 3162 2419 
+L 2381 4147 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-a" d="M 1466 5370 
+L 1978 5370 
+Q 1651 4704 1475 3865 
+Q 1299 3027 1299 2176 
+Q 1299 506 1824 -762 
+L 1338 -762 
+Q 832 480 832 2118 
+Q 832 3891 1466 5370 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-e" d="M 922 1229 
+L 1344 1030 
+L 710 -154 
+L 397 -19 
+L 922 1229 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-b" d="M 896 5370 
+Q 1530 3891 1530 2118 
+Q 1530 480 1024 -762 
+L 538 -762 
+Q 1062 506 1062 2176 
+Q 1062 3027 886 3865 
+Q 710 4704 384 5370 
+L 896 5370 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-1f" d="M 3520 3584 
+L 3520 3155 
+L 358 3155 
+L 358 3584 
+L 3520 3584 
+z
+M 3520 2208 
+L 3520 1779 
+L 358 1779 
+L 358 2208 
+L 3520 2208 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#STHeitiTC-Light-23" transform="translate(0 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-386" transform="translate(73.999924 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-ca30" transform="translate(173.999832 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-a" transform="translate(273.999741 0.09375)"/>
+     <use xlink:href="#DejaVuSans-Oblique-46" transform="translate(310.899704 0.09375)"/>
+     <use xlink:href="#DejaVuSans-13" transform="translate(365.880173 -14.906201) scale(0.7)"/>
+     <use xlink:href="#STHeitiTC-Light-e" transform="translate(413.150681 0.09375)"/>
+     <use xlink:href="#DejaVuSans-Oblique-46" transform="translate(440.850647 0.09375)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(495.831116 -14.906201) scale(0.7)"/>
+     <use xlink:href="#STHeitiTC-Light-e" transform="translate(543.101624 0.09375)"/>
+     <use xlink:href="#DejaVuSans-Oblique-46" transform="translate(570.80159 0.09375)"/>
+     <use xlink:href="#DejaVuSans-15" transform="translate(625.782059 -14.906201) scale(0.7)"/>
+     <use xlink:href="#STHeitiTC-Light-b" transform="translate(673.052567 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-1f" transform="translate(709.95253 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-a" transform="translate(770.552475 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-13" transform="translate(807.452438 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-e" transform="translate(862.852386 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-14" transform="translate(890.552353 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-e" transform="translate(945.952301 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-14" transform="translate(973.652267 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-b" transform="translate(1029.052216 0.09375)"/>
+    </g>
+   </g>
+   <g id="text_41">
+    <!-- B节：($c_0$,$c_1$,$c_2$)=(2,3,6) -->
+    <g style="fill: #17324d" transform="translate(412.59 468.43) scale(0.11 -0.11)">
+     <defs>
+      <path id="STHeitiTC-Light-24" d="M 570 4979 
+L 1478 4979 
+Q 2202 4979 2576 4688 
+Q 2950 4397 2950 3853 
+Q 2950 3552 2800 3299 
+Q 2650 3046 2362 2893 
+Q 2835 2739 3081 2432 
+Q 3328 2125 3328 1702 
+Q 3328 1133 2912 758 
+Q 2496 384 1837 384 
+L 570 384 
+L 570 4979 
+z
+M 1024 4531 
+L 1024 3059 
+L 1286 3059 
+Q 1888 3059 2182 3251 
+Q 2477 3443 2477 3853 
+Q 2477 4531 1555 4531 
+L 1024 4531 
+z
+M 1024 2598 
+L 1024 832 
+L 1594 832 
+Q 2086 832 2320 931 
+Q 2554 1030 2701 1238 
+Q 2848 1446 2848 1664 
+Q 2848 1882 2765 2048 
+Q 2682 2214 2518 2342 
+Q 2355 2470 2128 2534 
+Q 1901 2598 1280 2598 
+L 1024 2598 
+z
+" transform="scale(0.015625)"/>
+      <path id="STHeitiTC-Light-18" d="M 2349 5094 
+L 2726 4851 
+L 1485 2970 
+Q 1747 3059 1984 3059 
+Q 2496 3059 2880 2652 
+Q 3264 2246 3264 1660 
+Q 3264 1075 2845 672 
+Q 2426 269 1827 269 
+Q 1229 269 829 678 
+Q 429 1088 429 1677 
+Q 429 1958 537 2256 
+Q 646 2554 954 3014 
+L 2349 5094 
+z
+M 2810 1683 
+Q 2810 2086 2528 2368 
+Q 2246 2650 1843 2650 
+Q 1440 2650 1158 2368 
+Q 877 2086 877 1683 
+Q 877 1280 1161 998 
+Q 1446 717 1843 717 
+Q 2240 717 2525 998 
+Q 2810 1280 2810 1683 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#STHeitiTC-Light-24" transform="translate(0 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-386" transform="translate(57.399948 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-ca30" transform="translate(157.399857 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-a" transform="translate(257.399765 0.09375)"/>
+     <use xlink:href="#DejaVuSans-Oblique-46" transform="translate(294.299728 0.09375)"/>
+     <use xlink:href="#DejaVuSans-13" transform="translate(349.280197 -14.906201) scale(0.7)"/>
+     <use xlink:href="#STHeitiTC-Light-e" transform="translate(396.550705 0.09375)"/>
+     <use xlink:href="#DejaVuSans-Oblique-46" transform="translate(424.250671 0.09375)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(479.23114 -14.906201) scale(0.7)"/>
+     <use xlink:href="#STHeitiTC-Light-e" transform="translate(526.501648 0.09375)"/>
+     <use xlink:href="#DejaVuSans-Oblique-46" transform="translate(554.201614 0.09375)"/>
+     <use xlink:href="#DejaVuSans-15" transform="translate(609.182083 -14.906201) scale(0.7)"/>
+     <use xlink:href="#STHeitiTC-Light-b" transform="translate(656.452591 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-1f" transform="translate(693.352554 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-a" transform="translate(753.952499 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-14" transform="translate(790.852463 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-e" transform="translate(846.252411 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-15" transform="translate(873.952377 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-e" transform="translate(929.352325 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-18" transform="translate(957.052292 0.09375)"/>
+     <use xlink:href="#STHeitiTC-Light-b" transform="translate(1012.45224 0.09375)"/>
+    </g>
+   </g>
+   <g id="text_42">
+    <!-- y[n] -->
+    <g style="fill: #17324d" transform="translate(633.157031 468.54) scale(0.11 -0.11)">
+     <defs>
+      <path id="STHeitiTC-Light-5b" d="M 122 3782 
+L 582 3782 
+L 1754 1165 
+L 2886 3782 
+L 3354 3782 
+L 1325 -858 
+L 864 -858 
+L 1517 640 
+L 122 3782 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#STHeitiTC-Light-5b"/>
+     <use xlink:href="#STHeitiTC-Light-3d" transform="translate(53.59375 0)"/>
+     <use xlink:href="#STHeitiTC-Light-50" transform="translate(88.6875 0)"/>
+     <use xlink:href="#STHeitiTC-Light-3f" transform="translate(149.6875 0)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p89eb2a17a7">
+   <rect x="7.2" y="7.2" width="669.6" height="498.96"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,156 @@
+{
+  "chapter": "04",
+  "checks": 37,
+  "status": "PASS",
+  "details": [
+    {
+      "name": "ex07 direct sum",
+      "max_error": 4.965068306494546e-16
+    },
+    {
+      "name": "ex08 geometric 0.5",
+      "max_error": 9.155133597044475e-16
+    },
+    {
+      "name": "ex08 geometric -0.5",
+      "max_error": 8.95090418262362e-16
+    },
+    {
+      "name": "ex08 geometric 0.8",
+      "max_error": 2.7012892057857034e-15
+    },
+    {
+      "name": "ex19 degenerate",
+      "max_error": 1.0779367755043061e-14
+    },
+    {
+      "name": "ex20 combined",
+      "max_error": 5.88418203051333e-15
+    },
+    {
+      "name": "rectangle 4",
+      "max_error": 1.3506446028928517e-15
+    },
+    {
+      "name": "rectangle DC 4",
+      "max_error": 0.0
+    },
+    {
+      "name": "rectangle zeros 4",
+      "max_error": 4.681934793881733e-16
+    },
+    {
+      "name": "rectangle 5",
+      "max_error": 1.790180836524724e-15
+    },
+    {
+      "name": "rectangle DC 5",
+      "max_error": 0.0
+    },
+    {
+      "name": "rectangle zeros 5",
+      "max_error": 6.955527313080394e-16
+    },
+    {
+      "name": "ex27 conjugate symmetry",
+      "max_error": 0.0
+    },
+    {
+      "name": "ex29 Parseval",
+      "max_error": 2.220446049250313e-16
+    },
+    {
+      "name": "ex30 full causal response",
+      "max_error": 4.6629367034256575e-15
+    },
+    {
+      "name": "ex30 first four",
+      "max_error": 1.6653345369377348e-16
+    },
+    {
+      "name": "ex32 echo magnitude",
+      "max_error": 1.1102230246251565e-15
+    },
+    {
+      "name": "q02 inverse",
+      "max_error": 7.850462293418876e-17
+    },
+    {
+      "name": "q04 spectrum points",
+      "max_error": 2.4492935982947064e-16
+    },
+    {
+      "name": "q05 amplitudes",
+      "max_error": 0.0
+    },
+    {
+      "name": "q08 difference",
+      "max_error": 1.6653345369377348e-14
+    },
+    {
+      "name": "q09 energy",
+      "max_error": 0.0
+    },
+    {
+      "name": "q13 ordered modulation",
+      "max_error": 9.155133597044475e-16
+    },
+    {
+      "name": "q14 real asymmetric spectrum",
+      "max_error": 1.7763568394002505e-15
+    },
+    {
+      "name": "q15 periodic power",
+      "max_error": 0.0
+    },
+    {
+      "name": "q17 finite Parseval",
+      "max_error": 0.0
+    },
+    {
+      "name": "q17 derivative transform",
+      "max_error": 3.510833468576701e-16
+    },
+    {
+      "name": "q18 transient",
+      "max_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "q18 threshold",
+      "max_error": 0.0
+    },
+    {
+      "name": "q20 onset",
+      "max_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "q20 steady",
+      "max_error": 1.0769163338864018e-14
+    },
+    {
+      "name": "q16 bandstop inverse integral",
+      "max_error": 1.6653345369377348e-16
+    },
+    {
+      "name": "q16 energy from bandwidth",
+      "max_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "convolution theorem",
+      "max_error": 5.9580819677934555e-15
+    },
+    {
+      "name": "cross Parseval",
+      "max_error": 4.440892098500626e-16
+    },
+    {
+      "name": "periodic product 0.17",
+      "max_error": 1.5700924586837752e-16
+    },
+    {
+      "name": "periodic product 1.23",
+      "max_error": 3.1401849173675503e-16
+    }
+  ],
+  "limit": "数值检查不替代一般证明；线谱使用逆变换解析核对；中文正文对照未完成"
+}

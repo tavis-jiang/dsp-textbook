@@ -1,0 +1,479 @@
+{
+  "status": "PASS",
+  "count": 118,
+  "checks": [
+    {
+      "name": "ex1",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex2",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex3/5冲激",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex4归一",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex5状态",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex6DC",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex8FIR转置",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex9级联",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex10根",
+      "max_abs_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "ex11并联",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex12直接项",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex15边界根",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex16极限环",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex17节点和总递推",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex17前三点",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex18形式全通",
+      "max_abs_error": 4.440892098500626e-16
+    },
+    {
+      "name": "ex19代数环",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex20资源",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex21相消",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex21扰动",
+      "max_abs_error": 8.881784197001252e-15
+    },
+    {
+      "name": "ex22状态",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex22非零映射(1, 2)",
+      "max_abs_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "ex22非零映射(2, -1)",
+      "max_abs_error": 4.440892098500626e-16
+    },
+    {
+      "name": "ex22非零映射(-0.3, 0.7)",
+      "max_abs_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "ex23分母",
+      "max_abs_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "ex23SOS",
+      "max_abs_error": 4.440892098500626e-16
+    },
+    {
+      "name": "ex24噪声",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex25重根",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex27反转乘积",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex28格型",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex28负延迟标签",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex29降阶",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex30IIR",
+      "max_abs_error": 6.938893903907228e-18
+    },
+    {
+      "name": "ex31舍入",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex31回绕",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex32模加",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex33根",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex34FIR界",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex35噪声",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex36卷积",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex36能量",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex37正环",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex37负环",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex37向偶数",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex38回绕周期",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "ex38理想极点模",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q1/2",
+      "max_abs_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "q3并联",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q4折叠",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q5",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q6",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q8格型",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q9节点",
+      "max_abs_error": 5.551115123125783e-17
+    },
+    {
+      "name": "q9不稳",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q10增益",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q11计数",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q12扰动",
+      "max_abs_error": 9.298117831235686e-16
+    },
+    {
+      "name": "q13转置冲激",
+      "max_abs_error": 2.7755575615628914e-17
+    },
+    {
+      "name": "q14状态",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q15SOS",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q16并联",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q18格型",
+      "max_abs_error": 2.7755575615628914e-17
+    },
+    {
+      "name": "q19根",
+      "max_abs_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "q20逆格型",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q21格式",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q22原根",
+      "max_abs_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "q22量化根",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q23量化",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q24上界",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q25方差",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q26卷积能量",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q27环",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q27截断",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q28噪声",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "q29正确冲激",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "正文代码DFII([2], [4])",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "正文代码TDFII([2], [4])",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "独立DFI vs scipy([2], [4])",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "正文代码DFII([0, 0, 0, 1], [1])",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "正文代码TDFII([0, 0, 0, 1], [1])",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "独立DFI vs scipy([0, 0, 0, 1], [1])",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "正文代码DFII([1], [1, -0.5])",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "正文代码TDFII([1], [1, -0.5])",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "独立DFI vs scipy([1], [1, -0.5])",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "正文代码DFII([1, 2, 3, 4], [2, -0.8, 0.2])",
+      "max_abs_error": 1.9860273225978185e-15
+    },
+    {
+      "name": "正文代码TDFII([1, 2, 3, 4], [2, -0.8, 0.2])",
+      "max_abs_error": 1.7763568394002505e-15
+    },
+    {
+      "name": "独立DFI vs scipy([1, 2, 3, 4], [2, -0.8, 0.2])",
+      "max_abs_error": 1.9860273225978185e-15
+    },
+    {
+      "name": "正文代码DFII([1, 0.5], [1, -0.75, 0.125])",
+      "max_abs_error": 9.155133597044475e-16
+    },
+    {
+      "name": "正文代码TDFII([1, 0.5], [1, -0.75, 0.125])",
+      "max_abs_error": 1.7763568394002505e-15
+    },
+    {
+      "name": "独立DFI vs scipy([1, 0.5], [1, -0.75, 0.125])",
+      "max_abs_error": 8.886119947416683e-16
+    },
+    {
+      "name": "正文代码DFII([1j, 2], [1, 0.3j, 0.1])",
+      "max_abs_error": 1.831026719408895e-15
+    },
+    {
+      "name": "正文代码TDFII([1j, 2], [1, 0.3j, 0.1])",
+      "max_abs_error": 1.831026719408895e-15
+    },
+    {
+      "name": "独立DFI vs scipy([1j, 2], [1, 0.3j, 0.1])",
+      "max_abs_error": 1.831026719408895e-15
+    },
+    {
+      "name": "拒绝非法系数direct2([], [1])",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "拒绝非法系数direct2([1], [])",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "拒绝非法系数direct2([1], [0])",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "拒绝非法系数transposed2([], [1])",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "拒绝非法系数transposed2([1], [])",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "拒绝非法系数transposed2([1], [0])",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "格型FIRvs卷积[0.25, 0.5, 0.3333333333333333]",
+      "max_abs_error": 4.440892098500626e-16
+    },
+    {
+      "name": "逆格型vs递推[0.25, 0.5, 0.3333333333333333]",
+      "max_abs_error": 4.440892098500626e-16
+    },
+    {
+      "name": "FIR接逆格型恢复[0.25, 0.5, 0.3333333333333333]",
+      "max_abs_error": 4.440892098500626e-16
+    },
+    {
+      "name": "格型FIRvs卷积[0.5, 0.2]",
+      "max_abs_error": 4.440892098500626e-16
+    },
+    {
+      "name": "逆格型vs递推[0.5, 0.2]",
+      "max_abs_error": 8.881784197001252e-16
+    },
+    {
+      "name": "FIR接逆格型恢复[0.5, 0.2]",
+      "max_abs_error": 4.996003610813204e-16
+    },
+    {
+      "name": "格型FIRvs卷积[0.2, 0.3, -0.4]",
+      "max_abs_error": 4.440892098500626e-16
+    },
+    {
+      "name": "逆格型vs递推[0.2, 0.3, -0.4]",
+      "max_abs_error": 4.440892098500626e-16
+    },
+    {
+      "name": "FIR接逆格型恢复[0.2, 0.3, -0.4]",
+      "max_abs_error": 6.661338147750939e-16
+    },
+    {
+      "name": "格型FIRvs卷积[-0.8, 0.6, 0.7, -0.3]",
+      "max_abs_error": 5.551115123125783e-16
+    },
+    {
+      "name": "逆格型vs递推[-0.8, 0.6, 0.7, -0.3]",
+      "max_abs_error": 2.6645352591003757e-15
+    },
+    {
+      "name": "FIR接逆格型恢复[-0.8, 0.6, 0.7, -0.3]",
+      "max_abs_error": 1.3322676295501878e-15
+    },
+    {
+      "name": "四类折叠[1, 2, 3, 2, 1]",
+      "max_abs_error": 5.551115123125783e-16
+    },
+    {
+      "name": "四类折叠[1, 2, 2, 1]",
+      "max_abs_error": 4.440892098500626e-16
+    },
+    {
+      "name": "四类折叠[1, 2, 0, -2, -1]",
+      "max_abs_error": 8.881784197001252e-16
+    },
+    {
+      "name": "四类折叠[1, 2, -2, -1]",
+      "max_abs_error": 4.440892098500626e-16
+    },
+    {
+      "name": "噪声冲激能量",
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "370四根正确展开",
+      "max_abs_error": 4.440892098500626e-16
+    },
+    {
+      "name": "370四阶中项等价写法",
+      "max_abs_error": 0.0
+    }
+  ],
+  "scope": "实际执行正文代码；状态/格型/量化算法与独立递推及卷积交叉；不替代一般证明"
+}
