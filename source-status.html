@@ -1,48 +1,47 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="数字信号处理完整自学教材：十三章正文、408个编号例题、340道练习与独立解析；两套原创模拟卷、原卷逐题解析及中文二版24题详解。"><title>来源状态与缺口 · DSP 随身教材</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="katex/katex.min.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head><body><a class="skip" href="#content">跳到正文</a><header><button id="menu" aria-label="打开章节目录" aria-expanded="false">目录</button><a class="brand" href="index.html"><span class="mark">∿</span><strong>数字信号处理</strong><span class="edition">随身教材</span></a><button id="search-open">搜索教材 <kbd>/</kbd></button></header><aside id="sidebar"><a class="overview" href="index.html">全书概览</a><div class="nav-label">十三章 · 从采样到滤波器</div><nav aria-label="章节目录"><a href="01.html" data-page="01.html"><span>01</span>采样序列与下标</a><a href="02.html" data-page="02.html"><span>02</span>离散系统与性质</a><a href="03.html" data-page="03.html"><span>03</span>冲激响应卷积与差分方程</a><a href="04.html" data-page="04.html"><span>04</span>复数正弦与离散频谱</a><a href="05.html" data-page="05.html"><span>05</span>z变换与收敛域</a><a href="06.html" data-page="06.html"><span>06</span>采样重建与变采样率</a><a href="07.html" data-page="07.html"><span>07</span>系统函数与频率分析</a><a href="08.html" data-page="08.html"><span>08</span>DFT与频域计算</a><a href="09.html" data-page="09.html"><span>09</span>FFT与蝶形计算</a><a href="10.html" data-page="10.html"><span>10</span>系统的实现结构</a><a href="11.html" data-page="11.html"><span>11</span>IIR滤波器设计</a><a href="12.html" data-page="12.html"><span>12</span>FIR滤波器设计</a><a href="13.html" data-page="13.html"><span>13</span>闭卷公式与综合训练</a></nav><div class="nav-label">查阅工具</div><a class="utility" href="formulas.html">符号与公式索引</a><a class="utility" href="sources.html">范围与资料对应</a><a class="utility" href="exam-2022-b.html">往年B卷完整解析</a><a class="utility" href="homework.html">中文二版24题详解</a><a class="utility" href="coverage.html">知识覆盖与题目定位</a><a class="utility" href="source-status.html">来源与未完成对照</a><a class="utility" href="verification.html">实际核验记录</a><p class="sidebar-note">ICE3301-03 · 2026 秋<br>先独立练习，再查看解析。</p></aside><main id="content"><div class="page-meta">资料<span>数字信号处理 / 来源状态与缺口</span></div><div class="notice" id="local">本站收录重写正文、独立解析、原创教学图与原卷解题说明；中文二版对应正文及24个目标题已对照；第三版已读试读1–10页，其余正文和24题版次差异仍缺，详见来源状态。原始课件、试卷及课程快照保留在本地课程文件夹，灰色下划线文字是资料名称，不是在线下载链接。</div><h1 id="来源状态与具体未完成项">来源状态与具体未完成项</h1>
-<p>更新：2026-11-28（Asia/Shanghai）。此前“中文正文和20道原题均未取得”的记录已被新证据修正：用户已有的2016中文第二版已经找到、实际阅读并用于对照。<strong>已读指定第三版前言、目录及正文1–10页；其余正文和24题版次差异仍缺。</strong>
-分章历史日志保留当时状态，以本页为当前结论。</p>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="数字信号处理完整自学教材：十三章正文、408个编号例题、340道练习与独立解析；两套原创模拟卷、原卷逐题解析及中文两版24题详解。"><title>来源状态与缺口 · DSP 随身教材</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="katex/katex.min.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head><body><a class="skip" href="#content">跳到正文</a><header><button id="menu" aria-label="打开章节目录" aria-expanded="false">目录</button><a class="brand" href="index.html"><span class="mark">∿</span><strong>数字信号处理</strong><span class="edition">随身教材</span></a><button id="search-open">搜索教材 <kbd>/</kbd></button></header><aside id="sidebar"><a class="overview" href="index.html">全书概览</a><div class="nav-label">十三章 · 从采样到滤波器</div><nav aria-label="章节目录"><a href="01.html" data-page="01.html"><span>01</span>采样序列与下标</a><a href="02.html" data-page="02.html"><span>02</span>离散系统与性质</a><a href="03.html" data-page="03.html"><span>03</span>冲激响应卷积与差分方程</a><a href="04.html" data-page="04.html"><span>04</span>复数正弦与离散频谱</a><a href="05.html" data-page="05.html"><span>05</span>z变换与收敛域</a><a href="06.html" data-page="06.html"><span>06</span>采样重建与变采样率</a><a href="07.html" data-page="07.html"><span>07</span>系统函数与频率分析</a><a href="08.html" data-page="08.html"><span>08</span>DFT与频域计算</a><a href="09.html" data-page="09.html"><span>09</span>FFT与蝶形计算</a><a href="10.html" data-page="10.html"><span>10</span>系统的实现结构</a><a href="11.html" data-page="11.html"><span>11</span>IIR滤波器设计</a><a href="12.html" data-page="12.html"><span>12</span>FIR滤波器设计</a><a href="13.html" data-page="13.html"><span>13</span>闭卷公式与综合训练</a></nav><div class="nav-label">查阅工具</div><a class="utility" href="formulas.html">符号与公式索引</a><a class="utility" href="sources.html">范围与资料对应</a><a class="utility" href="exam-2022-b.html">往年B卷完整解析</a><a class="utility" href="homework.html">中文两版24题详解</a><a class="utility" href="chinese-third-review.html">第三版阅读与版差</a><a class="utility" href="coverage.html">知识覆盖与题目定位</a><a class="utility" href="source-status.html">来源与未完成对照</a><a class="utility" href="verification.html">实际核验记录</a><p class="sidebar-note">ICE3301-03 · 2026 秋<br>先独立练习，再查看解析。</p></aside><main id="content"><div class="page-meta">资料<span>数字信号处理 / 来源状态与缺口</span></div><div class="notice" id="local">本站收录重写正文、独立解析、原创教学图与原卷解题说明；中文二版与2022第三版对应正文、附录及24个目标题版差已对照；实际阅读与验证边界详见来源状态。原始课件、试卷及课程快照保留在本地课程文件夹，灰色下划线文字是资料名称，不是在线下载链接。</div><h1 id="来源状态与具体未完成项">来源状态与具体未完成项</h1>
+<p>更新：2026-11-28（Asia/Shanghai）。<strong>指定的2022中文第三版完整教材已取得；九章正文、附录A–H文字及24个目标题版差已对照。</strong>
+此前“仅有试读1–10页”和浏览器阻塞均已解除。准确的实际阅读、看图页码、推导修订与限制见<a
+href="chinese-third-review.html">第三版对照记录</a>。</p>
 <h2 id="已取得并实际使用">已取得并实际使用</h2>
 <ul>
-<li>本届ICE3301-03、陈文、Canvas93861。11月27日刷新大纲、7份课件、5份作业和7模块；公告API为空不等于没有课堂口头通知。大纲含基础16、采样9、设计与实现19、DFT/FFT20学时，自学条目也已纳入正文。</li>
-<li>七份PPT共325物理页已逐页归属到84个知识单元；关键图、公式的实际看图页码见<span
+<li><p>本届ICE3301-03、陈文、Canvas93861。11月27日刷新大纲、7份课件、5份作业和7模块；公告API为空不等于没有课堂口头通知。大纲含基础16、采样9、设计与实现19、DFT/FFT20学时，自学条目也已纳入正文。</p></li>
+<li><p>七份PPT共325物理页已逐页归属到84个知识单元；关键图、公式的实际看图页码见<span
 class="local-ref"
-title="原始资料保留在本地课程文件夹；网站提供教材正文与资料说明。">读取记录</span>。未逐页显示的图不算视觉核验。</li>
-<li>英文Oppenheim/Schafer/Buck《Discrete-Time Signal
+title="原始资料保留在本地课程文件夹；网站提供教材正文与资料说明。">读取记录</span>。未逐页显示的图不算视觉核验。</p></li>
+<li><p>英文Oppenheim/Schafer/Buck《Discrete-Time Signal
 Processing》第二版来自<a
-href="https://ocw.mit.edu/courses/res-6-dtsp-discrete-time-signal-processing/resources/mitres_6-dtsp_s26_secondedition_pdf/">MIT官方全文入口</a>。对应课程实际读到的印刷页为9–65（另65–66随机过程开头）、94–127、140–214、240–312、340–419、439–511、542–588、600–602、629–671、693–722、824–829。页末只读取部分基础习题，不声称通读全书全部习题或全部专题。PDF物理页为印刷页加24。</li>
-<li>中文李力利、刘兴钊《数字信号处理》第2版，2016年4月，ISBN978-7-121-28312-3，用户已有256页扫描PDF。封面、CIP、前言、目录及课程对应第1–9章正文、附录A–H已实际读取，关键式图另看原页；精确页段及尚未读的章末续页边界见<a
-href="chinese-review.html">二版读取与对照记录</a>。印刷页加6为PDF物理页，不把OCR完成当成全页视觉阅读。</li>
-<li>已购2022–2023第一学期B卷6页原图已读；100分，无任课教师字段、无官方答案。全卷97条题干/选项/小问均有<a
+href="https://ocw.mit.edu/courses/res-6-dtsp-discrete-time-signal-processing/resources/mitres_6-dtsp_s26_secondedition_pdf/">MIT官方全文入口</a>。对应课程实际读到的印刷页为9–65（另65–66随机过程开头）、94–127、140–214、240–312、340–419、439–511、542–588、600–602、629–671、693–722、824–829。页末只读取部分基础习题，不声称通读全书全部习题或全部专题。PDF物理页为印刷页加24。</p></li>
+<li><p>中文李力利、刘兴钊《数字信号处理》第2版，2016年4月，ISBN978-7-121-28312-3，用户已有256页扫描PDF。封面、CIP、前言、目录及课程对应第1–9章正文、附录A–H已实际读取，关键式图另看原页；精确页段及尚未读的章末续页边界见<a
+href="chinese-review.html">二版读取与对照记录</a>。印刷页加6为PDF物理页，不把OCR完成当成全页视觉阅读。</p></li>
+<li><p>已购2022–2023第一学期B卷6页原图已读；100分，无任课教师字段、无官方答案。全卷97条题干/选项/小问均有<a
 href="exam-2022-b.html">解析</a>及<a
-href="exam-review.html">教学支持回查</a>。I6的全通/因果稳定口径、I10的闭区间9端点/8点DFT口径仍保留歧义。</li>
+href="exam-review.html">教学支持回查</a>。I6的全通/因果稳定口径、I10的闭区间9端点/8点DFT口径仍保留歧义。</p></li>
+<li><p>中文李力利、刘兴钊《数字信号处理》第3版，电子工业出版社，2022年6月第1次印刷，ISBN978-7-121-43780-9。完整扫描278个PDF物理页，印刷页加8；封底、题名、版权原页实际看图确认。此前机构试读p1–10，续读完整本p11–253；九章正文与附录文字实际读完，指定题图和疑式另看原页。OCR提取完成本身不计阅读，未声称全部习题、书后答案和插图逐项验算。</p></li>
 </ul>
 <h2
-id="作业原题二版已找到并完成详解">作业原题：二版已找到并完成详解</h2>
-<p>Canvas五次作业的20个题号为：1-22/26/29/31；2-19/23/27/28；5-25/26/27/29；4-32/35/36/37；9-18/19/20/21。chapter7物理60另列8-26至8-29，未确认是本届额外一次布置。<strong>以上24个题号都已在二版原页找到并独立完成逐小问详解</strong>，不混称24道已布置作业，也不推定三版每题完全相同。</p>
+id="个题号第三版与第二版已分别核对">24个题号：第三版与第二版已分别核对</h2>
+<p>Canvas五次作业20个题号：1-22/26/29/31、2-19/23/27/28、5-25/26/27/29、4-32/35/36/37、9-18/19/20/21。chapter7物理60另列8-26至8-29，未确认是本届额外一次布置，故不混称24道正式布置作业。</p>
 <p><a
-href="homework.html">24题详解</a>包含四幅原创频谱/结构图，以及原书文字、尺度和相位约定问题。尤其区分5-25漏T的原式与修正版、4-37负频率为零与虚部为零、8-26阶跃响应取样与脉冲响应不变。76项独立数值/条件检查已通过；340道原创练习与本页24题分别计数。<a
-href="data/homework-map.csv">题号、印刷页、PDF页及正文定位</a>可直接回查。</p>
-<h2 id="中文第三版仍未完成的范围">中文第三版仍未完成的范围</h2>
-<p>本届第1周周二第3节（2026-09-15，09:55–10:50）字幕06:37转写“第三版”，07:02提到两位中文教材作者，07:17–07:40区别英文参考书。只读字幕，未复听音视频；作者识别错字不直接沿用。</p>
-<p>交大<a
-href="https://www.icourse163.org/course/SJTU-1207405801?tid=1473284458">公开MOOC参考书目</a>列第3版、李力利/刘兴钊、电子工业出版社、2022年6月印刷；<a
-href="https://www.jwc.sjtu.edu.cn/info/1398/116591.htm">教务处2024年教材推荐表</a>第22项给出ISBN978-7-121-43780-9。两条书目与本届字幕相互支持。旧大纲列2010参考书，是另一条历史书目，不能将2016二版或2022三版冒充为同一印本。</p>
-<p>2026-11-28经<a
-href="https://old.lib.sjtu.edu.cn/f/database/database_detail.shtml?id=117">交大图书馆读秀入口</a>进入机构试读，实际取得并读取平台允许下载的正文1–10页与辅助页8页，已核对封面、版权页（2022年6月第3版、ISBN9787121437809）、前言与完整目录。没有扩大平台限定的10页范围；原扫描不上传网站。</p>
-<p>前言明确说明三版修订了欠妥表述、替换部分例题、逐小节新增基础选择题、增加开放MATLAB题及二维码资料。因此二版24题不能自动标成三版原题答案。目录仍为9章和附录A–H：第1章从p8起，第2章p32、3章p50、4章p77、5章p106、6章p133、7章p162、8章p177、9章p202。目录只核实结构与页码，不代表这些页的正文已读。</p>
-<p>已读正文对应本教材01–03章的入门内容：采样与量化分开、离散下标、有限长/左右边/因果分类、复数能量、移位与卷积。新增入门自检见<a
-href="01.html#third-edition-check">01章补充</a>。三版p10例1.1-3的卷积边界实际看图，并独立检查两段在n=4同为63/32；不把OCR丢失的指数当作原式。</p>
-<p><strong>尚未完成：三版p11起的课程对应正文、推导、例题、图式，以及24个目标题与二版的逐题差异。</strong>
-试读未包含这些页，不能记作已验收。二版的实际成果可以使用，但不据此宣布“指定三版对照通过”。待取得三版后按现有84单元和24题定位补查，不必重新编写已核实的基础教材。</p>
-<h2 id="月28日追加来源核查">11月28日追加来源核查</h2>
-<p>再次通过本班Canvas接口核对：文件仍为7份章节PPT，模块7个、作业5项，与此前快照相比没有新增ID，未出现第三版教材文件。pages接口本次返回404，只记为该入口不可用，不推断课程没有页面资料。学校电子教参的本课程书单为空；图书馆目录虽确认2022第三版264页及索书号TN911.72/B59
-2022，当前记录没有全文入口。</p>
-<p>传承刘兴钊班新增确认一个免费候选：<a
-href="https://share.dyweb.sjtu.cn/course/16653/class/40782/material/49018">49018《ALLinOne：课本课件、参考答案、大作业等》</a>，列表日期2025-09-17。标题没有版次，详情尚未成功加载，文件未下载，所以不能记成取得第三版。李力利班既有免费书为二版；王军锋班免费“第三版”是Oppenheim英文参考书；陈文班既有免费答案标2021年；陈海宝班已查看的5份免费条目未见目标三版标题。</p>
-<p>还保留陈文班42526《期末试卷+教材及答案+中文PPT》候选（已知69.4MB、2积分，版次未核）。本次没有完成兑换，新增积分支出为0。当前障碍是已登录浏览器的详情与输入控制失联：原生点击返回<code>noWindowsAvailable</code>，扩展读取超时；这不等于资料不存在或账户未登录。后续需从49018详情继续，免费包不足时再按已有授权核查并兑换42526，先看版权页，再对正文和24题，不重复购买已兑条目。</p>
+href="homework.html">24题独立详解</a>保留旧文件路径以兼容链接，现已标两版印刷页与PDF页。三版1-22(c)修正了二版求和下限；<strong>三版8-26两处改成单位脉冲响应取样，已新增对应推导，二版阶跃响应推导分开保留</strong>。5-25漏采样周期T、4-37把负频率为零写成虚部为零的问题两版均需按条件纠正。</p>
+<p><a
+href="data/中文作业_核验结果.json">82项作业核验</a>已通过，包括新增三版8-26采样与递推交叉检查；<a
+href="data/中文三版_核验结果.json">23项三版增补核验</a>覆盖非有理ROC、复值偶对称、窗谱峰位、混叠、401点端点、定点溢出及频率变换反例。340道原创练习与24道来源题分开计数。<a
+href="data/homework-map.csv">题号与页码表</a>可直接回查。</p>
+<h2 id="第三版带来的正文修订">第三版带来的正文修订</h2>
+<p>01章补MATLAB
+R2016b起隐式扩展与数组尺寸；04/05章补复值偶序列、非有理无限长变换的适用条件；06章补奈奎斯特术语及抽取混叠反例；08章补Hann窗M=400对应401点；09章补Goertzel有限块与BIBO稳定的区别；10章补定点端点溢出并对照总能量界；11章补8-26版差、Butterworth原式和带阻映射回代；12章补窗谱近似、Hann直流值及等波纹阶数/抽头数。</p>
+<p>已存在且与第三版一致的推导保留，不为改版重复编号。未把书中简化表述覆盖掉现有稳定性、初态、ROC、误差模型及全频带验收条件。MATLAB行为按MathWorks官方文档核对，实际数值验证采用Python；未运行书中二维码代码或复听视频。</p>
+<h2 id="月28日来源取得与支出">11月28日来源取得与支出</h2>
+<p>经用户单独同意下载使用条件后，免费兑换<a
+href="https://share.dyweb.sjtu.cn/course/16653/class/40782/material/49018">传承49018</a>，从条目授权共享取得完整第三版及随包勘误表，文件大小与SHA256已在本地核验。<strong>本轮新增积分支出为0。</strong>
+同时核查的59699免费包只列二版；42526未兑换，因目标书已取得，无需为此再购。</p>
+<p>随包勘误表已读，但未独立验证为出版社官方发布；正文相关修改与未查二维码边界见第三版记录。遵守接受的资料条件：原扫描、OCR、共享码和他人作业均不公开；网站使用原创教学与独立推导，不直接抄录他人报告或答案。</p>
+<p>此前本班Canvas刷新仍7份课件、7模块、5项作业，未发现第三版文件；pages接口404仅表示本次入口不可用。学校电子教参本课程书单为空、馆藏目录无全文链接，这些历史查证不再构成取书障碍。<a
+href="https://www.icourse163.org/course/SJTU-1207405801?tid=1473284458">交大MOOC书目</a>与<a
+href="https://www.jwc.sjtu.edu.cn/info/1398/116591.htm">教务处2024教材推荐表</a>曾用于核实版本，现在以实际版权页进一步确认。本届第1周字幕指向第三版，未复听音视频。</p>
 <h2 id="课堂说明与考试边界">课堂说明与考试边界</h2>
 <p>第1周同节字幕12:14以及chapter1物理3原图共同支持期末占总评60%，并非试卷满分60分。原图写闭卷中文试卷、不带A4纸；16:55字幕提闭卷笔试及不带电子设备。字幕17:22–17:52提选择、填空和大题，数量是举例；PPT列选择与大题。本书两套100分卷及补充填空为训练安排，不宣称最终题型比例、时长或预测分数。</p>
 <p>第10周周五第3节实际读字幕33:02–35:44及45:58–49:21：脉冲响应不变与双线性两条路线、47:26–48:03重点讲Butterworth。乱码术语用课件核对；不能由课堂“重点”推出其他已列内容不考，也不沿用“所有高通都等于1减低通”等省略相位条件的口语。全部音视频未复听，其他字幕未逐段复核。</p>
 <p>本届大纲已确认DFT/FFT20学时，但当前七份PPT没有相应独立课件，老师后续例题与具体深度尚待新增材料。教材已依据已确认范围及中英文正文完整教学，未把缺少课件当成删减主题的理由。</p>
 <p>学生真实掌握情况未评估，未生成成绩。网站发布原创教材、解析、图示及去除私人信息的范围/核验说明；课程原件、购入PDF、字幕原文与认证信息留在本地。</p>
-<footer>教材范围核对：2026-11-27 · 阅读位置仅保存在当前浏览器。<br><a href="sources.html">查看资料范围与使用说明</a></footer></main><aside class="toc" aria-label="本页目录"><div class="nav-label">本页内容</div><a href="#已取得并实际使用">已取得并实际使用</a><a href="#作业原题二版已找到并完成详解">作业原题：二版已找到并完成详解</a><a href="#中文第三版仍未完成的范围">中文第三版仍未完成的范围</a><a href="#月28日追加来源核查">11月28日追加来源核查</a><a href="#课堂说明与考试边界">课堂说明与考试边界</a></aside><dialog id="search-dialog"><form method="dialog"><button aria-label="关闭搜索">关闭</button></form><label for="search-input">搜索正文、公式说明与解析</label><input id="search-input" type="search" placeholder="例如：循环卷积、收敛域、蝶形" autocomplete="off"><p id="search-status" aria-live="polite">输入关键词，查找全书。</p><div id="search-results"></div></dialog></body></html>
+<footer>教材范围核对：2026-11-28 · 阅读位置仅保存在当前浏览器。<br><a href="sources.html">查看资料范围与使用说明</a></footer></main><aside class="toc" aria-label="本页目录"><div class="nav-label">本页内容</div><a href="#已取得并实际使用">已取得并实际使用</a><a href="#个题号第三版与第二版已分别核对">24个题号：第三版与第二版已分别核对</a><a href="#第三版带来的正文修订">第三版带来的正文修订</a><a href="#月28日来源取得与支出">11月28日来源取得与支出</a><a href="#课堂说明与考试边界">课堂说明与考试边界</a></aside><dialog id="search-dialog"><form method="dialog"><button aria-label="关闭搜索">关闭</button></form><label for="search-input">搜索正文、公式说明与解析</label><input id="search-input" type="search" placeholder="例如：循环卷积、收敛域、蝶形" autocomplete="off"><p id="search-status" aria-live="polite">输入关键词，查找全书。</p><div id="search-results"></div></dialog></body></html>

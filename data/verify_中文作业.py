@@ -1,4 +1,4 @@
-"""Independent numerical checks for 24 Chinese second-edition problems.
+"""Independent numerical checks for 24 Chinese second/third-edition problems.
 No textbook answer key is used. Analytic proofs/conditions remain in Markdown.
 """
 from pathlib import Path
@@ -117,6 +117,16 @@ h=np.diff(np.r_[0,step]);num=[0,.05*(1-alpha)]
 ck('8-26 sampled step difference',h,signal.lfilter(num,[1,-alpha],np.eye(1,80)[0]))
 ck('8-26 first two samples',h[:2],[0,.00906346234610091])
 ck('8-26 zero pole limiting case',np.diff(np.r_[0,T*T*n]),np.r_[0,np.full(79,T*T)])
+# Third edition 8-26 explicitly samples the impulse response, unlike edition 2.
+# Analog exponentials sampled directly versus a digital difference equation.
+for poles,residues in [([-2.],[1.]),([-2.,-4.],[.5,-.5]),([-1+2j,-1-2j],[.5,.5])]:
+    p=np.asarray(poles);r=np.asarray(residues);a=np.exp(p*T)
+    direct=T*np.sum(r[None,:]*np.exp(n[:,None]*T*p[None,:]),axis=1)
+    recursive=sum(signal.lfilter([T*rr],[1,-aa],np.eye(1,80)[0]) for rr,aa in zip(r,a))
+    ck(f'8-26 edition3 impulse samples {poles}',direct,recursive)
+ck('8-26 edition3 first two samples',T*np.exp(-2*T*np.arange(2)),[.1,.0818730753077982])
+yes('8-26 editions are different',abs(T-h[0])>.09)
+ck('8-26 edition3 zero pole',signal.lfilter([T],[1,-1],np.eye(1,80)[0]),np.full(80,T))
 dp=1/19;ds=1/95;ck('8-27 normalized specs',[2*dp/(1+dp),ds/(1+dp)],[.1,.01])
 ck('8-27 restored passband',[.9*(1+dp),1+dp],[1-dp,1+dp])
 ck('8-28 frequency map',(1+q)/(1-q),-1j/np.tan(w/2),1e-9)

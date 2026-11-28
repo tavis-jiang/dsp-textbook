@@ -1,12 +1,13 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="数字信号处理完整自学教材：十三章正文、408个编号例题、340道练习与独立解析；两套原创模拟卷、原卷逐题解析及中文二版24题详解。"><title>采样序列与下标 · DSP 随身教材</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="katex/katex.min.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head><body><a class="skip" href="#content">跳到正文</a><header><button id="menu" aria-label="打开章节目录" aria-expanded="false">目录</button><a class="brand" href="index.html"><span class="mark">∿</span><strong>数字信号处理</strong><span class="edition">随身教材</span></a><button id="search-open">搜索教材 <kbd>/</kbd></button></header><aside id="sidebar"><a class="overview" href="index.html">全书概览</a><div class="nav-label">十三章 · 从采样到滤波器</div><nav aria-label="章节目录"><a href="01.html" data-page="01.html"><span>01</span>采样序列与下标</a><a href="02.html" data-page="02.html"><span>02</span>离散系统与性质</a><a href="03.html" data-page="03.html"><span>03</span>冲激响应卷积与差分方程</a><a href="04.html" data-page="04.html"><span>04</span>复数正弦与离散频谱</a><a href="05.html" data-page="05.html"><span>05</span>z变换与收敛域</a><a href="06.html" data-page="06.html"><span>06</span>采样重建与变采样率</a><a href="07.html" data-page="07.html"><span>07</span>系统函数与频率分析</a><a href="08.html" data-page="08.html"><span>08</span>DFT与频域计算</a><a href="09.html" data-page="09.html"><span>09</span>FFT与蝶形计算</a><a href="10.html" data-page="10.html"><span>10</span>系统的实现结构</a><a href="11.html" data-page="11.html"><span>11</span>IIR滤波器设计</a><a href="12.html" data-page="12.html"><span>12</span>FIR滤波器设计</a><a href="13.html" data-page="13.html"><span>13</span>闭卷公式与综合训练</a></nav><div class="nav-label">查阅工具</div><a class="utility" href="formulas.html">符号与公式索引</a><a class="utility" href="sources.html">范围与资料对应</a><a class="utility" href="exam-2022-b.html">往年B卷完整解析</a><a class="utility" href="homework.html">中文二版24题详解</a><a class="utility" href="coverage.html">知识覆盖与题目定位</a><a class="utility" href="source-status.html">来源与未完成对照</a><a class="utility" href="verification.html">实际核验记录</a><p class="sidebar-note">ICE3301-03 · 2026 秋<br>先独立练习，再查看解析。</p></aside><main id="content"><div class="page-meta">正文<span>数字信号处理 / 采样序列与下标</span></div><h1 id="第-01-章-采样序列与下标">第 01 章　采样序列与下标</h1>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="数字信号处理完整自学教材：十三章正文、408个编号例题、340道练习与独立解析；两套原创模拟卷、原卷逐题解析及中文两版24题详解。"><title>采样序列与下标 · DSP 随身教材</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="katex/katex.min.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head><body><a class="skip" href="#content">跳到正文</a><header><button id="menu" aria-label="打开章节目录" aria-expanded="false">目录</button><a class="brand" href="index.html"><span class="mark">∿</span><strong>数字信号处理</strong><span class="edition">随身教材</span></a><button id="search-open">搜索教材 <kbd>/</kbd></button></header><aside id="sidebar"><a class="overview" href="index.html">全书概览</a><div class="nav-label">十三章 · 从采样到滤波器</div><nav aria-label="章节目录"><a href="01.html" data-page="01.html"><span>01</span>采样序列与下标</a><a href="02.html" data-page="02.html"><span>02</span>离散系统与性质</a><a href="03.html" data-page="03.html"><span>03</span>冲激响应卷积与差分方程</a><a href="04.html" data-page="04.html"><span>04</span>复数正弦与离散频谱</a><a href="05.html" data-page="05.html"><span>05</span>z变换与收敛域</a><a href="06.html" data-page="06.html"><span>06</span>采样重建与变采样率</a><a href="07.html" data-page="07.html"><span>07</span>系统函数与频率分析</a><a href="08.html" data-page="08.html"><span>08</span>DFT与频域计算</a><a href="09.html" data-page="09.html"><span>09</span>FFT与蝶形计算</a><a href="10.html" data-page="10.html"><span>10</span>系统的实现结构</a><a href="11.html" data-page="11.html"><span>11</span>IIR滤波器设计</a><a href="12.html" data-page="12.html"><span>12</span>FIR滤波器设计</a><a href="13.html" data-page="13.html"><span>13</span>闭卷公式与综合训练</a></nav><div class="nav-label">查阅工具</div><a class="utility" href="formulas.html">符号与公式索引</a><a class="utility" href="sources.html">范围与资料对应</a><a class="utility" href="exam-2022-b.html">往年B卷完整解析</a><a class="utility" href="homework.html">中文两版24题详解</a><a class="utility" href="chinese-third-review.html">第三版阅读与版差</a><a class="utility" href="coverage.html">知识覆盖与题目定位</a><a class="utility" href="source-status.html">来源与未完成对照</a><a class="utility" href="verification.html">实际核验记录</a><p class="sidebar-note">ICE3301-03 · 2026 秋<br>先独立练习，再查看解析。</p></aside><main id="content"><div class="page-meta">正文<span>数字信号处理 / 采样序列与下标</span></div><h1 id="第-01-章-采样序列与下标">第 01 章　采样序列与下标</h1>
 <p><a href="index.html">全书目录</a> · <a
 href="answers-01.html">本章独立解析</a> · <a
 href="data/coverage.csv">知识单元覆盖表</a></p>
 <p>本章是 2026-11-27 重写稿，服务于 U01–U07。英文正式教材已实际读取
 Oppenheim–Schafer–Buck 第二版 §2.1（书页 9–16，官方 PDF 物理页
 33–40）；本班 PPT
-的实际页码见章末。中文第二版对应正文及24个目标题原页已实际读取，新增详解见<a
-href="homework.html">二版题号详解</a>；本届第三版正文与逐题版本一致性仍未核实。以下除明确标为课件例外，均为原创讲解、例题和练习。</p>
+的实际页码见章末。中文第二版与2022第三版对应正文及24个目标题原页已对照；见<a
+href="homework.html">两版题号详解</a>与<a
+href="chinese-third-review.html">第三版阅读及版差记录</a>。以下除明确标为课件例外，均为原创讲解、例题和练习。</p>
 <p><a id="s01-1"></a></p>
 <h2 id="为什么第一章先学编号">1.1 为什么第一章先学“编号”</h2>
 <p>在连续世界里，我们问“这一秒的电压是多少”；进入数字处理后，程序通常只看到一个个数及其编号。后面计算卷积要把编号相加减，做
@@ -595,8 +596,9 @@ ed.：§2.1及§2.1.1，书页9–16，PDF物理页33–40，已实际读取；�
 <li>英文§4.6书页167–168、172–173（PDF191–192、196–197）已实际读取，用于抽取/插零定义；频域推导继续在第06章展开。</li>
 <li>已购B卷 I9 的循环移位、III 的采样与抽取、V
 的FFT索引都依赖本章。练习1-12只完成普通移位与模编号的先修，不把它冒称已经教完DFT性质。</li>
-<li>中文第二版对应正文及24个目标题原页已实际读取，新增详解见<a
-href="homework.html">二版题号详解</a>；本届第三版正文与逐题版本一致性仍未核实。英文正文和本班课件能支持本章已写部分。</li>
+<li>中文第二版与2022第三版对应正文及24个目标题原页已对照；见<a
+href="homework.html">两版题号详解</a>与<a
+href="chinese-third-review.html">第三版阅读及版差记录</a>。英文正文和本班课件能支持本章已写部分。</li>
 </ul>
 <p>本章数值复算和图形检查记录在<span class="local-ref"
 title="原始资料保留在本地课程文件夹；网站提供教材正文与资料说明。">本轮核验目录</span>。分类与不可逆性的一般结论依赖正文的定义和反例，不靠有限程序测试替代证明。下一章继续从冲激、阶跃和系统定义开始；学习进度与教材编写进度分开，不虚构你的掌握程度。</p>
@@ -629,7 +631,48 @@ ms但先攒满100个样本，平均速度够，首样本仍至少等约99 ms；�
 ms响应，就不合格。采样率、运算速度和系统延迟是三个量。</li>
 </ol>
 <p>这些问题用于检查理解，不由助手替你记作答对。完整频谱、卷积和系统性质仍依次在后续章节推导。</p>
-<div class="chapter-actions"><a href="answers-01.html">查看本章习题解析</a><a href="02.html">下一章 · 离散系统与性质</a></div><footer>教材范围核对：2026-11-27 · 阅读位置仅保存在当前浏览器。<br><a href="sources.html">查看资料范围与使用说明</a></footer></main><aside class="toc" aria-label="本页目录"><div class="nav-label">本页内容</div><a href="#为什么第一章先学编号">1.1 为什么第一章先学“编号”</a><a href="#连续时间怎样变成一串数">1.2 连续时间怎样变成一串数</a><a href="#序列的定义域原点和支撑">1.3 序列的定义域、原点和支撑</a><a href="#移位与逐点运算先对齐编号">1.4 移位与逐点运算：先对齐编号</a><a href="#翻转与组合变换用方程消除操作次序混乱">1.5
+<h3
+id="第三版新增matlab题数组形状和软件版本">第三版新增MATLAB题：数组形状和软件版本</h3>
+<p>第三版印刷12页随堂题1.1.2-1令
+<code>x=ones(5,1)</code>、<code>y=0.5.^[0:4]</code>，要求找出错误运算，书后印刷254页给A。这里x为5×1列向量，y为1×5行向量。旧版本中
+<code>x+y</code> 的尺寸不一致会报错；<a
+href="https://www.mathworks.com/help/matlab/ref/double.plus.html">MathWorks的加法文档</a>明确说明R2016b起兼容尺寸会隐式扩展，行列相加得到5×5数组。因此在新版本里，原题四个选项都能运行，不能沿用“必报错”的结论。</p>
+<table>
+<thead>
+<tr>
+<th>表达式</th>
+<th>新版本结果尺寸</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x+y</code></td>
+<td>5×5</td>
+<td>隐式扩展后逐元素加法</td>
+</tr>
+<tr>
+<td><code>x*y</code></td>
+<td>5×5</td>
+<td>列乘行的外积</td>
+</tr>
+<tr>
+<td><code>x'.*y</code></td>
+<td>1×5</td>
+<td>先转为行向量再逐元素相乘；本题x为实数</td>
+</tr>
+<tr>
+<td><code>fliplr(y)</code></td>
+<td>1×5</td>
+<td>反转行向量的列次序</td>
+</tr>
+</tbody>
+</table>
+<p>如果目标是两段同下标序列逐点相加，应先显式统一方向，例如
+<code>x(:)+y(:)</code>，得到5×1；能运行不意味着数学含义正确。对复数数据，<code>'</code>
+是共轭转置，单纯改变方向用
+<code>.'</code>。此处依据原页和官方版本说明核对，未声称在本机会话运行了MATLAB。</p>
+<div class="chapter-actions"><a href="answers-01.html">查看本章习题解析</a><a href="02.html">下一章 · 离散系统与性质</a></div><footer>教材范围核对：2026-11-28 · 阅读位置仅保存在当前浏览器。<br><a href="sources.html">查看资料范围与使用说明</a></footer></main><aside class="toc" aria-label="本页目录"><div class="nav-label">本页内容</div><a href="#为什么第一章先学编号">1.1 为什么第一章先学“编号”</a><a href="#连续时间怎样变成一串数">1.2 连续时间怎样变成一串数</a><a href="#序列的定义域原点和支撑">1.3 序列的定义域、原点和支撑</a><a href="#移位与逐点运算先对齐编号">1.4 移位与逐点运算：先对齐编号</a><a href="#翻转与组合变换用方程消除操作次序混乱">1.5
 翻转与组合变换：用方程消除操作次序混乱</a><a href="#抽取与插零数目变化之外更重要的是信息变化">1.6
 抽取与插零：数目变化之外，更重要的是信息变化</a><a href="#从下标走向系统计算过程和建模边界">1.7
 从下标走向系统：计算过程和建模边界</a><a href="#分层练习先明确条件再运算">1.8 分层练习：先明确条件，再运算</a><a href="#来源原题关系与本章核验边界">1.9
