@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="296" viewBox="0 0 760 296" role="img"><title>同一图像邻域与两种滤波核，各取原图分别计算</title><rect width="760" height="296" rx="12" fill="#f8fbf8"/><g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+<text x="132" y="38" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">原图邻域</text>
+<rect x="43" y="58" width="58" height="58" rx="5" fill="#e1f1eb"/>
+<text x="72" y="94" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">40</text>
+<rect x="103" y="58" width="58" height="58" rx="5" fill="#e1f1eb"/>
+<text x="132" y="94" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">40</text>
+<rect x="163" y="58" width="58" height="58" rx="5" fill="#e1f1eb"/>
+<text x="192" y="94" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">40</text>
+<rect x="43" y="118" width="58" height="58" rx="5" fill="#e1f1eb"/>
+<text x="72" y="154" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">40</text>
+<rect x="103" y="118" width="58" height="58" rx="5" fill="#087565"/>
+<text x="132" y="154" fill="#fff" text-anchor="middle" font-size="20" font-weight="600">80</text>
+<rect x="163" y="118" width="58" height="58" rx="5" fill="#e1f1eb"/>
+<text x="192" y="154" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">40</text>
+<rect x="43" y="178" width="58" height="58" rx="5" fill="#e1f1eb"/>
+<text x="72" y="214" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">40</text>
+<rect x="103" y="178" width="58" height="58" rx="5" fill="#e1f1eb"/>
+<text x="132" y="214" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">40</text>
+<rect x="163" y="178" width="58" height="58" rx="5" fill="#e1f1eb"/>
+<text x="192" y="214" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">40</text>
+<text x="132" y="271" fill="#48665f" text-anchor="middle" font-size="17" font-weight="500">中心比周围亮 40</text>
+<text x="380" y="38" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">五点平滑</text>
+<rect x="291" y="58" width="58" height="58" rx="5" fill="#eef1ef"/>
+<text x="320" y="94" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">0</text>
+<rect x="351" y="58" width="58" height="58" rx="5" fill="#e1f1eb"/>
+<text x="380" y="94" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">1/5</text>
+<rect x="411" y="58" width="58" height="58" rx="5" fill="#eef1ef"/>
+<text x="440" y="94" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">0</text>
+<rect x="291" y="118" width="58" height="58" rx="5" fill="#e1f1eb"/>
+<text x="320" y="154" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">1/5</text>
+<rect x="351" y="118" width="58" height="58" rx="5" fill="#087565"/>
+<text x="380" y="154" fill="#fff" text-anchor="middle" font-size="20" font-weight="600">1/5</text>
+<rect x="411" y="118" width="58" height="58" rx="5" fill="#e1f1eb"/>
+<text x="440" y="154" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">1/5</text>
+<rect x="291" y="178" width="58" height="58" rx="5" fill="#eef1ef"/>
+<text x="320" y="214" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">0</text>
+<rect x="351" y="178" width="58" height="58" rx="5" fill="#e1f1eb"/>
+<text x="380" y="214" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">1/5</text>
+<rect x="411" y="178" width="58" height="58" rx="5" fill="#eef1ef"/>
+<text x="440" y="214" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">0</text>
+<text x="380" y="271" fill="#48665f" text-anchor="middle" font-size="17" font-weight="500">中心输出 48</text>
+<text x="628" y="38" fill="#153733" text-anchor="middle" font-size="20" font-weight="600">高频增强</text>
+<rect x="539" y="58" width="58" height="58" rx="5" fill="#fbe4d7"/>
+<text x="568" y="94" fill="#bb501d" text-anchor="middle" font-size="20" font-weight="600">−1/2</text>
+<rect x="599" y="58" width="58" height="58" rx="5" fill="#fbe4d7"/>
+<text x="628" y="94" fill="#bb501d" text-anchor="middle" font-size="20" font-weight="600">−1/2</text>
+<rect x="659" y="58" width="58" height="58" rx="5" fill="#fbe4d7"/>
+<text x="688" y="94" fill="#bb501d" text-anchor="middle" font-size="20" font-weight="600">−1/2</text>
+<rect x="539" y="118" width="58" height="58" rx="5" fill="#fbe4d7"/>
+<text x="568" y="154" fill="#bb501d" text-anchor="middle" font-size="20" font-weight="600">−1/2</text>
+<rect x="599" y="118" width="58" height="58" rx="5" fill="#087565"/>
+<text x="628" y="154" fill="#fff" text-anchor="middle" font-size="20" font-weight="600">5</text>
+<rect x="659" y="118" width="58" height="58" rx="5" fill="#fbe4d7"/>
+<text x="688" y="154" fill="#bb501d" text-anchor="middle" font-size="20" font-weight="600">−1/2</text>
+<rect x="539" y="178" width="58" height="58" rx="5" fill="#fbe4d7"/>
+<text x="568" y="214" fill="#bb501d" text-anchor="middle" font-size="20" font-weight="600">−1/2</text>
+<rect x="599" y="178" width="58" height="58" rx="5" fill="#fbe4d7"/>
+<text x="628" y="214" fill="#bb501d" text-anchor="middle" font-size="20" font-weight="600">−1/2</text>
+<rect x="659" y="178" width="58" height="58" rx="5" fill="#fbe4d7"/>
+<text x="688" y="214" fill="#bb501d" text-anchor="middle" font-size="20" font-weight="600">−1/2</text>
+<text x="628" y="271" fill="#48665f" text-anchor="middle" font-size="17" font-weight="500">中心输出 240</text>
+</g></svg>
