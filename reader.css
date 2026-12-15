@@ -52,3 +52,17 @@ dialog,input,pre{border-radius:var(--island-radius)}
  .layout{padding:1.25rem 1rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Readability calibration to the live Island blog article. */
+body{background-image:linear-gradient(to bottom,color-mix(in srgb,var(--accent) 25%,transparent),transparent);background-size:100% 100vh;background-size:100% 100svh;background-repeat:no-repeat;line-height:1.72}
+.reader-masthead{background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(8px)}
+.reader-masthead-inner{max-width:65rem}
+.layout{max-width:75rem}
+main{width:100%;max-width:47.5rem;margin-inline:auto}
+main :is(p,li,blockquote,td,figcaption){color:var(--muted)}
+main :is(strong,h1,h2,h3,th){color:var(--fg)}
+main p a{color:var(--fg);text-decoration-color:var(--accent)}
+main h1{font-size:1.875rem;line-height:1.2;font-weight:500}
+main h2{font-weight:600;line-height:1.35}
+main pre{border-radius:.75rem}
+@media(max-width:760px){main h1{font-size:1.5rem;line-height:1.333333}.reader-masthead-inner{padding-inline:max(.8rem,env(safe-area-inset-left)) max(.8rem,env(safe-area-inset-right))}}
