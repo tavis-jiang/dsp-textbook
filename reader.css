@@ -66,3 +66,5 @@ main h1{font-size:1.875rem;line-height:1.2;font-weight:500}
 main h2{font-weight:600;line-height:1.35}
 main pre{border-radius:.75rem}
 @media(max-width:760px){main h1{font-size:1.5rem;line-height:1.333333}.reader-masthead-inner{padding-inline:max(.8rem,env(safe-area-inset-left)) max(.8rem,env(safe-area-inset-right))}}
+
+.exercise{margin-block:1rem 1.45rem;min-width:0}.practice-answer{padding:.6rem .85rem;border:1px solid var(--line);border-radius:.5rem;margin-block:.55rem 1rem;overflow-wrap:anywhere}.practice-answer summary{cursor:pointer;font-weight:600}.practice-answer summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}.practice-answer>p:last-child{margin-bottom:.3rem}details:target{scroll-margin-top:calc(var(--reader-header-height,75px) + 14px)}
