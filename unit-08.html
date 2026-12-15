@@ -24,4 +24,21 @@ X[k+N/2]=E[k]-W_N^kO[k].</annotation></semantics></math></span><span class="kate
 <p><strong>重叠相加</strong>将输入分块，各块补零做线性卷积，再把相邻块的尾部相加。<strong>重叠保留</strong>输入块带入前一块M-1个样值，N点循环卷积后丢弃前M-1个受循环污染的输出，保留N-M+1点。</p>
 <p>例如滤波器长度M=5、FFT长度N=16，重叠保留每块有效输出12点，输入重叠4点。不是保留16点后再平均重叠区。</p>
 <p><a href="homework.html">本班作业集</a> · <a href="exam.html">B卷逐题解析</a></p>
-<nav class="page-nav"><a href="unit-07.html">← 上一章</a><a href="index.html">课程目录</a></nav><footer>依据本班课件、教材与可核实的题目编写。原卷解答为独立推导，非官方答案。<br><a href="index.html">返回课程目录</a> · <a href="https://tavis-jiang.github.io/learning/">选择其他学科</a></footer></main><aside class="toc"><p>本页内容</p><a href="#dft是有限长序列dtft的等间隔采样">DFT是有限长序列DTFT的等间隔采样</a><a href="#循环移位与循环卷积">循环移位与循环卷积</a><a href="#补零泄漏与分辨率">补零、泄漏与分辨率</a><a href="#基2-fft拆偶奇序列再做蝶形">基2 FFT：拆偶、奇序列，再做蝶形</a><a href="#长序列分块卷积">长序列分块卷积</a></aside></div><dialog aria-label="搜索教材"><button id="close">关闭</button><label for="query">搜索知识点或题号</label><input id="query" type="search"><p id="status" role="status">输入关键词</p><div id="results"></div></dialog></body></html>
+<section aria-labelledby="worked-dft-three-convolutions"><h2 id="worked-dft-three-convolutions">DFT 卷积：用同一组数算三次</h2>
+<p><small>回听：第 13 周周五第 3 节 09:33–13:14 三类卷积，21:02、35:02、42:13 同序列对照与 DFT 实现；第 4 节 09:43、22:14、35:41 长序列分块。以下数值为自编。</small></p>
+<p>把序列 <code>x=[1,2,3]</code>、<code>h=[1,1]</code> 的下标从 0 起：</p>
+<ol>
+<li><strong>线性卷积：</strong>把超出长度的样点当 0，逐点相加得 <code>[1, 1+2, 2+3, 3]=[1,3,5,3]</code>。</li>
+<li><strong>周期卷积：</strong>若将两条长度 3 的代表序列 <code>[1,2,3]</code>、<code>[1,1,0]</code> 视为无限重复，每次只在一个完整周期内累加。看 n=0：<code>1·1 + 2·0 + 3·1 = 4</code>，因为 h[−1]=h[2]、h[−2]=h[1]。所得每周期是 <code>[4,3,5]</code>。</li>
+<li><strong>循环卷积：</strong>只保存该周期的 N 个值，做下标模 N 的有限和。3 点结果同样是 <code>[4,3,5]</code>。也可从线性结果把下标 3 的 3 叠到下标 0 的 1 上看出来。无限周期卷积不能机械地对所有周期求无限和；一个周期内的和才是这里的定义。</li>
+</ol>
+<p><strong>走一次频域乘法。</strong>要还原 4 点线性结果，两个输入都补到至少 4 点。标准 4 点 DFT 下，<code>X=[6,−2−2j,2,−2+2j]</code>、<code>H=[2,1−j,0,1+j]</code>。相乘为 <code>[12,−4,0,−4]</code>，逆变换恰得到 <code>[1,3,5,3]</code>。输入分别长 L、M，需 <code>N≥L+M−1</code> 才能一般性保证线性尾部不折回。这里的补零目的是避免<strong>时域折回</strong>，不是提高频率分辨率。</p>
+<p><strong>搬到长输入：做两块重叠保留。</strong>取 <code>x=[1,2,3,4,5]</code>、<code>h=[1,1]</code>、N=4。这里 M−1=1，所以每块丢开头 1 点、留后 3 点；开头和尾部各按需要补零：</p>
+<table><thead><tr><th scope="col">输入块</th><th scope="col">4 点循环卷积</th><th scope="col">只留有效点</th></tr></thead><tbody>
+<tr><td>[0,1,2,3]</td><td>[3,1,3,5]</td><td>[1,3,5]</td></tr>
+<tr><td>[3,4,5,0]</td><td>[3,7,9,5]</td><td>[7,9,5]</td></tr>
+</tbody></table>
+<p>拼成 <code>[1,3,5,7,9,5]</code>，长度为 5+2−1。用重叠相加也能做到，不过那条路线是输入分块不重叠、输出有重叠，两种做法不应混写。检查尾巴：最后的 5 来自最后一个输入样点经过滤波器的第二项，忘了尾端补零就会漏掉。</p>
+<details><summary>自测后展开：x=[1,2,1]，h=[1,−1]，若只取 3 点会怎样？</summary><p>线性是 [1,1,−1,−1]；最后一项 −1 折回开头，3 点循环得到 [0,1,−1]。4 点才保证无折回。两者样值和都为 0，可用来查一道简单算术错，但这一对照也说明了仅查样值和不能发现折回。</p></details>
+</section>
+<nav class="page-nav"><a href="unit-07.html">← 上一章</a><a href="index.html">课程目录</a></nav><footer>依据本班课件、教材与可核实的题目编写。原卷解答为独立推导，非官方答案。<br><a href="index.html">返回课程目录</a> · <a href="https://tavis-jiang.github.io/learning/">选择其他学科</a></footer></main><aside class="toc"><p>本页内容</p><a href="#dft是有限长序列dtft的等间隔采样">DFT是有限长序列DTFT的等间隔采样</a><a href="#循环移位与循环卷积">循环移位与循环卷积</a><a href="#补零泄漏与分辨率">补零、泄漏与分辨率</a><a href="#基2-fft拆偶奇序列再做蝶形">基2 FFT：拆偶、奇序列，再做蝶形</a><a href="#长序列分块卷积">长序列分块卷积</a><a href="#worked-dft-three-convolutions">DFT 卷积：用同一组数算三次</a></aside></div><dialog aria-label="搜索教材"><button id="close">关闭</button><label for="query">搜索知识点或题号</label><input id="query" type="search"><p id="status" role="status">输入关键词</p><div id="results"></div></dialog></body></html>
