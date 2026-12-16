@@ -43,7 +43,7 @@
 </tbody></table>
 <p>画最后一站可想成：把中间主谱横向拉 4 倍后，在 −π 到 π 的区间检查会不会撞到自己。进抽取器前若在 36 kHz 时钟上还留 5 kHz，抽成 9 kHz 会折成 4 kHz，和原真的 4 kHz 无从区分。入口若由模拟采样器产生，模拟低通在<strong>模拟信号进入 12 kHz ADC 之前</strong>防止频谱折进 ±6 kHz；数字低通则是<strong>在丢数字样点以前</strong>保护新的 ±4.5 kHz。前一个滤波器不能替后一个完成 4.5 kHz 的约束，后一个不能修复已经发生的 ADC 混叠。</p>
 <p><strong>两条验算：</strong>① 需要保留 5 kHz 时，选 9 kHz 输出就不够，调滤波器也救不回来；② 如果为了“省点”先在 12 kHz 降 4 倍，采样率暂成 3 kHz，原来要留的 3.6 kHz 会被切掉或折回，再插 3 倍也找不回来。这里只讨论直接调换两操作，不否定正确设计的多相实现。</p>
-<div class="exercise"><p><strong>自测：</strong>入口 24 kHz，变成 18 kHz，主谱只到 6 kHz</p><details class="practice-answer"><summary>展开解答</summary><p>插值后为 72 kHz，低通截止 9 kHz＝π/4（按 72 kHz 算）；6 kHz 的边缘依次是入口 π/2、插零后 π/6、输出 2π/3。若入口另有 10 kHz，应在数字抽取前滤掉，否则折到 8 kHz。</p></details></div>
+<div class="exercise"><p><strong>自测：</strong>入口 24 kHz，变成 18 kHz，主谱只到 6 kHz</p><p><strong>新增作答要求（独立原创）：</strong>假定输入频谱为低通基带，理想低通不考虑端点相碰。依次写出升采样倍率、中间采样率、低通截止（同时用 kHz 与中间数字角频率表示）、抽取倍率，并标出 6 kHz 主谱边界在入口、中间、出口三个时钟上的数字角频率。最后假设入口另有 10 kHz 正弦，求不滤就抽取时它在 18 kHz 出口的混叠频率。</p><details class="practice-answer"><summary>展开解答</summary><p>插值后为 72 kHz，低通截止 9 kHz＝π/4（按 72 kHz 算）；6 kHz 的边缘依次是入口 π/2、插零后 π/6、输出 2π/3。若入口另有 10 kHz，应在数字抽取前滤掉，否则折到 8 kHz。</p></details></div>
 </section>
 <h2 id="chapter-practice">本章练习与解答</h2><p>题干是复习提要；涉及原图或版次差异时，请以原书该题为准。每题解析默认收起。</p><section class="exercise"><h3 id="practice-hw5-25">习题 5-25</h3>
 <p>已知连续输入带限，采样后送入累加器。求输出的最终值，再分析怎样从它恢复连续输入的积分。检查尺度因子和零频处混叠。</p>
