@@ -17,7 +17,7 @@
 <p><strong>抽取 2：</strong>原采样率 12 kHz，目标为 6 kHz。新奈奎斯特边界是 3 kHz。原有 4 kHz 正弦若直接每两点留一点，会折成 2 kHz，并与真正的 2 kHz 分量混在一起。要保低频，就必须<strong>先</strong>在旧速率下滤去超过新边界的分量，再丢样点；混叠一旦发生，后滤波无法区分两个 2 kHz 来源。</p>
 <p><strong>插值 2：</strong>把 6 kHz 的序列每两样点中间插一个零，再用 12 kHz 的新时间轴看。原来的 2 kHz 仍代表 2 kHz，但还有 4 kHz 镜像；低通保留原带（理想边界 3 kHz），并用增益 2 补偿插零导致的幅度缩放。插零不是线性插值，也没有增加原信号已可恢复的信息。</p>
 <p><strong>播放速度：</strong>以 6 kHz 存的 2 kHz 正弦，每样本转 <code>2π/3</code>。如果样本没变，却以 12 kHz 直接播放，样本时间间隔缩半，听到的是 4 kHz。这与“插零＋低通，改为 12 kHz 播放但仍保持 2 kHz”是两件事。此处对应<a href="homework.html#插零抽取之后仍用原播放时钟">本班第 3 次作业 5-29</a>训练的判读顺序，不给出作业原题答案。</p>
-<div class="exercise"><p><strong>独立自测（原创）：</strong>先画副本，然后才换时钟</p><p>① 若原频谱只在 <code>[−6,6]</code> kHz 内，采样率 8 kHz，能否分别保护全带、<code>[−1,1]</code> kHz、直流？② 把 10 kHz 的数据抽取 2，原 3.5 kHz 分量不滤会折到哪里？③ 把 5 kHz 下的 1 kHz 序列原封不动按 10 kHz 播放，会听到多少？请写掉进来的是哪份副本。</p><details class="practice-answer"><summary>展开解答</summary><p>① 采样谱的 ±8 kHz 副本分别伸入到 +2 kHz 和 −2 kHz，所以全带不能保护；[−1,1] kHz 与直流不重叠，可以保护。② 降到 5 kHz 后，+3.5 kHz 减 5 kHz 成为 −1.5 kHz；对实信号，对应看到 1.5 kHz。③ 序列不变意味着归一化频率仍是 1/5 个周期/样点；以 10 kHz 播放则听到 2 kHz，这一步不是混叠。</p></details></div>
+
 <p><small>选题依据：老师 Chapter 4 与本班 Canvas 第 3 组 5-25～5-29 是主线。<a href="exam.html#i8-频域均匀取样恢复的是周期化的时域">2022–2023 B 卷 I8</a>讲的是在频域采样导致时域周期化，适合课后对照，不是这节时间采样的同一公式，也不代表本届考点。</small></p>
 <h2 id="理想重建与保持器">理想重建与保持器</h2>
 <p>无混叠时用理想低通选出基带副本，并用相应增益补偿采样因子，可写为</p>
@@ -43,9 +43,12 @@
 </tbody></table>
 <p>画最后一站可想成：把中间主谱横向拉 4 倍后，在 −π 到 π 的区间检查会不会撞到自己。进抽取器前若在 36 kHz 时钟上还留 5 kHz，抽成 9 kHz 会折成 4 kHz，和原真的 4 kHz 无从区分。入口若由模拟采样器产生，模拟低通在<strong>模拟信号进入 12 kHz ADC 之前</strong>防止频谱折进 ±6 kHz；数字低通则是<strong>在丢数字样点以前</strong>保护新的 ±4.5 kHz。前一个滤波器不能替后一个完成 4.5 kHz 的约束，后一个不能修复已经发生的 ADC 混叠。</p>
 <p><strong>两条验算：</strong>① 需要保留 5 kHz 时，选 9 kHz 输出就不够，调滤波器也救不回来；② 如果为了“省点”先在 12 kHz 降 4 倍，采样率暂成 3 kHz，原来要留的 3.6 kHz 会被切掉或折回，再插 3 倍也找不回来。这里只讨论直接调换两操作，不否定正确设计的多相实现。</p>
-<div class="exercise"><p><strong>自测：</strong>入口 24 kHz，变成 18 kHz，主谱只到 6 kHz</p><p><strong>新增作答要求（独立原创）：</strong>假定输入频谱为低通基带，理想低通不考虑端点相碰。依次写出升采样倍率、中间采样率、低通截止（同时用 kHz 与中间数字角频率表示）、抽取倍率，并标出 6 kHz 主谱边界在入口、中间、出口三个时钟上的数字角频率。最后假设入口另有 10 kHz 正弦，求不滤就抽取时它在 18 kHz 出口的混叠频率。</p><details class="practice-answer"><summary>展开解答</summary><p>插值后为 72 kHz，低通截止 9 kHz＝π/4（按 72 kHz 算）；6 kHz 的边缘依次是入口 π/2、插零后 π/6、输出 2π/3。若入口另有 10 kHz，应在数字抽取前滤掉，否则折到 8 kHz。</p></details></div>
+
 </section>
-<h2 id="chapter-practice">本章练习与解答</h2><p>题干是复习提要；涉及原图或版次差异时，请以原书该题为准。每题解析默认收起。</p><section class="exercise"><h3 id="practice-hw5-25">习题 5-25</h3>
+<h2 id="chapter-practice">本章练习与解答</h2>
+<section class="exercise"><h3 id="practice-original-spectrum">原创自测 1</h3><p>先画副本，然后才换时钟</p><p>① 若原频谱只在 <code>[−6,6]</code> kHz 内，采样率 8 kHz，能否分别保护全带、<code>[−1,1]</code> kHz、直流？② 把 10 kHz 的数据抽取 2，原 3.5 kHz 分量不滤会折到哪里？③ 把 5 kHz 下的 1 kHz 序列原封不动按 10 kHz 播放，会听到多少？请写掉进来的是哪份副本。</p><details class="practice-answer"><summary>展开解答</summary><p>① 采样谱的 ±8 kHz 副本分别伸入到 +2 kHz 和 −2 kHz，所以全带不能保护；[−1,1] kHz 与直流不重叠，可以保护。② 降到 5 kHz 后，+3.5 kHz 减 5 kHz 成为 −1.5 kHz；对实信号，对应看到 1.5 kHz。③ 序列不变意味着归一化频率仍是 1/5 个周期/样点；以 10 kHz 播放则听到 2 kHz，这一步不是混叠。</p></details></section>
+<section class="exercise"><h3 id="practice-original-rate-three-four">原创自测 2</h3><p>入口 24 kHz，变成 18 kHz，主谱只到 6 kHz</p><p><strong>新增作答要求（独立原创）：</strong>假定输入频谱为低通基带，理想低通不考虑端点相碰。依次写出升采样倍率、中间采样率、低通截止（同时用 kHz 与中间数字角频率表示）、抽取倍率，并标出 6 kHz 主谱边界在入口、中间、出口三个时钟上的数字角频率。最后假设入口另有 10 kHz 正弦，求不滤就抽取时它在 18 kHz 出口的混叠频率。</p><details class="practice-answer"><summary>展开解答</summary><p>插值后为 72 kHz，低通截止 9 kHz＝π/4（按 72 kHz 算）；6 kHz 的边缘依次是入口 π/2、插零后 π/6、输出 2π/3。若入口另有 10 kHz，应在数字抽取前滤掉，否则折到 8 kHz。</p></details></section>
+<p>题干是复习提要；涉及原图或版次差异时，请以原书该题为准。每题解析默认收起。</p><section class="exercise"><h3 id="practice-hw5-25">习题 5-25</h3>
 <p>已知连续输入带限，采样后送入累加器。求输出的最终值，再分析怎样从它恢复连续输入的积分。检查尺度因子和零频处混叠。</p>
 <details class="practice-answer" id="practice-hw5-25-answer"><summary>展开解答</summary>
 <p><strong>5-25：求积分只要求直流无混叠，但要保留T</strong></p>

@@ -38,9 +38,11 @@
 <tr><th scope="row">相位不作为硬约束，需要较陡通阻过渡或阶数要省</th><td>可考虑 IIR 模拟原型＋双线性；数字边界先预畸变到模拟轴。若题目要求保留采样的冲激响应形状，则考虑冲激响应不变法，并检查频谱副本混叠。</td><td>实际极点在单位圆内、各数字边界的幅度，以及相位或群延迟是否能接受。检查的是数字滤波器，不只检查模拟原型。</td></tr>
 </tbody></table>
 <p><strong>手算一次预畸变：</strong>若采样间隔为 T，目标数字边界 ω<sub>p</sub>=π/2，用双线性对应的模拟边界是 <code>Ω<sub>p</sub>=(2/T)tan(π/4)=2/T</code>，而不是 <code>ω<sub>p</sub>/T=π/(2T)</code>。例如把原型 <code>H<sub>a</sub>(s)=Ω<sub>p</sub>/(s+Ω<sub>p</sub>)</code> 代入 <code>s=(2/T)(1−z⁻¹)/(1+z⁻¹)</code>，化简得到 <code>H(z)=(1+z⁻¹)/2</code>。代 ω=π/2 得幅度 1/√2，恰好是设计的半功率点。这组参数恰使映射的模拟极点落到 z=0，结果是两点 FIR；它是特例，不能推出双线性法总会产生 FIR。</p>
-<div class="exercise"><p><strong>自测：</strong>能用“偶长度对称 FIR”做在 π 处非零的高通吗？</p><details class="practice-answer"><summary>展开解答</summary><p>不能。II 型在 π 强制为零，不是提高阶数就能修复的；应先改成奇长度对称 I 型，再设计并验证指标。</p></details></div>
+
 </section>
-<h2 id="chapter-practice">本章练习与解答</h2><p>题干是复习提要；涉及原图或版次差异时，请以原书该题为准。每题解析默认收起。</p><section class="exercise"><h3 id="practice-hw8-26">习题 8-26</h3>
+<h2 id="chapter-practice">本章练习与解答</h2>
+<section class="exercise"><h3 id="practice-original-fir-pi">原创自测</h3><p>能用“偶长度对称 FIR”做在 π 处非零的高通吗？</p><details class="practice-answer"><summary>展开解答</summary><p>不能。II 型在 π 强制为零，不是提高阶数就能修复的；应先改成奇长度对称 I 型，再设计并验证指标。</p></details></section>
+<p>题干是复习提要；涉及原图或版次差异时，请以原书该题为准。每题解析默认收起。</p><section class="exercise"><h3 id="practice-hw8-26">习题 8-26</h3>
 <p>分别按两版习题的采样定义，用 Hc(s) 的脉冲响应或阶跃响应构造数字系统。比较同一简单极点例子的尺度与样值，别把两版定义混用。</p>
 <details class="practice-answer" id="practice-hw8-26-answer"><summary>展开解答</summary>
 <p><strong>8-26：第三版取脉冲响应，第二版取阶跃响应</strong></p>
